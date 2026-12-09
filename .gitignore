@@ -85,3 +85,7 @@ asic/virtuoso/img/corelib_*
 Report/05_asic_cadence/neuron/04_schematic/cells_transistor_level/
 Report/05_asic_cadence/neuron/05_layout/cells_layout/
 Report/05_asic_cadence/neuron/05_layout/cells_in_place/
+
+# The demo recordings (video, voice) and the submitted report stay local.
+Report/Recordings/
+Report/2D2_Group5_Report.docx
