@@ -82,6 +82,12 @@ by the neuron.
   [The web viewer](web/README.md)
 - [Is the relay computation repeatable?](docs/repeatability_report.md)
 
+## License
+
+[MIT](LICENSE). The MNIST digit samples in `web/public/mnist_*.json` come
+from the [MNIST database](https://yann.lecun.com/exdb/mnist/) (LeCun, Cortes
+and Burges) and keep its own terms, CC BY-SA 3.0.
+
 ---
 
 Made by **Gavin Tan** ([@GavinnnTann](https://github.com/GavinnnTann)) for
