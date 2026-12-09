@@ -1,0 +1,7 @@
+{
+ "resistors": 18693,
+ "capacitors": 124888,
+ "mosfets": 3652,
+ "diodes": 10,
+ "total_parasitic_cap_pf": 6.55
+}

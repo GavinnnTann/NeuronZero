@@ -1,0 +1,2695 @@
+
+
+  Cadence Quantus Extraction - 64-bit Parasitic Extractor - Version
+21.2.2-p045 Fri Sep 23 10:56:50 PDT 2022
+---------------------------------------------------------------------------------------------------------------
+                                  Copyright 2022 Cadence Design Systems,
+Inc.
+
+INFO (LBRCXM-630): Starting extraction: Mon Oct  5 23:00:28 2026
+
+
+Forking: agdsPrep -V -rundir ~/2D2_Group_5/virtuoso/lvs/svdb -designName nz_neuron -agf ~/2D2_Group_5/virtuoso/lvs/svdb/nz_neuron.agf -outdir ~/2D2_Group_5/virtuoso/pex/qrc_tmp -sch -e ~/2D2_Group_5/virtuoso/lvs/svdb/nz_neuron.gds.map:nz_neuron.alm,nz_neuron.ilf -pl nz_neuron.ports -mcell ~/2D2_Group_5/virtuoso/pex/qrc_tmp/nz_neuron.hcl -d nz_neuron.devtab -prefix ~/2D2_Group_5/virtuoso/pex/qrc_tmp/prefixfile -l ~/2D2_Group_5/virtuoso/lvs/svdb/nz_neuron.lvsfile -i nz_neuron.ixf,nz_neuron.lph,nz_neuron.sph -n nz_neuron.nxf,nz_neuron.stl -s nz_neuron_pin_xy.spi:nz_neuron.xcn,hccidtmfile
+
+agdsPrep took  0.02 user, 0.01 sys, 0.00 elapsed, 10396.0 kbytes
+Forking:  capgen -techdir ~/2D2_Group_5/virtuoso/pex/qrc_tech -inc ~/2D2_Group_5/virtuoso/pex/qrc_tmp/nz_neuron.ilf -lvs ~/2D2_Group_5/virtuoso/pex/qrc_tmp/nz_neuron.xcn -p2lvs ~/2D2_Group_5/virtuoso/pex/qrc_tech/qrcTechFile -reseqn -sw3d -auto_reorder_off -length_units meters -cap_unit 1.0 -selected_paths_proper -p poly1,capgen_gate,pdiff -no_cap_correction -cap_ground_layer substrate -dsub routingnwell,substrate -extract_mos_diffusion_res_by_device nmos_lvt_noshort,nmos_midox_noshort,nmos_mlvt_noshort,nmos_noshort,pmos_lvt_noshort,pmos_midox_noshort,pmos_mlvt_noshort,pmos_noshort -lexclude poly2,poly1 -blocking cblock_met2cap_met2,met2cap,met2 -blocking cblock_met1_fox,met1,poly2,poly1,pdiff,fox -blocking cblock_poly2_poly1,poly2,poly1 -res_blocking rblock_poly1,routingpoly -res_blocking rblock_poly2,routingpoly2 -res_blocking rblock_met1,routingmet1 -res_blocking rblock_met2,routingmet2 -res_blocking rblock_met3,routingmet3 ~/2D2_Group_5/virtuoso/pex/qrc_tmp
+
+INFO (LBMISC-215205): 
+*** Cadence Quantus Extraction Techgen -trans VERSION 21.2.2 Linux 64 bit - (Fri Sep 23 10:27:37 PDT 2022)  ***
+
+
+INFO (CAPGEN-41199): 
+
+
+Techgen -trans results will be written to directory: ~/2D2_Group_5/virtuoso/pex/qrc_tmp
+
+INFO (CAPGEN-41737): Lvs connect layers OPTDEF PAD RESTRM cblock_met1_fox cblock_met2cap_met2 cblock_poly2_poly1 cmim_shield dummy_connect_empty hall_term_a hall_term_b hall_term_c hall_term_d hall_term_p1 hall_term_p2 hall_term_s m1pad m2pad m3pad ncap nmosh_d_term nwdiode_shield nwres_exp_net pcap pnplat2_c pnplat2_e pnpvert10_e poly1_polygon_net poly2_polygon_net pres1_exp_net pres2p_exp_net pres2ph_exp_net pres_exp_net presh_exp_net preshterm presz_exp_net preszterm rblock_met1 rblock_met2 rblock_met3 rblock_poly1 rblock_poly2 sbd_anode_diff spiral_met2 spiral_met3 spiral_term11 spiral_term22 trans trans_shield are not mapped in layer_setup file
+
+INFO (CAPGEN-41804): Lvs stamped by ndiff layers ndiff_d_sub ndiff_drain ndiff_source are not mapped in layer_setup file
+
+INFO (CAPGEN-41804): Lvs stamped by pdiff layers pdiff_d_ntub pdiff_pmos30m_drain pdiff_pmos30m_source pdiff_pmosd30m_drain pdiff_pmosd30m_source are not mapped in layer_setup file
+
+INFO (CAPGEN-41804): Lvs stamped by substrate layers psub are not mapped in layer_setup file
+
+INFO (CAPGEN-41809):  Lvs connect via spiral_via2 routingvia2 routingvia poly2con poly1con ndiffcon pdiffcon subtap welltap sbdcon via2_pad via_pad are not mapped in layer_setup file.
+
+rcxspice took  0.19 user, 0.05 sys, 0.00 elapsed, 20716.0 kbytes
+The supplied design data will be treated as a HIERARCHICAL design
+
+Successfully created RCX script '~/2D2_Group_5/virtuoso/pex/qrc_tmp/rcx.sh'
+WARNING (LBRCXM-617): Unable to obtain 4 license(s) of QTS100 21.20
+
+INFO (LBRCXM-581): Checked out '4' license(s) of QTS300 21.20
+
+INFO (LBRCXM-608): Executing command
+   /home/usr/cad_tools/EDA/cdns/QUANTUS_SKYWATER/tools.lnx86/extraction/bin/64bit//assura_rcx -V  ~/2D2_Group_5/virtuoso/pex/qrc_tmp/rcx.sh
+
+INFO (ASSREXT-35013): 
+
+
+     ***    assura_rcx VERSION 21.2.2 Linux 64 bit - (Fri Sep 23 10:27:37 PDT 2022)    ***
+
+
+	***************************************************
+	*			  			  *
+	* Copyright (c) 2026 Cadence Design Systems, Inc. *
+	*		All Rights Reserved		  *
+	*			  			  *
+	*	  THIS IS UNPUBLISHED PROPRIETARY	  *
+	*  INFORMATION OF Cadence Design Systems, Inc. 	  *
+	*	   THE COPYRIGHT NOTICE DOES NOT	  *
+	*	       EVIDENCE PUBLICATION		  *
+	*			  			  *
+	***************************************************
+INFO (ASSREXT-35300): *** Command L177 starts: 
+
+agds2rcx -np 8 -V -H satfile -r ~/2D2_Group_5/virtuoso/pex/qrc_tmp/nz_neuron.xcn -split_float_exclude_layers ndiff,pdiff,routingnwell,substrate -crundir ~/2D2_Group_5/virtuoso/lvs/svdb -unit meters -xgl -pl nz_neuron.ports -f nz_neuron.alm -lnn nz_neuron.lnn -pnet 5 -pinst 6 -pdev 7 nz_neuron.agf nz_neuron_pin_xy.spi 
+WARNING (AGDSEXT-30124): The <design>.props file is not available. The CCL option "input_db calibre/pvs/pegasus -design_properties_file <filename>" can be used to specify the .props file. 
+
+	***************************************************
+	*			  			  *
+	* Copyright (c) 2026 Cadence Design Systems, Inc. *
+	*		All Rights Reserved		  *
+	*			  			  *
+	*	  THIS IS UNPUBLISHED PROPRIETARY	  *
+	*  INFORMATION OF Cadence Design Systems, Inc. 	  *
+	*	   THE COPYRIGHT NOTICE DOES NOT	  *
+	*	       EVIDENCE PUBLICATION		  *
+	*			  			  *
+	***************************************************
+INFO (AGDSEXT-30016): 
+setting dbunit 1e-09 1 1e-09
+
+agds2rcx took 0.07 user, 0.09 sys, 0.00 elapsed, 12588.0 kbytes
+INFO (ASSREXT-35303): *** Command L177 agds2rcx finished
+
+Input stage took  0.07 user, 0.09 sys, 0.00 elapsed, 2984.0 kbytes
+INFO (ASSREXT-35329): Resistance data preparation stage started at Mon Oct  5 23:00:33 2026
+
+INFO (ASSREXT-35026): stamp INPUT: iname[0]=np_rroutingmet1
+
+INFO (ASSREXT-35026): stamp INPUT: iname[1]=np_rpoly1con
+
+INFO (ASSREXT-35026): stamp INPUT: iname[2]=rpoly1con
+
+INFO (ASSREXT-35028): stamp OUTPUT: oname[0]=np_rpoly1con
+
+INFO (ASSREXT-35026): stamp INPUT: iname[0]=np_rroutingmet2
+
+INFO (ASSREXT-35026): stamp INPUT: iname[1]=np_rroutingvia
+
+INFO (ASSREXT-35026): stamp INPUT: iname[2]=rroutingvia
+
+INFO (ASSREXT-35028): stamp OUTPUT: oname[0]=np_rroutingvia
+
+INFO (ASSREXT-35026): stamp INPUT: iname[0]=np_rroutingmet3
+
+INFO (ASSREXT-35026): stamp INPUT: iname[1]=np_rroutingvia2_routingmet3_routingmet2
+
+INFO (ASSREXT-35026): stamp INPUT: iname[2]=rroutingvia2_routingmet3_routingmet2
+
+INFO (ASSREXT-35028): stamp OUTPUT: oname[0]=np_rroutingvia2_routingmet3_routingmet2
+
+INFO (ASSREXT-35026): stamp INPUT: iname[0]=ndiffcon
+
+INFO (ASSREXT-35026): stamp INPUT: iname[1]=np_rroutingmet1
+
+INFO (ASSREXT-35028): stamp OUTPUT: oname[0]=ndiffcon
+
+INFO (ASSREXT-35026): stamp INPUT: iname[0]=pdiffcon
+
+INFO (ASSREXT-35026): stamp INPUT: iname[1]=np_rroutingmet1
+
+INFO (ASSREXT-35028): stamp OUTPUT: oname[0]=pdiffcon
+
+INFO (ASSREXT-35026): stamp INPUT: iname[0]=routingpoly_trans_ovia
+
+INFO (ASSREXT-35026): stamp INPUT: iname[1]=np_rroutingpoly
+
+INFO (ASSREXT-35028): stamp OUTPUT: oname[0]=routingpoly_trans_ovia
+
+INFO (ASSREXT-35026): stamp INPUT: iname[0]=trans_0shield_routingpoly_ovia
+
+INFO (ASSREXT-35026): stamp INPUT: iname[1]=np_rroutingpoly
+
+INFO (ASSREXT-35028): stamp OUTPUT: oname[0]=trans_0shield_routingpoly_ovia
+
+INFO (ASSREXT-35026): stamp INPUT: iname[0]=g_pick_fox
+
+INFO (ASSREXT-35026): stamp INPUT: iname[1]=fox
+
+INFO (ASSREXT-35028): stamp OUTPUT: oname[0]=g_pick_fox
+
+INFO (ASSREXT-35304): 
+Number of tasks to begin with are 232 
+
+INFO (ASSREXT-35329): Resistance data preparation stage started at Mon Oct  5 23:00:33 2026
+
+INFO (ASSREXT-35309): *** Command L222 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35309): *** Command L223 'geom' starts on processor #2: 
+
+INFO (ASSREXT-35309): *** Command L225 'geom' starts on processor #3: 
+
+INFO (ASSREXT-35309): *** Command L226 'geom' starts on processor #4: 
+
+INFO (ASSREXT-35309): *** Command L236 'geom' starts on processor #5: 
+
+INFO (ASSREXT-35309): *** Command L237 'geom' starts on processor #6: 
+
+INFO (ASSREXT-35309): *** Command L206 'geom' starts on processor #7: 
+
+INFO (ASSREXT-35309): *** Command L207 'geom' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L207 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L207 'geom' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 231 
+
+INFO (ASSREXT-35309): *** Command L209 'geom' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L206 on processor #7:
+
+INFO (ASSREXT-35321): *** Command L206 'geom' finished on processor #7
+
+INFO (ASSREXT-35323): tasks left are 230 
+
+INFO (ASSREXT-35309): *** Command L224 'geom' starts on processor #7: 
+
+INFO (ASSREXT-35316): ****** For command L236 on processor #5:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 4268.0 kbytes
+INFO (ASSREXT-35321): *** Command L236 'geom' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 229 
+
+INFO (ASSREXT-35309): *** Command L229 'geom' starts on processor #5: 
+
+INFO (ASSREXT-35316): ****** For command L237 on processor #6:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 4264.0 kbytes
+INFO (ASSREXT-35321): *** Command L237 'geom' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 228 
+
+INFO (ASSREXT-35309): *** Command L208 'inter' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L222 on processor #1:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 4560.0 kbytes
+INFO (ASSREXT-35321): *** Command L222 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 227 
+
+INFO (ASSREXT-35299): *** L211 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 226
+
+INFO (ASSREXT-35299): *** L213 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 225
+
+INFO (ASSREXT-35299): *** L215 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 224
+
+INFO (ASSREXT-35299): *** L164 'mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 223
+
+INFO (ASSREXT-35299): *** L167 'mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 222
+
+INFO (ASSREXT-35299): *** L246 'beginFlattenInputs' executed directly
+
+INFO (ASSREXT-35307): tasks left are 221
+
+INFO (ASSREXT-35309): *** Command L252 'flattenDiodeData' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L223 on processor #2:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 5324.0 kbytes
+INFO (ASSREXT-35321): *** Command L223 'geom' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 220 
+
+INFO (ASSREXT-35299): *** L247 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 219
+
+INFO (ASSREXT-35299): *** L277 'mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 218
+
+INFO (ASSREXT-35309): *** Command L248 'flatnet' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L225 on processor #3:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 4848.0 kbytes
+INFO (ASSREXT-35321): *** Command L225 'geom' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 217 
+
+INFO (ASSREXT-35309): *** Command L212 'epick' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L226 on processor #4:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 4848.0 kbytes
+INFO (ASSREXT-35321): *** Command L226 'geom' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 216 
+
+INFO (ASSREXT-35309): *** Command L214 'epick' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L209 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L209 'geom' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 215 
+
+INFO (ASSREXT-35309): *** Command L232 'geom' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L224 on processor #7:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 4888.0 kbytes
+INFO (ASSREXT-35321): *** Command L224 'geom' finished on processor #7
+
+INFO (ASSREXT-35323): tasks left are 214 
+
+INFO (ASSREXT-35309): *** Command L210 'inter' starts on processor #7: 
+
+INFO (ASSREXT-35316): ****** For command L229 on processor #5:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 4072.0 kbytes
+INFO (ASSREXT-35321): *** Command L229 'geom' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 213 
+
+INFO (ASSREXT-35309): *** Command L260 'flattenLayers' starts on processor #5: 
+
+INFO (ASSREXT-35316): ****** For command L208 on processor #6:
+
+INFO (ASSREXT-35321): *** Command L208 'inter' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 212 
+
+INFO (ASSREXT-35309): *** Command L230 'geom' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L212 on processor #3:
+
+INFO (ASSREXT-35321): *** Command L212 'epick' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 211 
+
+INFO (ASSREXT-35309): *** Command L228 'geom' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L214 on processor #4:
+
+INFO (ASSREXT-35321): *** Command L214 'epick' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 210 
+
+INFO (ASSREXT-35309): *** Command L227 'geom' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L230 on processor #6:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3480.0 kbytes
+INFO (ASSREXT-35321): *** Command L230 'geom' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 209 
+
+INFO (ASSREXT-35309): *** Command L262 'flattenLayers' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L232 on processor #8:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 4072.0 kbytes
+INFO (ASSREXT-35321): *** Command L232 'geom' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 208 
+
+INFO (ASSREXT-35309): *** Command L253 'flattenLayers' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L228 on processor #3:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3476.0 kbytes
+INFO (ASSREXT-35321): *** Command L228 'geom' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 207 
+
+INFO (ASSREXT-35309): *** Command L231 'geom' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L227 on processor #4:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3476.0 kbytes
+INFO (ASSREXT-35321): *** Command L227 'geom' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 206 
+
+INFO (ASSREXT-35299): *** L238 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 205
+
+INFO (ASSREXT-35299): *** L239 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 204
+
+INFO (ASSREXT-35309): *** Command L270 'flattenLayers' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L231 on processor #3:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3480.0 kbytes
+INFO (ASSREXT-35321): *** Command L231 'geom' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 203 
+
+INFO (ASSREXT-35309): *** Command L261 'flattenLayers' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L248 on processor #2:
+
+  flatnet took 0.00 user, 0.00 sys, 0.00 elapsed, 19852.0 kbytes
+INFO (ASSREXT-35321): *** Command L248 'flatnet' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 202 
+
+INFO (ASSREXT-35309): *** Command L263 'flattenLayers' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L210 on processor #7:
+
+INFO (ASSREXT-35321): *** Command L210 'inter' finished on processor #7
+
+INFO (ASSREXT-35323): tasks left are 201 
+
+INFO (ASSREXT-35309): *** Command L264 'flattenLayers' starts on processor #7: 
+
+INFO (ASSREXT-35316): ****** For command L260 on processor #5:
+
+  flattub took  0.01 user, 0.00 sys, 0.00 elapsed, 4104.0 kbytes
+INFO (ASSREXT-35321): *** Command L260 'flattenLayers' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 200 
+
+INFO (ASSREXT-35309): *** Command L233 'geom' starts on processor #5: 
+
+INFO (ASSREXT-35316): ****** For command L262 on processor #6:
+
+  flattub took  0.01 user, 0.00 sys, 0.00 elapsed, 3840.0 kbytes
+INFO (ASSREXT-35321): *** Command L262 'flattenLayers' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 199 
+
+INFO (ASSREXT-35309): *** Command L234 'geom' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L253 on processor #8:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 5880.0 kbytes
+INFO (ASSREXT-35321): *** Command L253 'flattenLayers' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 198 
+
+INFO (ASSREXT-35309): *** Command L216 'epick' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L233 on processor #5:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3480.0 kbytes
+INFO (ASSREXT-35321): *** Command L233 'geom' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 197 
+
+INFO (ASSREXT-35309): *** Command L254 'flattenLayers' starts on processor #5: 
+
+INFO (ASSREXT-35316): ****** For command L234 on processor #6:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3480.0 kbytes
+INFO (ASSREXT-35321): *** Command L234 'geom' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 196 
+
+INFO (ASSREXT-35309): *** Command L256 'flattenLayers' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L252 on processor #1:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 9528.0 kbytes
+  flatnet took 0.00 user, 0.00 sys, 0.00 elapsed, 16824.0 kbytes
+  flattrans took 0.00 user, 0.00 sys, 0.00 elapsed, 2844.0 kbytes
+INFO (ASSREXT-35321): *** Command L252 'flattenDiodeData' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 195 
+
+INFO (ASSREXT-35309): *** Command L257 'flattenLayers' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L216 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L216 'epick' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 194 
+
+INFO (ASSREXT-35309): *** Command L255 'flattenLayers' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L270 on processor #4:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 3800.0 kbytes
+INFO (ASSREXT-35321): *** Command L270 'flattenLayers' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 193 
+
+INFO (ASSREXT-35309): *** Command L268 'flattenLayers' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L263 on processor #2:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 3840.0 kbytes
+INFO (ASSREXT-35321): *** Command L263 'flattenLayers' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 192 
+
+INFO (ASSREXT-35309): *** Command L235 'geom' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L261 on processor #3:
+
+  flattub took  0.01 user, 0.00 sys, 0.00 elapsed, 4104.0 kbytes
+INFO (ASSREXT-35321): *** Command L261 'flattenLayers' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 191 
+
+INFO (ASSREXT-35299): *** L200 'cat' executed directly
+
+INFO (ASSREXT-35307): tasks left are 190
+
+INFO (ASSREXT-35309): *** Command L249 'netprint' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L264 on processor #7:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 3792.0 kbytes
+INFO (ASSREXT-35321): *** Command L264 'flattenLayers' finished on processor #7
+
+INFO (ASSREXT-35323): tasks left are 189 
+
+INFO (ASSREXT-35309): *** Command L280 'sch2lay' starts on processor #7: 
+
+INFO (ASSREXT-35316): ****** For command L235 on processor #2:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3480.0 kbytes
+INFO (ASSREXT-35321): *** Command L235 'geom' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 188 
+
+INFO (ASSREXT-35309): *** Command L258 'flattenLayers' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L249 on processor #3:
+
+INFO (ASSREXT-35321): *** Command L249 'netprint' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 187 
+
+INFO (ASSREXT-35299): *** L240 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 186
+
+INFO (ASSREXT-35309): *** Command L259 'flattenLayers' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L255 on processor #8:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 3800.0 kbytes
+INFO (ASSREXT-35321): *** Command L255 'flattenLayers' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 185 
+
+INFO (ASSREXT-35309): *** Command L188 'densitymap' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L254 on processor #5:
+
+  flattub took  0.01 user, 0.00 sys, 0.00 elapsed, 4092.0 kbytes
+INFO (ASSREXT-35321): *** Command L254 'flattenLayers' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 184 
+
+INFO (ASSREXT-35309): *** Command L189 'densitymap' starts on processor #5: 
+
+INFO (ASSREXT-35316): ****** For command L256 on processor #6:
+
+  flattub took  0.01 user, 0.00 sys, 0.00 elapsed, 4056.0 kbytes
+INFO (ASSREXT-35321): *** Command L256 'flattenLayers' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 183 
+
+INFO (ASSREXT-35309): *** Command L190 'densitymap' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L257 on processor #1:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 4060.0 kbytes
+INFO (ASSREXT-35321): *** Command L257 'flattenLayers' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 182 
+
+INFO (ASSREXT-35299): *** L191 '/bin/cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 181
+
+INFO (ASSREXT-35309): *** Command L192 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L258 on processor #2:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 3792.0 kbytes
+INFO (ASSREXT-35321): *** Command L258 'flattenLayers' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 180 
+
+INFO (ASSREXT-35299): *** L193 '/bin/cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 179
+
+INFO (ASSREXT-35309): *** Command L194 'geom' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L268 on processor #4:
+
+  flattub took  0.01 user, 0.00 sys, 0.00 elapsed, 4384.0 kbytes
+INFO (ASSREXT-35321): *** Command L268 'flattenLayers' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 178 
+
+INFO (ASSREXT-35316): ****** For command L192 on processor #1:
+
+INFO (ASSREXT-35321): *** Command L192 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 177 
+
+INFO (ASSREXT-35309): *** Command L250 'flattenTransistorData' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L188 on processor #8:
+
+  densitymap took 0.00 user, 0.00 sys, 0.00 elapsed, 2772.0 kbytes
+INFO (ASSREXT-35321): *** Command L188 'densitymap' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 176 
+
+INFO (ASSREXT-35309): *** Command L265 'flattenLayers' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L189 on processor #5:
+
+  densitymap took 0.00 user, 0.00 sys, 0.00 elapsed, 2772.0 kbytes
+INFO (ASSREXT-35321): *** Command L189 'densitymap' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 175 
+
+INFO (ASSREXT-35309): *** Command L266 'flattenLayers' starts on processor #5: 
+
+INFO (ASSREXT-35316): ****** For command L194 on processor #2:
+
+INFO (ASSREXT-35321): *** Command L194 'geom' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 174 
+
+INFO (ASSREXT-35309): *** Command L251 'flattenTransistorData' starts on processor #2: 
+
+INFO (ASSREXT-35309): *** Command L269 'flattenLayers' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L259 on processor #3:
+
+  flattub took  0.01 user, 0.00 sys, 0.00 elapsed, 4396.0 kbytes
+INFO (ASSREXT-35321): *** Command L259 'flattenLayers' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 173 
+
+INFO (ASSREXT-35316): ****** For command L265 on processor #4:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 3792.0 kbytes
+INFO (ASSREXT-35321): *** Command L265 'flattenLayers' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 172 
+
+INFO (ASSREXT-35316): ****** For command L266 on processor #5:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 3796.0 kbytes
+INFO (ASSREXT-35321): *** Command L266 'flattenLayers' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 171 
+
+INFO (ASSREXT-35316): ****** For command L269 on processor #8:
+
+  flattub took  0.01 user, 0.00 sys, 0.00 elapsed, 4112.0 kbytes
+INFO (ASSREXT-35321): *** Command L269 'flattenLayers' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 170 
+
+INFO (ASSREXT-35316): ****** For command L250 on processor #1:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 9788.0 kbytes
+  flatnet took 0.00 user, 0.00 sys, 0.00 elapsed, 17032.0 kbytes
+  flattrans took 0.00 user, 0.00 sys, 0.00 elapsed, 2724.0 kbytes
+INFO (ASSREXT-35321): *** Command L250 'flattenTransistorData' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 169 
+
+INFO (ASSREXT-35316): ****** For command L251 on processor #2:
+
+  flattub took  0.00 user, 0.00 sys, 0.00 elapsed, 9784.0 kbytes
+  flatnet took 0.00 user, 0.00 sys, 0.00 elapsed, 16996.0 kbytes
+  flattrans took 0.00 user, 0.00 sys, 0.00 elapsed, 2724.0 kbytes
+INFO (ASSREXT-35321): *** Command L251 'flattenTransistorData' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 168 
+
+INFO (ASSREXT-35316): ****** For command L280 on processor #7:
+
+INFO (ASSREXT-35321): *** Command L280 'sch2lay' finished on processor #7
+
+INFO (ASSREXT-35323): tasks left are 167 
+
+INFO (ASSREXT-35299): *** L281 'findCapGround' executed directly
+
+INFO (ASSREXT-35307): tasks left are 166
+
+INFO (ASSREXT-35299): *** L284 'echo' executed directly
+
+INFO (ASSREXT-35307): tasks left are 165
+
+INFO (ASSREXT-35309): *** Command L285 'netprint' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L285 on processor #1:
+
+INFO (ASSREXT-35321): *** Command L285 'netprint' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 164 
+
+INFO (ASSREXT-35316): ****** For command L190 on processor #6:
+
+  densitymap took 0.09 user, 0.00 sys, 0.00 elapsed, 2784.0 kbytes
+INFO (ASSREXT-35321): *** Command L190 'densitymap' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 163 
+
+INFO (ASSREXT-35309): *** Command L267 'flattenLayers' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L267 on processor #1:
+
+  flattub took  0.02 user, 0.00 sys, 0.00 elapsed, 5124.0 kbytes
+INFO (ASSREXT-35321): *** Command L267 'flattenLayers' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 162 
+
+INFO (ASSREXT-35299): *** L271 'endFlattenInputs' executed directly
+
+INFO (ASSREXT-35307): tasks left are 161
+
+INFO (ASSREXT-35308): *** Command L286 'reconnect' starts: 
+
+INFO (ASSREXT-35320): *** Command L286 'reconnect' finished
+
+INFO (ASSREXT-35323): tasks left are 160 
+
+INFO (ASSREXT-35309): *** Command L292 'iprint' starts on processor #1: 
+
+INFO (ASSREXT-35309): *** Command L290 'geom' starts on processor #2: 
+
+INFO (ASSREXT-35309): *** Command L449 'flatlabel' starts on processor #3: 
+
+INFO (ASSREXT-35309): *** Command L289 'iprint' starts on processor #4: 
+
+INFO (ASSREXT-35309): *** Command L291 'iprint' starts on processor #5: 
+
+INFO (ASSREXT-35316): ****** For command L292 on processor #1:
+
+INFO (ASSREXT-35321): *** Command L292 'iprint' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 159 
+
+INFO (ASSREXT-35299): *** L293 'mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 158
+
+INFO (ASSREXT-35299): *** L294 'cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 157
+
+INFO (ASSREXT-35309): *** Command L309 'selectNetsByNumber' starts on processor #1: 
+
+INFO (ASSREXT-35309): *** Command L305 'selectNetsByNumber' starts on processor #6: 
+
+INFO (ASSREXT-35309): *** Command L306 'selectNetsByNumber' starts on processor #7: 
+
+INFO (ASSREXT-35309): *** Command L307 'selectNetsByNumber' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L290 on processor #2:
+
+INFO (ASSREXT-35321): *** Command L290 'geom' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 156 
+
+INFO (ASSREXT-35309): *** Command L315 'selectNetsByNumber' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L289 on processor #4:
+
+INFO (ASSREXT-35321): *** Command L289 'iprint' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 155 
+
+INFO (ASSREXT-35309): *** Command L316 'selectNetsByNumber' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L291 on processor #5:
+
+INFO (ASSREXT-35321): *** Command L291 'iprint' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 154 
+
+INFO (ASSREXT-35309): *** Command L317 'selectNetsByNumber' starts on processor #5: 
+
+INFO (ASSREXT-35316): ****** For command L449 on processor #3:
+
+  INFO (FLTLBL-89003): exec labsort -V L1T0
+  
+  INFO (FLTLBL-89003): exec labsort -V L2T0
+  
+  INFO (FLTLBL-89003): exec labsort -V L3T0
+  
+INFO (ASSREXT-35321): *** Command L449 'flatlabel' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 153 
+
+INFO (ASSREXT-35309): *** Command L300 'selectNetsByNumber' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L306 on processor #7:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L306 'selectNetsByNumber' finished on processor #7
+
+INFO (ASSREXT-35323): tasks left are 152 
+
+INFO (ASSREXT-35309): *** Command L302 'selectNetsByNumber' starts on processor #7: 
+
+INFO (ASSREXT-35316): ****** For command L309 on processor #1:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L309 'selectNetsByNumber' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 151 
+
+INFO (ASSREXT-35309): *** Command L312 'selectNetsByNumber' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L307 on processor #8:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L307 'selectNetsByNumber' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 150 
+
+INFO (ASSREXT-35309): *** Command L313 'selectNetsByNumber' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L315 on processor #2:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L315 'selectNetsByNumber' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 149 
+
+INFO (ASSREXT-35309): *** Command L301 'selectNetsByNumber' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L316 on processor #4:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2188.0 kbytes
+INFO (ASSREXT-35321): *** Command L316 'selectNetsByNumber' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 148 
+
+INFO (ASSREXT-35309): *** Command L303 'selectNetsByNumber' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L305 on processor #6:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L305 'selectNetsByNumber' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 147 
+
+INFO (ASSREXT-35309): *** Command L310 'selectNetsByNumber' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L317 on processor #5:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2188.0 kbytes
+INFO (ASSREXT-35321): *** Command L317 'selectNetsByNumber' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 146 
+
+INFO (ASSREXT-35309): *** Command L314 'selectNetsByNumber' starts on processor #5: 
+
+INFO (ASSREXT-35316): ****** For command L300 on processor #3:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2188.0 kbytes
+INFO (ASSREXT-35321): *** Command L300 'selectNetsByNumber' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 145 
+
+INFO (ASSREXT-35309): *** Command L341 'createMosfetGateTerminal' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L302 on processor #7:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L302 'selectNetsByNumber' finished on processor #7
+
+INFO (ASSREXT-35323): tasks left are 144 
+
+INFO (ASSREXT-35309): *** Command L342 'createMosfetGateTerminal' starts on processor #7: 
+
+INFO (ASSREXT-35316): ****** For command L312 on processor #1:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L312 'selectNetsByNumber' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 143 
+
+INFO (ASSREXT-35309): *** Command L325 'mergevia' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L301 on processor #2:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2188.0 kbytes
+INFO (ASSREXT-35321): *** Command L301 'selectNetsByNumber' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 142 
+
+INFO (ASSREXT-35309): *** Command L328 'mergevia' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L313 on processor #8:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L313 'selectNetsByNumber' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 141 
+
+INFO (ASSREXT-35309): *** Command L331 'mergevia' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L303 on processor #4:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L303 'selectNetsByNumber' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 140 
+
+INFO (ASSREXT-35309): *** Command L308 'selectNetsByNumber' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L310 on processor #6:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L310 'selectNetsByNumber' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 139 
+
+INFO (ASSREXT-35309): *** Command L311 'selectNetsByNumber' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L314 on processor #5:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L314 'selectNetsByNumber' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 138 
+
+INFO (ASSREXT-35309): *** Command L304 'selectNetsByNumber' starts on processor #5: 
+
+INFO (ASSREXT-35316): ****** For command L308 on processor #4:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L308 'selectNetsByNumber' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 137 
+
+INFO (ASSREXT-35299): *** L350 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 136
+
+INFO (ASSREXT-35309): *** Command L351 'createEmptyLayer' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L311 on processor #6:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L311 'selectNetsByNumber' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 135 
+
+INFO (ASSREXT-35299): *** L352 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 134
+
+INFO (ASSREXT-35309): *** Command L353 'createEmptyLayer' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L304 on processor #5:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L304 'selectNetsByNumber' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 133 
+
+INFO (ASSREXT-35299): *** L348 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 132
+
+INFO (ASSREXT-35309): *** Command L349 'createEmptyLayer' starts on processor #5: 
+
+INFO (ASSREXT-35316): ****** For command L351 on processor #4:
+
+INFO (ASSREXT-35321): *** Command L351 'createEmptyLayer' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 131 
+
+INFO (ASSREXT-35299): *** L318 'mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 130
+
+INFO (ASSREXT-35316): ****** For command L353 on processor #6:
+
+INFO (ASSREXT-35321): *** Command L353 'createEmptyLayer' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 129 
+
+INFO (ASSREXT-35316): ****** For command L349 on processor #5:
+
+INFO (ASSREXT-35321): *** Command L349 'createEmptyLayer' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 128 
+
+INFO (ASSREXT-35316): ****** For command L331 on processor #8:
+
+  mergevia took 0.04 user, 0.01 sys, 0.00 elapsed, 13900.0 kbytes
+INFO (ASSREXT-35321): *** Command L331 'mergevia' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 127 
+
+INFO (ASSREXT-35299): *** L335 'cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 126
+
+INFO (ASSREXT-35316): ****** For command L328 on processor #2:
+
+  mergevia took 0.04 user, 0.00 sys, 0.00 elapsed, 13900.0 kbytes
+INFO (ASSREXT-35321): *** Command L328 'mergevia' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 125 
+
+INFO (ASSREXT-35299): *** L330 'cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 124
+
+INFO (ASSREXT-35316): ****** For command L325 on processor #1:
+
+  mergevia took 0.05 user, 0.01 sys, 0.00 elapsed, 13900.0 kbytes
+INFO (ASSREXT-35321): *** Command L325 'mergevia' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 123 
+
+INFO (ASSREXT-35299): *** L327 'cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 122
+
+INFO (ASSREXT-35316): ****** For command L341 on processor #3:
+
+  createMosfetGateTerminal took 0.09 user, 0.06 sys, 0.00 elapsed, 1852.0 kbytes
+INFO (ASSREXT-35321): *** Command L341 'createMosfetGateTerminal' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 121 
+
+INFO (ASSREXT-35316): ****** For command L342 on processor #7:
+
+  createMosfetGateTerminal took 0.10 user, 0.06 sys, 0.00 elapsed, 1848.0 kbytes
+INFO (ASSREXT-35321): *** Command L342 'createMosfetGateTerminal' finished on processor #7
+
+INFO (ASSREXT-35323): tasks left are 120 
+
+INFO (ASSREXT-35309): *** Command L354 'connect' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L354 on processor #1:
+
+  connect took  0.02 user, 0.01 sys, 0.00 elapsed, 272816.0 kbytes
+INFO (ASSREXT-35321): *** Command L354 'connect' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 119 
+
+INFO (ASSREXT-35309): *** Command L373 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35309): *** Command L378 'geom' starts on processor #2: 
+
+INFO (ASSREXT-35309): *** Command L391 'geom' starts on processor #3: 
+
+INFO (ASSREXT-35309): *** Command L397 'geom' starts on processor #4: 
+
+INFO (ASSREXT-35309): *** Command L383 'geom' starts on processor #5: 
+
+INFO (ASSREXT-35309): *** Command L387 'geom' starts on processor #6: 
+
+INFO (ASSREXT-35299): *** L454 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 118
+
+INFO (ASSREXT-35316): ****** For command L383 on processor #5:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 2952.0 kbytes
+INFO (ASSREXT-35321): *** Command L383 'geom' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 117 
+
+INFO (ASSREXT-35299): *** L386 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 116
+
+INFO (ASSREXT-35316): ****** For command L387 on processor #6:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 2952.0 kbytes
+INFO (ASSREXT-35321): *** Command L387 'geom' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 115 
+
+INFO (ASSREXT-35299): *** L390 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 114
+
+INFO (ASSREXT-35316): ****** For command L391 on processor #3:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3212.0 kbytes
+INFO (ASSREXT-35321): *** Command L391 'geom' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 113 
+
+INFO (ASSREXT-35309): *** Command L392 'mergevia' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L397 on processor #4:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3212.0 kbytes
+INFO (ASSREXT-35321): *** Command L397 'geom' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 112 
+
+INFO (ASSREXT-35309): *** Command L398 'mergevia' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L373 on processor #1:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L373 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 111 
+
+INFO (ASSREXT-35309): *** Command L374 'mergevia' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L378 on processor #2:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 3212.0 kbytes
+INFO (ASSREXT-35321): *** Command L378 'geom' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 110 
+
+INFO (ASSREXT-35309): *** Command L379 'mergevia' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L374 on processor #1:
+
+  mergevia took 0.28 user, 0.07 sys, 0.00 elapsed, 14164.0 kbytes
+INFO (ASSREXT-35321): *** Command L374 'mergevia' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 109 
+
+INFO (ASSREXT-35299): *** L376 'cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 108
+
+INFO (ASSREXT-35299): *** L377 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 107
+
+INFO (ASSREXT-35316): ****** For command L392 on processor #3:
+
+  mergevia took 0.27 user, 0.07 sys, 0.00 elapsed, 14660.0 kbytes
+INFO (ASSREXT-35321): *** Command L392 'mergevia' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 106 
+
+INFO (ASSREXT-35299): *** L395 'cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 105
+
+INFO (ASSREXT-35299): *** L396 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 104
+
+INFO (ASSREXT-35316): ****** For command L398 on processor #4:
+
+  mergevia took 0.27 user, 0.06 sys, 0.00 elapsed, 14656.0 kbytes
+INFO (ASSREXT-35321): *** Command L398 'mergevia' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 103 
+
+INFO (ASSREXT-35299): *** L401 'cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 102
+
+INFO (ASSREXT-35299): *** L402 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 101
+
+INFO (ASSREXT-35316): ****** For command L379 on processor #2:
+
+  mergevia took 0.28 user, 0.06 sys, 0.00 elapsed, 14156.0 kbytes
+INFO (ASSREXT-35321): *** Command L379 'mergevia' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 100 
+
+INFO (ASSREXT-35309): *** Command L426 'epick' starts on processor #1: 
+
+INFO (ASSREXT-35309): *** Command L435 'epick' starts on processor #2: 
+
+INFO (ASSREXT-35309): *** Command L408 'epick' starts on processor #3: 
+
+INFO (ASSREXT-35309): *** Command L417 'epick' starts on processor #4: 
+
+INFO (ASSREXT-35299): *** L381 'cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 99
+
+INFO (ASSREXT-35299): *** L382 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 98
+
+INFO (ASSREXT-35316): ****** For command L426 on processor #1:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2188.0 kbytes
+INFO (ASSREXT-35321): *** Command L426 'epick' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 97 
+
+INFO (ASSREXT-35309): *** Command L431 'epick' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L435 on processor #2:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L435 'epick' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 96 
+
+INFO (ASSREXT-35309): *** Command L440 'epick' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L408 on processor #3:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L408 'epick' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 95 
+
+INFO (ASSREXT-35309): *** Command L413 'epick' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L417 on processor #4:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2188.0 kbytes
+INFO (ASSREXT-35321): *** Command L417 'epick' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 94 
+
+INFO (ASSREXT-35309): *** Command L422 'epick' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L431 on processor #1:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L431 'epick' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 93 
+
+INFO (ASSREXT-35309): *** Command L432 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L440 on processor #2:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L440 'epick' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 92 
+
+INFO (ASSREXT-35309): *** Command L441 'geom' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L413 on processor #3:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L413 'epick' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 91 
+
+INFO (ASSREXT-35309): *** Command L414 'geom' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L422 on processor #4:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2192.0 kbytes
+INFO (ASSREXT-35321): *** Command L422 'epick' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 90 
+
+INFO (ASSREXT-35309): *** Command L423 'geom' starts on processor #4: 
+
+INFO (ASSREXT-35316): ****** For command L432 on processor #1:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L432 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 89 
+
+INFO (ASSREXT-35309): *** Command L433 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L441 on processor #2:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L441 'geom' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 88 
+
+INFO (ASSREXT-35309): *** Command L442 'geom' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L433 on processor #1:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 2948.0 kbytes
+INFO (ASSREXT-35321): *** Command L433 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 87 
+
+INFO (ASSREXT-35299): *** L455 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 86
+
+INFO (ASSREXT-35299): *** L434 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 85
+
+INFO (ASSREXT-35316): ****** For command L414 on processor #3:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L414 'geom' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 84 
+
+INFO (ASSREXT-35309): *** Command L415 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L423 on processor #4:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L423 'geom' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 83 
+
+INFO (ASSREXT-35309): *** Command L424 'geom' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L442 on processor #2:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 2952.0 kbytes
+INFO (ASSREXT-35321): *** Command L442 'geom' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 82 
+
+INFO (ASSREXT-35299): *** L456 '/bin/mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 81
+
+INFO (ASSREXT-35299): *** L443 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 80
+
+INFO (ASSREXT-35316): ****** For command L415 on processor #1:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L415 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 79 
+
+INFO (ASSREXT-35299): *** L416 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 78
+
+INFO (ASSREXT-35316): ****** For command L424 on processor #3:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L424 'geom' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 77 
+
+INFO (ASSREXT-35299): *** L425 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 76
+
+Resistance data preparation stage took  2.70 user, 1.25 sys, 1.00 elapsed, 4652.0 kbytes
+INFO (ASSREXT-35330): Resistance data preparation stage completed successfully at Mon Oct  5 23:00:34 2026
+
+INFO (ASSREXT-35331): rex started at Mon Oct  5 23:00:34 2026
+
+INFO (ASSREXT-35308): *** Command L462 'rex' starts: 
+
+rex took  0.00 user, 0.00 sys, 0.00 elapsed, 22168.0 kbytes
+INFO (REX-163634): Forking "REX 2": geom 
+
+geom p_rroutingmet1 - np_rroutingmet1.lvs-merged,1,i,1 (null) 
+INFO (REX-163634): Forking "REX 1": geom 
+
+geom p_rroutingpoly - np_rroutingpoly.lvs-merged,1,i,1 (null) 
+INFO (REX-163634): Forking "REX 3": geom 
+
+geom p_rroutingmet2 - np_rroutingmet2.lvs-merged,1,i,1 (null) 
+INFO (REX-163634): Forking "REX 4": geom 
+
+geom p_rroutingmet3 - np_rroutingmet3.lvs-merged,1,i,1 (null) 
+INFO (REX-163511): Forked command: REX 2
+
+INFO (REX-163634): Forking "REX 5": rex 
+
+rex -dp_comm_string 2,dic2a.edlab.test,40165 -V -m -pd -I# -tech ~/2D2_Group_5/virtuoso/pex/qrc_tech -no_cut -map p2elayermapfile -N NET -rP res.mod -mp mprexaJKtnlO -net_partition_id 1 -lvs_net_begin 1 -lvs_net_end 232 np_rroutingmet1::met1_cut - rroutingvia,1,x rpoly1con,1,T rpdiffcon,1,t rndiffcon,1,t - L1T0,1,I 
+INFO (REX-163634): Forking "REX 6": rex 
+
+rex -dp_comm_string 3,dic2a.edlab.test,40165 -V -m -pd -I# -tech ~/2D2_Group_5/virtuoso/pex/qrc_tech -no_cut -map p2elayermapfile -N NET -rP res.mod -mp mprexa5JeqUs -net_partition_id 2 -lvs_net_begin 233 -lvs_net_end 3285 np_rroutingmet1::met1_cut - rroutingvia,1,x rpoly1con,1,T rpdiffcon,1,t rndiffcon,1,t - L1T0,1,I 
+INFO (REX-163511): Forked command: REX 1
+
+INFO (REX-163634): Forking "REX 7": rex 
+
+rex -dp_comm_string 4,dic2a.edlab.test,40165 -V -m -pd -I# -tech ~/2D2_Group_5/virtuoso/pex/qrc_tech -no_cut -map p2elayermapfile -N NET -rP res.mod -mp mprexaDeOeEQ -net_partition_id 1 -lvs_net_begin 1 -lvs_net_end 232 np_rroutingpoly::poly1_cut - pmos_0noshort_mgvia,1,z nmos_0noshort_mgvia,1,z rtrans_0shield_routingpoly_ovia,1 rroutingpoly_trans_ovia,1 rroutingpoly_trans_0shield_routingpoly_butt_ovia,1 rroutingpoly_routingpoly_trans_butt_ovia,1 rpoly1con,1,x 
+INFO (REX-163634): Forking "REX 8": rex 
+
+rex -dp_comm_string 5,dic2a.edlab.test,40165 -V -m -pd -I# -tech ~/2D2_Group_5/virtuoso/pex/qrc_tech -no_cut -map p2elayermapfile -N NET -rP res.mod -mp mprexahdAgdv -net_partition_id 2 -lvs_net_begin 233 -lvs_net_end 3285 np_rroutingpoly::poly1_cut - pmos_0noshort_mgvia,1,z nmos_0noshort_mgvia,1,z rtrans_0shield_routingpoly_ovia,1 rroutingpoly_trans_ovia,1 rroutingpoly_trans_0shield_routingpoly_butt_ovia,1 rroutingpoly_routingpoly_trans_butt_ovia,1 rpoly1con,1,x 
+INFO (REX-163511): Forked command: REX 3
+
+INFO (REX-163634): Forking "REX 9": rex 
+
+rex -dp_comm_string 6,dic2a.edlab.test,40165 -V -m -pd -I# -tech ~/2D2_Group_5/virtuoso/pex/qrc_tech -no_cut -map p2elayermapfile -N NET -rP res.mod -mp mprexatBFx2L -net_partition_id 1 -lvs_net_begin 1 -lvs_net_end 232 np_rroutingmet2::met2_cut - rroutingvia2_routingmet3_routingmet2,1,x rroutingvia,1,T - L2T0,1,I 
+INFO (REX-163634): Forking "REX 10": rex 
+
+rex -dp_comm_string 7,dic2a.edlab.test,40165 -V -m -pd -I# -tech ~/2D2_Group_5/virtuoso/pex/qrc_tech -no_cut -map p2elayermapfile -N NET -rP res.mod -mp mprexaDGoCBq -net_partition_id 2 -lvs_net_begin 233 -lvs_net_end 3285 np_rroutingmet2::met2_cut - rroutingvia2_routingmet3_routingmet2,1,x rroutingvia,1,T - L2T0,1,I 
+INFO (REX-163511): Forked command: REX 4
+
+INFO (REX-163634): Forking "REX 11": rex 
+
+rex -dp_comm_string 8,dic2a.edlab.test,40165 -V -m -pd -I# -tech ~/2D2_Group_5/virtuoso/pex/qrc_tech -no_cut -map p2elayermapfile -N NET -rP res.mod -mp mprexa3AhKJJ -net_partition_id 1 -lvs_net_begin 1 -lvs_net_end 232 np_rroutingmet3::met3_cut - rroutingvia2_routingmet3_routingmet2,1,T - L3T0,1,I 
+INFO (REX-163634): Forking "REX 12": rex 
+
+rex -dp_comm_string 9,dic2a.edlab.test,40165 -V -m -pd -I# -tech ~/2D2_Group_5/virtuoso/pex/qrc_tech -no_cut -map p2elayermapfile -N NET -rP res.mod -mp mprexalwKPio -net_partition_id 2 -lvs_net_begin 233 -lvs_net_end 3285 np_rroutingmet3::met3_cut - rroutingvia2_routingmet3_routingmet2,1,T - L3T0,1,I 
+INFO (LBMISC-215513): Socket: connection with sd 25 closed
+
+INFO (REX-163511): Forked command: REX 12
+
+  body label 'pixel_i<0>' from 'L3T0' at (0.6000,20.0000) missed body
+  body label 'pixel_i<1>' from 'L3T0' at (0.6000,29.0000) missed body
+  body label 'pixel_i<2>' from 'L3T0' at (0.6000,38.0000) missed body
+  body label 'pixel_i<3>' from 'L3T0' at (0.6000,47.0000) missed body
+  body label 'pixel_i<4>' from 'L3T0' at (0.6000,56.0000) missed body
+  INFO (REX-163527): 35 body labels from 'L3T0' missed body
+  
+  rex (np_rroutingmet3) took  0.00 user, 0.00 sys, 0.00 elapsed, 22028.0 kbytes
+INFO (LBMISC-215513): Socket: connection with sd 22 closed
+
+INFO (REX-163511): Forked command: REX 10
+
+  body label 'VDD' from 'L2T0' at (8.3000,131.3000) missed body
+  body label 'clk_i' from 'L2T0' at (30.0000,262.0000) missed body
+  body label 'rstn_i' from 'L2T0' at (50.0000,262.0000) missed body
+  body label 'we_i' from 'L2T0' at (70.0000,262.0000) missed body
+  body label 'addr_i<0>' from 'L2T0' at (90.0000,262.0000) missed body
+  INFO (REX-163527): 8 body labels from 'L2T0' missed body
+  
+  rex (np_rroutingmet2) took  0.01 user, 0.00 sys, 0.00 elapsed, 22696.0 kbytes
+INFO (LBMISC-215513): Socket: connection with sd 24 closed
+
+INFO (REX-163511): Forked command: REX 11
+
+  rex (np_rroutingmet3) took  0.00 user, 0.01 sys, 0.00 elapsed, 22616.0 kbytes
+INFO (LBMISC-215513): Socket: connection with sd 23 closed
+
+INFO (REX-163511): Forked command: REX 9
+
+  rex (np_rroutingmet2) took  0.01 user, 0.01 sys, 0.00 elapsed, 22668.0 kbytes
+INFO (LBMISC-215513): Socket: connection with sd 19 closed
+
+INFO (REX-163511): Forked command: REX 7
+
+  rex (np_rroutingpoly) took  0.05 user, 0.01 sys, 0.00 elapsed, 22720.0 kbytes
+INFO (LBMISC-215513): Socket: connection with sd 21 closed
+
+INFO (REX-163511): Forked command: REX 8
+
+  rex (np_rroutingpoly) took  0.06 user, 0.01 sys, 0.00 elapsed, 22736.0 kbytes
+INFO (LBMISC-215513): Socket: connection with sd 20 closed
+
+INFO (REX-163511): Forked command: REX 6
+
+  body label 'VDD' from 'L1T0' at (1.5000,111.8000) missed body
+  body label 'VSS' from 'L1T0' at (1.5000,137.8000) missed body
+  body label 'VDD' from 'L1T0' at (4.9000,111.8000) missed body
+  body label 'VSS' from 'L1T0' at (6.7000,137.8000) missed body
+  body label 'VSS' from 'L1T0' at (259.3000,137.8000) missed body
+  INFO (REX-163527): 8 body labels from 'L1T0' missed body
+  
+  rex (np_rroutingmet1) took  0.07 user, 0.01 sys, 0.00 elapsed, 22824.0 kbytes
+INFO (LBMISC-215513): Socket: connection with sd 18 closed
+
+INFO (REX-163511): Forked command: REX 5
+
+  rex (np_rroutingmet1) took  0.07 user, 0.00 sys, 0.00 elapsed, 24252.0 kbytes
+INFO (REX-163634): Forking "REX 13": rexmerge 
+
+rexmerge -V -N NET -ls slab -n mprexazfUjM9,mprexa1Rgtt7,mprexabKcGa5,mprexaZpIVR2 -b np_rroutingpoly,np_rroutingmet1,np_rroutingmet2,np_rroutingmet3 -l ,L1T0,L2T0,L3T0 np_rroutingpoly.res,np_rroutingmet1.res,np_rroutingmet2.res,np_rroutingmet3.res 
+INFO (REX-163511): Forked command: REX 13
+
+  rexmerge took  0.00 user, 0.00 sys, 0.00 elapsed, 3508.0 kbytes
+rex took  1.77 user, 0.26 sys, 0.00 elapsed, 22068.0 kbytes
+INFO (ASSREXT-35320): *** Command L462 'rex' finished
+
+R stage took  1.92 user, 0.27 sys, 1.00 elapsed, 4652.0 kbytes
+INFO (ASSREXT-35332): rex completed successfully at Mon Oct  5 23:00:35 2026
+
+INFO (ASSREXT-35333): Capacitance data preparation stage started at Mon Oct  5 23:00:35 2026
+
+INFO (ASSREXT-35323): tasks left are 75 
+
+INFO (ASSREXT-35309): *** Command L481 'stamp' starts on processor #1: 
+
+INFO (ASSREXT-35309): *** Command L483 'stamp' starts on processor #2: 
+
+INFO (ASSREXT-35309): *** Command L485 'stamp' starts on processor #3: 
+
+INFO (ASSREXT-35309): *** Command L491 'stamp' starts on processor #4: 
+
+INFO (ASSREXT-35309): *** Command L493 'stamp' starts on processor #5: 
+
+INFO (ASSREXT-35309): *** Command L487 'stamp' starts on processor #6: 
+
+INFO (ASSREXT-35309): *** Command L489 'stamp' starts on processor #7: 
+
+INFO (ASSREXT-35299): *** L473 '/bin/cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 74
+
+INFO (ASSREXT-35299): *** L474 '/bin/cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 73
+
+INFO (ASSREXT-35299): *** L475 '/bin/cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 72
+
+INFO (ASSREXT-35299): *** L500 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 71
+
+INFO (ASSREXT-35309): *** Command L501 'geom' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L501 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L501 'geom' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 70 
+
+INFO (ASSREXT-35309): *** Command L502 'epick' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L502 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L502 'epick' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 69 
+
+INFO (ASSREXT-35299): *** L503 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 68
+
+INFO (ASSREXT-35309): *** Command L504 'geom' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L504 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L504 'geom' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 67 
+
+INFO (ASSREXT-35309): *** Command L505 'epick' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L505 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L505 'epick' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 66 
+
+INFO (ASSREXT-35299): *** L506 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 65
+
+INFO (ASSREXT-35309): *** Command L507 'geom' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L507 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L507 'geom' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 64 
+
+INFO (ASSREXT-35309): *** Command L508 'epick' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L508 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L508 'epick' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 63 
+
+INFO (ASSREXT-35299): *** L509 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 62
+
+INFO (ASSREXT-35309): *** Command L510 'geom' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L510 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L510 'geom' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 61 
+
+INFO (ASSREXT-35309): *** Command L511 'epick' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L511 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L511 'epick' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 60 
+
+INFO (ASSREXT-35299): *** L512 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 59
+
+INFO (ASSREXT-35309): *** Command L513 'geom' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L513 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L513 'geom' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 58 
+
+INFO (ASSREXT-35309): *** Command L514 'epick' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L514 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L514 'epick' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 57 
+
+INFO (ASSREXT-35316): ****** For command L485 on processor #3:
+
+  stamp took  0.21 user, 0.06 sys, 0.00 elapsed, 272400.0 kbytes
+INFO (ASSREXT-35321): *** Command L485 'stamp' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 56 
+
+INFO (ASSREXT-35309): *** Command L486 'geom' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L483 on processor #2:
+
+  stamp took  0.21 user, 0.05 sys, 0.00 elapsed, 272424.0 kbytes
+INFO (ASSREXT-35321): *** Command L483 'stamp' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 55 
+
+INFO (ASSREXT-35309): *** Command L484 'geom' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L481 on processor #1:
+
+  stamp took  0.21 user, 0.06 sys, 0.00 elapsed, 272436.0 kbytes
+INFO (ASSREXT-35321): *** Command L481 'stamp' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 54 
+
+INFO (ASSREXT-35309): *** Command L482 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L486 on processor #3:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L486 'geom' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 53 
+
+INFO (ASSREXT-35316): ****** For command L484 on processor #2:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L484 'geom' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 52 
+
+INFO (ASSREXT-35316): ****** For command L482 on processor #1:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L482 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 51 
+
+INFO (ASSREXT-35316): ****** For command L487 on processor #6:
+
+  stamp took  0.26 user, 0.06 sys, 0.00 elapsed, 272912.0 kbytes
+INFO (ASSREXT-35321): *** Command L487 'stamp' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 50 
+
+INFO (ASSREXT-35299): *** L488 '/bin/cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 49
+
+INFO (ASSREXT-35316): ****** For command L491 on processor #4:
+
+  stamp took  0.25 user, 0.07 sys, 0.00 elapsed, 272892.0 kbytes
+INFO (ASSREXT-35321): *** Command L491 'stamp' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 48 
+
+INFO (ASSREXT-35299): *** L492 '/bin/cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 47
+
+INFO (ASSREXT-35316): ****** For command L493 on processor #5:
+
+  stamp took  0.25 user, 0.07 sys, 0.00 elapsed, 272888.0 kbytes
+INFO (ASSREXT-35321): *** Command L493 'stamp' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 46 
+
+INFO (ASSREXT-35299): *** L494 '/bin/cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 45
+
+INFO (ASSREXT-35316): ****** For command L489 on processor #7:
+
+  stamp took  0.26 user, 0.06 sys, 0.00 elapsed, 272908.0 kbytes
+INFO (ASSREXT-35321): *** Command L489 'stamp' finished on processor #7
+
+INFO (ASSREXT-35323): tasks left are 44 
+
+INFO (ASSREXT-35299): *** L490 '/bin/cp' executed directly
+
+INFO (ASSREXT-35307): tasks left are 43
+
+INFO (ASSREXT-35308): *** Command L520 'reconnect' starts: 
+
+reconnect took 0.30 user, 0.06 sys, 1.00 elapsed, 291156.0 kbytes
+INFO (ASSREXT-35320): *** Command L520 'reconnect' finished
+
+INFO (ASSREXT-35323): tasks left are 42 
+
+INFO (ASSREXT-35309): *** Command L525 'changeTransFileNameAP' starts on processor #1: 
+
+INFO (ASSREXT-35309): *** Command L526 'changeTransFileNameAP' starts on processor #2: 
+
+INFO (ASSREXT-35299): *** L533 'createLink' executed directly
+
+INFO (ASSREXT-35307): tasks left are 41
+
+INFO (ASSREXT-35299): *** L532 'createLink' executed directly
+
+INFO (ASSREXT-35307): tasks left are 40
+
+INFO (ASSREXT-35316): ****** For command L525 on processor #1:
+
+INFO (ASSREXT-35321): *** Command L525 'changeTransFileNameAP' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 39 
+
+INFO (ASSREXT-35316): ****** For command L526 on processor #2:
+
+INFO (ASSREXT-35321): *** Command L526 'changeTransFileNameAP' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 38 
+
+INFO (ASSREXT-35308): *** Command L534 'reconnect' starts: 
+
+reconnect took 0.15 user, 0.07 sys, 0.00 elapsed, 291104.0 kbytes
+INFO (ASSREXT-35320): *** Command L534 'reconnect' finished
+
+INFO (ASSREXT-35323): tasks left are 37 
+
+INFO (ASSREXT-35309): *** Command L570 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35309): *** Command L560 'grow' starts on processor #2: 
+
+INFO (ASSREXT-35309): *** Command L571 'geom' starts on processor #3: 
+
+INFO (ASSREXT-35309): *** Command L545 'geom' starts on processor #4: 
+
+INFO (ASSREXT-35309): *** Command L548 'geom' starts on processor #5: 
+
+INFO (ASSREXT-35309): *** Command L551 'geom' starts on processor #6: 
+
+INFO (ASSREXT-35309): *** Command L554 'geom' starts on processor #7: 
+
+INFO (ASSREXT-35309): *** Command L563 'createEmptyLayer' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L571 on processor #3:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L571 'geom' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 36 
+
+INFO (ASSREXT-35309): *** Command L564 'createEmptyLayer' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L570 on processor #1:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3212.0 kbytes
+INFO (ASSREXT-35321): *** Command L570 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 35 
+
+INFO (ASSREXT-35309): *** Command L572 'grow' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L563 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L563 'createEmptyLayer' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 34 
+
+INFO (ASSREXT-35309): *** Command L586 'geom' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L560 on processor #2:
+
+  grow took  0.00 user, 0.00 sys, 0.00 elapsed, 2704.0 kbytes
+  sort edges took  0.00 user, 0.00 sys, 0.00 elapsed, 3108.0 kbytes
+INFO (ASSREXT-35321): *** Command L560 'grow' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 33 
+
+INFO (ASSREXT-35309): *** Command L561 'geom' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L564 on processor #3:
+
+INFO (ASSREXT-35321): *** Command L564 'createEmptyLayer' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 32 
+
+INFO (ASSREXT-35309): *** Command L544 'geom' starts on processor #3: 
+
+INFO (ASSREXT-35316): ****** For command L554 on processor #7:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L554 'geom' finished on processor #7
+
+INFO (ASSREXT-35323): tasks left are 31 
+
+INFO (ASSREXT-35309): *** Command L547 'geom' starts on processor #7: 
+
+INFO (ASSREXT-35316): ****** For command L551 on processor #6:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3212.0 kbytes
+INFO (ASSREXT-35321): *** Command L551 'geom' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 30 
+
+INFO (ASSREXT-35309): *** Command L550 'geom' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L572 on processor #1:
+
+  grow took  0.00 user, 0.00 sys, 0.00 elapsed, 2448.0 kbytes
+INFO (ASSREXT-35321): *** Command L572 'grow' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 29 
+
+INFO (ASSREXT-35309): *** Command L573 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L573 on processor #1:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L573 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 28 
+
+INFO (ASSREXT-35309): *** Command L574 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L586 on processor #8:
+
+INFO (ASSREXT-35321): *** Command L586 'geom' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 27 
+
+INFO (ASSREXT-35309): *** Command L553 'geom' starts on processor #8: 
+
+INFO (ASSREXT-35316): ****** For command L550 on processor #6:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3480.0 kbytes
+INFO (ASSREXT-35321): *** Command L550 'geom' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 26 
+
+INFO (ASSREXT-35309): *** Command L537 'netprint' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L574 on processor #1:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L574 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 25 
+
+INFO (ASSREXT-35309): *** Command L576 'grow' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L537 on processor #6:
+
+INFO (ASSREXT-35321): *** Command L537 'netprint' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 24 
+
+INFO (ASSREXT-35309): *** Command L655 'emerge' starts on processor #6: 
+
+INFO (ASSREXT-35316): ****** For command L545 on processor #4:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 3480.0 kbytes
+INFO (ASSREXT-35321): *** Command L545 'geom' finished on processor #4
+
+INFO (ASSREXT-35323): tasks left are 23 
+
+INFO (ASSREXT-35316): ****** For command L561 on processor #2:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L561 'geom' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 22 
+
+INFO (ASSREXT-35309): *** Command L562 'geom' starts on processor #2: 
+
+INFO (ASSREXT-35316): ****** For command L553 on processor #8:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3480.0 kbytes
+INFO (ASSREXT-35321): *** Command L553 'geom' finished on processor #8
+
+INFO (ASSREXT-35323): tasks left are 21 
+
+INFO (ASSREXT-35316): ****** For command L576 on processor #1:
+
+  grow took  0.00 user, 0.00 sys, 0.00 elapsed, 2444.0 kbytes
+INFO (ASSREXT-35321): *** Command L576 'grow' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 20 
+
+INFO (ASSREXT-35316): ****** For command L655 on processor #6:
+
+  emerge took 0.00 user, 0.00 sys, 0.00 elapsed, 2160.0 kbytes
+INFO (ASSREXT-35321): *** Command L655 'emerge' finished on processor #6
+
+INFO (ASSREXT-35323): tasks left are 19 
+
+INFO (ASSREXT-35316): ****** For command L548 on processor #5:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 3476.0 kbytes
+INFO (ASSREXT-35321): *** Command L548 'geom' finished on processor #5
+
+INFO (ASSREXT-35323): tasks left are 18 
+
+INFO (ASSREXT-35316): ****** For command L544 on processor #3:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 3744.0 kbytes
+INFO (ASSREXT-35321): *** Command L544 'geom' finished on processor #3
+
+INFO (ASSREXT-35323): tasks left are 17 
+
+INFO (ASSREXT-35316): ****** For command L562 on processor #2:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 3212.0 kbytes
+INFO (ASSREXT-35321): *** Command L562 'geom' finished on processor #2
+
+INFO (ASSREXT-35323): tasks left are 16 
+
+INFO (ASSREXT-35309): *** Command L575 'xytoebbox' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L547 on processor #7:
+
+  geom took  0.02 user, 0.00 sys, 0.00 elapsed, 4008.0 kbytes
+INFO (ASSREXT-35321): *** Command L547 'geom' finished on processor #7
+
+INFO (ASSREXT-35323): tasks left are 15 
+
+INFO (ASSREXT-35316): ****** For command L575 on processor #1:
+
+INFO (ASSREXT-35321): *** Command L575 'xytoebbox' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 14 
+
+INFO (ASSREXT-35309): *** Command L577 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L577 on processor #1:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L577 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 13 
+
+INFO (ASSREXT-35309): *** Command L578 'epick' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L578 on processor #1:
+
+  epick took  0.00 user, 0.00 sys, 0.00 elapsed, 2196.0 kbytes
+INFO (ASSREXT-35321): *** Command L578 'epick' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 12 
+
+INFO (ASSREXT-35309): *** Command L579 'grow' starts on processor #1: 
+
+INFO (ASSREXT-35299): *** L592 'mv' executed directly
+
+INFO (ASSREXT-35307): tasks left are 11
+
+INFO (ASSREXT-35316): ****** For command L579 on processor #1:
+
+  grow took  0.00 user, 0.00 sys, 0.00 elapsed, 2452.0 kbytes
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L579 'grow' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 10 
+
+INFO (ASSREXT-35309): *** Command L580 'stamp' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L580 on processor #1:
+
+INFO (ASSREXT-35321): *** Command L580 'stamp' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 9 
+
+INFO (ASSREXT-35309): *** Command L581 'grow' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L581 on processor #1:
+
+  grow took  0.00 user, 0.00 sys, 0.00 elapsed, 2692.0 kbytes
+  sort edges took  0.00 user, 0.00 sys, 0.00 elapsed, 2804.0 kbytes
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3216.0 kbytes
+INFO (ASSREXT-35321): *** Command L581 'grow' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 8 
+
+INFO (ASSREXT-35309): *** Command L582 'emerge' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L582 on processor #1:
+
+  emerge took 0.00 user, 0.00 sys, 0.00 elapsed, 2156.0 kbytes
+INFO (ASSREXT-35321): *** Command L582 'emerge' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 7 
+
+INFO (ASSREXT-35309): *** Command L583 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L583 on processor #1:
+
+  geom took  0.00 user, 0.00 sys, 0.00 elapsed, 3212.0 kbytes
+INFO (ASSREXT-35321): *** Command L583 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 6 
+
+INFO (ASSREXT-35309): *** Command L585 'geom' starts on processor #1: 
+
+INFO (ASSREXT-35299): *** L584 '/bin/rm' executed directly
+
+INFO (ASSREXT-35307): tasks left are 5
+
+INFO (ASSREXT-35316): ****** For command L585 on processor #1:
+
+  geom took  0.01 user, 0.00 sys, 0.00 elapsed, 3480.0 kbytes
+INFO (ASSREXT-35321): *** Command L585 'geom' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 4 
+
+Capacitance data preparation stage took  2.63 user, 0.80 sys, 1.00 elapsed, 4664.0 kbytes
+INFO (ASSREXT-35334): Capacitance data preparation stage completed successfully at Mon Oct  5 23:00:36 2026
+
+INFO (ASSREXT-35335): pax16 started at Mon Oct  5 23:00:36 2026
+
+INFO (ASSREXT-35308): *** Command L661 'pax16' starts: 
+
+INFO (PAXSXTN-142063): Starting "SIP 2": sip 
+
+INFO (PAXSXTN-142063): Starting "SIP 1": sip 
+
+INFO (PAXSXTN-142063): Starting "SIP 3": sip 
+
+INFO (PAXSXTN-142063): Starting "SIP 4": sip 
+
+INFO (PAXSXTN-142061): Starting "PAX16 0": pax16 
+
+INFO (PAXSXTN-142061): Starting "PAX16 11": pax16 
+
+INFO (PAXSXTN-142061): Starting "PAX16 12": pax16 
+
+INFO (PAXSXTN-142061): Starting "PAX16 13": pax16 
+
+INFO (PAXSXTN-142068): Forked command: SIP 4
+
+  
+  exec: sip -NEWP -G -sw3dbit 2,1 -mlc_num 0 -V -cgnd 12 -s -o -sub 2 -mlc met1,met2,met2cap -n 6 -i 0,6.001 -b met2cap,met2,met1,poly2,poly1,pdiff,fox -j 0.6 -Maxw 9 -p met3,key 0,6 - met3.sip 
+  2d sip generation took  0.01 user, 0.01 sys, 0.00 elapsed, 23212.0 kbytes
+INFO (PAXSXTN-142061): Starting "PAX16 14": pax16 
+
+INFO (PAXSXTN-142068): Forked command: SIP 3
+
+  
+  exec: sip -NEWP -G -sw3dbit 1,2 -mlc_num 2 -mlc_top 8,6 -V -cgnd 12 -s -o -sub 2 -mlc poly2,met1 -n 5 -i 0,5.001 -b met1,poly2,poly1,pdiff,fox -t met2cap,met3 -j 0.6 -Maxw 9 -p met2,key 0,5 - met2.sip 
+  2d sip generation took  0.01 user, 0.01 sys, 0.00 elapsed, 23216.0 kbytes
+INFO (PAXSXTN-142061): Starting "PAX16 5": pax16 
+
+INFO (PAXSXTN-142067): Forked command: PAX16 13
+
+  pax16 took  0.07 user, 0.01 sys, 0.00 elapsed, 22944.0 kbytes
+INFO (PAXSXTN-142061): Starting "PAX16 10": pax16 
+
+INFO (PAXSXTN-142067): Forked command: PAX16 12
+
+  pax16 took  0.07 user, 0.02 sys, 0.00 elapsed, 22944.0 kbytes
+INFO (PAXSXTN-142061): Starting "PAX16 3": pax16 
+
+INFO (PAXSXTN-142068): Forked command: SIP 1
+
+  
+  exec: sip -NEWP -G -mlc_num 2 -mlc_top 6.5,4.5 -V -cgnd 12 -s -o -sub 2 -cp poly1,capgen_gate,pdiff -n 4.5 -i 0,4.501 -b pdiff,fox -t poly2,met1,met2,met2cap,met3 -j 0.35 -Maxw 5.25 -p poly1,key 0,4.5 - poly1.sip 
+  2d sip generation took  0.08 user, 0.01 sys, 0.00 elapsed, 25596.0 kbytes
+INFO (PAXSXTN-142061): Starting "PAX16 1": pax16 
+
+INFO (PAXSXTN-142068): Forked command: SIP 2
+
+  
+  exec: sip -NEWP -G -mlc_num 3 -mlc_top 5,8,6 -V -cgnd 12 -s -o -sub 2 -mlc poly1,poly2 -n 4.5 -i 0,4.501 -b poly2,poly1,pdiff,fox -t met2,met2cap,met3 -j 0.5 -Maxw 7.5 -p met1,key 0,4.5 - met1.sip 
+  2d sip generation took  0.10 user, 0.01 sys, 0.00 elapsed, 27176.0 kbytes
+INFO (PAXSXTN-142061): Starting "PAX16 8": pax16 
+
+INFO (PAXSXTN-142067): Forked command: PAX16 10
+
+  WARNING (PAXSXTN-142126): Techfile doesn't include mimcap layer models. This might result in bad C accuracy on and around mimcap layers. If the techfile was generated before 8.1.0, regenerate it with 8.1.0 or later version. If it is already generated with 8.1.0 or later versions, contact Cadence Help Desk for assistance
+  
+  pax16 took  0.00 user, 0.00 sys, 0.00 elapsed, 23012.0 kbytes
+INFO (PAXSXTN-142061): Starting "PAX16 7": pax16 
+
+INFO (PAXSXTN-142067): Forked command: PAX16 0
+
+  pax16 took  0.15 user, 0.01 sys, 0.00 elapsed, 28368.0 kbytes
+INFO (PAXSXTN-142061): Starting "PAX16 6": pax16 
+
+INFO (PAXSXTN-142067): Forked command: PAX16 5
+
+  pax16 took  0.15 user, 0.03 sys, 0.00 elapsed, 30928.0 kbytes
+INFO (PAXSXTN-142061): Starting "PAX16 2": pax16 
+
+INFO (PAXSXTN-142067): Forked command: PAX16 3
+
+  WARNING (PAXSXTN-142126): Techfile doesn't include mimcap layer models. This might result in bad C accuracy on and around mimcap layers. If the techfile was generated before 8.1.0, regenerate it with 8.1.0 or later version. If it is already generated with 8.1.0 or later versions, contact Cadence Help Desk for assistance
+  
+  pax16 took  0.15 user, 0.00 sys, 0.00 elapsed, 40096.0 kbytes
+INFO (PAXSXTN-142061): Starting "PAX16 9": pax16 
+
+INFO (PAXSXTN-142067): Forked command: PAX16 9
+
+  WARNING (PAXSXTN-142126): Techfile doesn't include mimcap layer models. This might result in bad C accuracy on and around mimcap layers. If the techfile was generated before 8.1.0, regenerate it with 8.1.0 or later version. If it is already generated with 8.1.0 or later versions, contact Cadence Help Desk for assistance
+  
+  pax16 took  0.00 user, 0.00 sys, 0.00 elapsed, 40096.0 kbytes
+INFO (PAXSXTN-142061): Starting "PAX16 4": pax16 
+
+INFO (PAXSXTN-142067): Forked command: PAX16 7
+
+  WARNING (PAXSXTN-142126): Techfile doesn't include mimcap layer models. This might result in bad C accuracy on and around mimcap layers. If the techfile was generated before 8.1.0, regenerate it with 8.1.0 or later version. If it is already generated with 8.1.0 or later versions, contact Cadence Help Desk for assistance
+  
+  pax16 took  0.25 user, 0.01 sys, 0.00 elapsed, 48756.0 kbytes
+INFO (PAXSXTN-142067): Forked command: PAX16 4
+
+  WARNING (PAXSXTN-142126): Techfile doesn't include mimcap layer models. This might result in bad C accuracy on and around mimcap layers. If the techfile was generated before 8.1.0, regenerate it with 8.1.0 or later version. If it is already generated with 8.1.0 or later versions, contact Cadence Help Desk for assistance
+  
+  pax16 took  0.13 user, 0.00 sys, 0.00 elapsed, 40096.0 kbytes
+INFO (PAXSXTN-142067): Forked command: PAX16 11
+
+  pax16 took  0.39 user, 0.03 sys, 0.00 elapsed, 29008.0 kbytes
+INFO (PAXSXTN-142067): Forked command: PAX16 14
+
+  pax16 took  0.37 user, 0.03 sys, 0.00 elapsed, 27356.0 kbytes
+INFO (PAXSXTN-142067): Forked command: PAX16 2
+
+  WARNING (PAXSXTN-142126): Techfile doesn't include mimcap layer models. This might result in bad C accuracy on and around mimcap layers. If the techfile was generated before 8.1.0, regenerate it with 8.1.0 or later version. If it is already generated with 8.1.0 or later versions, contact Cadence Help Desk for assistance
+  
+  pax16 took  0.32 user, 0.01 sys, 0.00 elapsed, 55236.0 kbytes
+INFO (PAXSXTN-142067): Forked command: PAX16 1
+
+  pax16 took  0.42 user, 0.03 sys, 0.00 elapsed, 49704.0 kbytes
+INFO (PAXSXTN-142067): Forked command: PAX16 8
+
+  pax16 took  0.49 user, 0.04 sys, 0.00 elapsed, 53868.0 kbytes
+INFO (PAXSXTN-142067): Forked command: PAX16 6
+
+  WARNING (PAXSXTN-142126): Techfile doesn't include mimcap layer models. This might result in bad C accuracy on and around mimcap layers. If the techfile was generated before 8.1.0, regenerate it with 8.1.0 or later version. If it is already generated with 8.1.0 or later versions, contact Cadence Help Desk for assistance
+  
+  pax16 took  0.43 user, 0.13 sys, 0.00 elapsed, 48816.0 kbytes
+INFO (PAXSXTN-142063): Starting "SIP 0": sip 
+
+INFO (PAXSXTN-142063): Starting "SIP 0": sip 
+
+INFO (PAXSXTN-142063): Starting "SIP 0": sip 
+
+INFO (PAXSXTN-142063): Starting "SIP 0": sip 
+
+INFO (PAXSXTN-142063): Starting "SIP 0": sip 
+
+INFO (PAXSXTN-142063): Starting "SIP 0": sip 
+
+INFO (PAXSXTN-142063): Starting "SIP 0": sip 
+
+INFO (PAXSXTN-142063): Starting "SIP 0": sip 
+
+INFO (PAXSXTN-142046): exec mergecap -rcxlvs rcxtolvsmapfile -neg -shm_id pax16_153450 -hashsiz 43176 -c capfile.pax,capfile.sip_1,capfile.sip_11,capfile.sip_12,capfile.sip_13,capfile.sip_14,capfile.sip_5,capfile.sip_8 capfile
+
+pax16 took  3.95 user, 0.66 sys, 1.00 elapsed, 21544.0 kbytes
+INFO (ASSREXT-35320): *** Command L661 'pax16' finished
+
+C stage took 3.97 user, 0.67 sys, 1.00 elapsed, 4664.0 kbytes
+INFO (ASSREXT-35336): pax16 completed successfully at Mon Oct  5 23:00:37 2026
+
+INFO (ASSREXT-35337): Output stage started at Mon Oct  5 23:00:37 2026
+
+INFO (ASSREXT-35323): tasks left are 3 
+
+INFO (ASSREXT-35309): *** Command L673 'createDIODEModelFile' starts on processor #1: 
+
+INFO (ASSREXT-35316): ****** For command L673 on processor #1:
+
+INFO (ASSREXT-35321): *** Command L673 'createDIODEModelFile' finished on processor #1
+
+INFO (ASSREXT-35323): tasks left are 2 
+
+INFO (ASSREXT-35308): *** Command L679 'xreduce' starts: 
+
+INFO (XREDUCE-199121): starting rmfloat to remove 1442 floating nets
+
+INFO (RMFLOATBASE-166006): total cap before = 6.55406e-12, after = 6.55406e-12
+
+rmfloat took 0.05 user, 0.01 sys, 0.00 elapsed, 14132.0 kbytes
+INFO (XREDUCE-199122): rmfloat option removed 1442 floating nets
+
+xreduce data preparation took 0.09 user, 0.08 sys, 1.00 elapsed, 14448.0 kbytes
+INFO (XREDUCE-199138): Command L1 'xreduce' starts on processor #1: time:Mon Oct  5 23:00:38 2026 partition: 1
+
+INFO (XREDUCE-199138): Command L2 'xreduce' starts on processor #2: time:Mon Oct  5 23:00:38 2026 partition: 2
+
+INFO (XREDUCE-199138): Command L3 'xreduce' starts on processor #3: time:Mon Oct  5 23:00:38 2026 partition: 3
+
+INFO (XREDUCE-199138): Command L4 'xreduce' starts on processor #4: time:Mon Oct  5 23:00:38 2026 partition: 4
+
+INFO (XREDUCE-199138): Command L5 'xreduce' starts on processor #5: time:Mon Oct  5 23:00:38 2026 partition: 5
+
+INFO (XREDUCE-199138): Command L6 'xreduce' starts on processor #6: time:Mon Oct  5 23:00:38 2026 partition: 6
+
+INFO (XREDUCE-199138): Command L7 'xreduce' starts on processor #7: time:Mon Oct  5 23:00:38 2026 partition: 7
+
+INFO (XREDUCE-199138): Command L8 'xreduce' starts on processor #8: time:Mon Oct  5 23:00:38 2026 partition: 8
+
+INFO (XREDUCE-199139): Command L2 'xreduce' finished on processor #2: time:Mon Oct  5 23:00:38 2026 partition: 2
+
+INFO (XREDUCE-199141): Forked command: xreduce 2
+
+  INFO (XREDUCE-199107): Total number of resistors is 4886
+  
+  INFO (XREDUCE-199108): d1 option renamed 0 nets
+  
+  INFO (XREDUCE-199109): minR option removed 1296 resistors (27%)
+  
+  INFO (XREDUCE-199113): danglingR option removed 206 resistors
+  
+  INFO (XREDUCE-199107): Total number of resistors is 3023
+  
+  INFO (XREDUCE-199108): d1 option renamed 0 nets
+  
+  xreduce took 0.05 user, 0.02 sys, 0.00 elapsed, 20536.0 kbytes
+INFO (XREDUCE-199139): Command L4 'xreduce' finished on processor #4: time:Mon Oct  5 23:00:38 2026 partition: 4
+
+INFO (XREDUCE-199141): Forked command: xreduce 4
+
+  INFO (XREDUCE-199107): Total number of resistors is 4849
+  
+  INFO (XREDUCE-199108): d1 option renamed 0 nets
+  
+  INFO (XREDUCE-199109): minR option removed 2066 resistors (43%)
+  
+  INFO (XREDUCE-199113): danglingR option removed 0 resistors
+  
+  INFO (XREDUCE-199107): Total number of resistors is 1819
+  
+  INFO (XREDUCE-199108): d1 option renamed 109 nets
+  
+  xreduce took 0.04 user, 0.02 sys, 0.00 elapsed, 20748.0 kbytes
+INFO (XREDUCE-199139): Command L6 'xreduce' finished on processor #6: time:Mon Oct  5 23:00:38 2026 partition: 6
+
+INFO (XREDUCE-199141): Forked command: xreduce 6
+
+  INFO (XREDUCE-199107): Total number of resistors is 4836
+  
+  INFO (XREDUCE-199108): d1 option renamed 0 nets
+  
+  INFO (XREDUCE-199109): minR option removed 1788 resistors (37%)
+  
+  INFO (XREDUCE-199113): danglingR option removed 12 resistors
+  
+  INFO (XREDUCE-199107): Total number of resistors is 2722
+  
+  INFO (XREDUCE-199108): d1 option renamed 340 nets
+  
+  xreduce took 0.05 user, 0.02 sys, 0.00 elapsed, 20724.0 kbytes
+INFO (XREDUCE-199139): Command L8 'xreduce' finished on processor #8: time:Mon Oct  5 23:00:38 2026 partition: 8
+
+INFO (XREDUCE-199141): Forked command: xreduce 8
+
+  INFO (XREDUCE-199107): Total number of resistors is 4689
+  
+  INFO (XREDUCE-199108): d1 option renamed 0 nets
+  
+  INFO (XREDUCE-199109): minR option removed 1922 resistors (41%)
+  
+  INFO (XREDUCE-199113): danglingR option removed 0 resistors
+  
+  INFO (XREDUCE-199107): Total number of resistors is 2447
+  
+  INFO (XREDUCE-199108): d1 option renamed 238 nets
+  
+  xreduce took 0.05 user, 0.02 sys, 0.00 elapsed, 18652.0 kbytes
+INFO (XREDUCE-199139): Command L1 'xreduce' finished on processor #1: time:Mon Oct  5 23:00:38 2026 partition: 1
+
+INFO (XREDUCE-199141): Forked command: xreduce 1
+
+  INFO (XREDUCE-199107): Total number of resistors is 4867
+  
+  INFO (XREDUCE-199108): d1 option renamed 0 nets
+  
+  INFO (XREDUCE-199109): minR option removed 1153 resistors (24%)
+  
+  INFO (XREDUCE-199113): danglingR option removed 210 resistors
+  
+  INFO (XREDUCE-199107): Total number of resistors is 3275
+  
+  INFO (XREDUCE-199108): d1 option renamed 0 nets
+  
+  xreduce took 0.05 user, 0.02 sys, 0.00 elapsed, 18584.0 kbytes
+INFO (XREDUCE-199139): Command L7 'xreduce' finished on processor #7: time:Mon Oct  5 23:00:38 2026 partition: 7
+
+INFO (XREDUCE-199141): Forked command: xreduce 7
+
+  INFO (XREDUCE-199107): Total number of resistors is 4834
+  
+  INFO (XREDUCE-199108): d1 option renamed 0 nets
+  
+  INFO (XREDUCE-199109): minR option removed 2064 resistors (43%)
+  
+  INFO (XREDUCE-199113): danglingR option removed 0 resistors
+  
+  INFO (XREDUCE-199107): Total number of resistors is 2427
+  
+  INFO (XREDUCE-199108): d1 option renamed 234 nets
+  
+  xreduce took 0.04 user, 0.02 sys, 0.00 elapsed, 20468.0 kbytes
+INFO (XREDUCE-199139): Command L3 'xreduce' finished on processor #3: time:Mon Oct  5 23:00:38 2026 partition: 3
+
+INFO (XREDUCE-199141): Forked command: xreduce 3
+
+  INFO (XREDUCE-199107): Total number of resistors is 4845
+  
+  INFO (XREDUCE-199108): d1 option renamed 0 nets
+  
+  INFO (XREDUCE-199109): minR option removed 2112 resistors (44%)
+  
+  INFO (XREDUCE-199113): danglingR option removed 0 resistors
+  
+  INFO (XREDUCE-199107): Total number of resistors is 1584
+  
+  INFO (XREDUCE-199108): d1 option renamed 40 nets
+  
+  xreduce took 0.04 user, 0.02 sys, 0.00 elapsed, 18648.0 kbytes
+INFO (XREDUCE-199139): Command L5 'xreduce' finished on processor #5: time:Mon Oct  5 23:00:38 2026 partition: 5
+
+INFO (XREDUCE-199141): Forked command: xreduce 5
+
+  INFO (XREDUCE-199107): Total number of resistors is 4832
+  
+  INFO (XREDUCE-199108): d1 option renamed 0 nets
+  
+  INFO (XREDUCE-199109): minR option removed 2149 resistors (44%)
+  
+  INFO (XREDUCE-199113): danglingR option removed 23 resistors
+  
+  INFO (XREDUCE-199107): Total number of resistors is 1934
+  
+  INFO (XREDUCE-199108): d1 option renamed 296 nets
+  
+  xreduce took 0.05 user, 0.02 sys, 0.00 elapsed, 20296.0 kbytes
+xreduce DP took 0.49 user, 0.26 sys, 0.00 elapsed, 14608.0 kbytes
+INFO (XREDUCE-199054): Total number of capacitors in capfile is 126436
+
+INFO (XREDUCE-199052): mergecap required for 17803 (41%) of 43173 nets
+
+xreduce mergecap and others took 0.02 user, 0.02 sys, 0.00 elapsed, 23376.0 kbytes
+xreduce took 0.60 user, 0.36 sys, 1.00 elapsed, 23376.0 kbytes
+INFO (ASSREXT-35320): *** Command L679 'xreduce' finished
+
+INFO (ASSREXT-35323): tasks left are 1 
+
+INFO (ASSREXT-35308): *** Command L692 'dspfgen' starts: 
+
+dspfgen data preparation took 0.02 user, 0.01 sys, 0.00 elapsed, 28556.0 kbytes
+INFO (EXTDSPF-211943): Command L1 'dspfgen' starts on processor #1: time:Mon Oct  5 23:00:38 2026 partition: 1
+
+INFO (EXTDSPF-211943): Command L2 'dspfgen' starts on processor #2: time:Mon Oct  5 23:00:38 2026 partition: 2
+
+INFO (EXTDSPF-211943): Command L3 'dspfgen' starts on processor #3: time:Mon Oct  5 23:00:38 2026 partition: 3
+
+INFO (EXTDSPF-211943): Command L4 'dspfgen' starts on processor #4: time:Mon Oct  5 23:00:38 2026 partition: 4
+
+INFO (EXTDSPF-211943): Command L5 'dspfgen' starts on processor #5: time:Mon Oct  5 23:00:38 2026 partition: 5
+
+INFO (EXTDSPF-211943): Command L6 'dspfgen' starts on processor #6: time:Mon Oct  5 23:00:38 2026 partition: 6
+
+INFO (EXTDSPF-211943): Command L7 'dspfgen' starts on processor #7: time:Mon Oct  5 23:00:38 2026 partition: 7
+
+INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D0"
+
+INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD0" renamed "DD0_unmatched"
+
+INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D0"
+
+INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD0" renamed "DD0_unmatched"
+
+INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D0"
+
+INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD0" renamed "DD0_unmatched"
+
+INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D1"
+
+INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD1" renamed "DD1_unmatched"
+
+INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D1"
+
+INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD1" renamed "DD1_unmatched"
+
+INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D1"
+
+INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD1" renamed "DD1_unmatched"
+
+INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D2"
+
+INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD2" renamed "DD2_unmatched"
+
+INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D2"
+
+INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD2" renamed "DD2_unmatched"
+
+INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D2"
+
+INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD2" renamed "DD2_unmatched"
+
+INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D3"
+
+INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD3" renamed "DD3_unmatched"
+
+dspfgen instance writing took 0.03 user, 0.01 sys, 0.00 elapsed, 29840.0 kbytes
+INFO (EXTDSPF-211944): Command L7 'dspfgen' finished on processor #7: time:Mon Oct  5 23:00:38 2026 partition: 7
+
+INFO (EXTDSPF-221951): Forked command: dspfgen 7
+
+  INFO (EXTDSPF-221508): slab: Lab net 17002 out of sync bnet=-2509 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 13350 out of sync bnet=-2509 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 6838 out of sync bnet=-2509 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 17046 out of sync bnet=-2509 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 13394 out of sync bnet=-2509 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 6886 out of sync bnet=-2509 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 17129 out of sync bnet=-2509 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 13477 out of sync bnet=-2509 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 5074 out of sync bnet=-2509 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 17168 out of sync bnet=-2509 
+  
+  dspfgen NET printing took 0.02 user, 0.00 sys, 0.00 elapsed, 30752.0 kbytes
+INFO (EXTDSPF-211944): Command L3 'dspfgen' finished on processor #3: time:Mon Oct  5 23:00:38 2026 partition: 3
+
+INFO (EXTDSPF-221951): Forked command: dspfgen 3
+
+  INFO (EXTDSPF-221508): slab: Lab net 13160 out of sync bnet=-37 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 16812 out of sync bnet=-37 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 4907 out of sync bnet=-37 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 6736 out of sync bnet=-37 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 16832 out of sync bnet=-37 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 13180 out of sync bnet=-37 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 13161 out of sync bnet=-37 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 16813 out of sync bnet=-37 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 4908 out of sync bnet=-37 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 6722 out of sync bnet=-37 
+  
+  dspfgen NET printing took 0.05 user, 0.00 sys, 0.00 elapsed, 30832.0 kbytes
+INFO (EXTDSPF-211944): Command L4 'dspfgen' finished on processor #4: time:Mon Oct  5 23:00:38 2026 partition: 4
+
+INFO (EXTDSPF-221951): Forked command: dspfgen 4
+
+  INFO (EXTDSPF-221508): slab: Lab net 4625 out of sync bnet=-96 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 16264 out of sync bnet=-96 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 12612 out of sync bnet=-96 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 12066 out of sync bnet=-96 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 15718 out of sync bnet=-96 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 6184 out of sync bnet=-96 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 12080 out of sync bnet=-96 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 15732 out of sync bnet=-96 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 4364 out of sync bnet=-96 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 25804 out of sync bnet=-96 
+  
+  dspfgen NET printing took 0.05 user, 0.00 sys, 0.00 elapsed, 30820.0 kbytes
+INFO (EXTDSPF-211944): Command L2 'dspfgen' finished on processor #2: time:Mon Oct  5 23:00:38 2026 partition: 2
+
+INFO (EXTDSPF-221951): Forked command: dspfgen 2
+
+  INFO (EXTDSPF-221508): slab: Lab net 13303 out of sync bnet=-9 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 16955 out of sync bnet=-9 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 6806 out of sync bnet=-9 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 11519 out of sync bnet=-9 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 15171 out of sync bnet=-9 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 5911 out of sync bnet=-9 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 11528 out of sync bnet=-9 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 15180 out of sync bnet=-9 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 4090 out of sync bnet=-9 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 11052 out of sync bnet=-9 
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D0"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD0" renamed "DD0_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D1"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD1" renamed "DD1_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D2"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD2" renamed "DD2_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D3"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD3" renamed "DD3_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D4"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD4" renamed "DD4_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D5"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD5" renamed "DD5_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D6"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD6" renamed "DD6_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D7"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD7" renamed "DD7_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D8"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD8" renamed "DD8_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D9"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD9" renamed "DD9_unmatched"
+  
+  dspfgen NET printing took 0.06 user, 0.00 sys, 0.00 elapsed, 30828.0 kbytes
+INFO (EXTDSPF-211944): Command L6 'dspfgen' finished on processor #6: time:Mon Oct  5 23:00:38 2026 partition: 6
+
+INFO (EXTDSPF-221951): Forked command: dspfgen 6
+
+  INFO (EXTDSPF-221508): slab: Lab net 3553 out of sync bnet=-1490 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 14115 out of sync bnet=-1490 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 5378 out of sync bnet=-1490 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 14119 out of sync bnet=-1490 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 10467 out of sync bnet=-1490 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 17962 out of sync bnet=-1490 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 17966 out of sync bnet=-1490 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 30044 out of sync bnet=-1490 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 18020 out of sync bnet=-1490 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 18028 out of sync bnet=-1490 
+  
+  dspfgen NET printing took 0.05 user, 0.01 sys, 0.00 elapsed, 30792.0 kbytes
+INFO (EXTDSPF-211944): Command L1 'dspfgen' finished on processor #1: time:Mon Oct  5 23:00:38 2026 partition: 1
+
+INFO (EXTDSPF-221951): Forked command: dspfgen 1
+
+  INFO (EXTDSPF-221508): slab: Lab net 12243 out of sync bnet=-1 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 15895 out of sync bnet=-1 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 4448 out of sync bnet=-1 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 4379 out of sync bnet=-1 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 15764 out of sync bnet=-1 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 12112 out of sync bnet=-1 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 6203 out of sync bnet=-1 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 15765 out of sync bnet=-1 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 12113 out of sync bnet=-1 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 4314 out of sync bnet=-1 
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D0"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD0" renamed "DD0_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D1"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD1" renamed "DD1_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D2"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD2" renamed "DD2_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D3"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD3" renamed "DD3_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D4"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD4" renamed "DD4_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D5"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD5" renamed "DD5_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D6"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD6" renamed "DD6_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D7"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD7" renamed "DD7_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D8"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD8" renamed "DD8_unmatched"
+  
+  INFO (EXTDSPF-221741): dspf2db warning: No reference for dev "D9"
+  
+  INFO (EXTDSPF-221872): dspf2db warning: No reference for dev "DD9" renamed "DD9_unmatched"
+  
+  dspfgen NET printing took 0.06 user, 0.00 sys, 0.00 elapsed, 30856.0 kbytes
+INFO (EXTDSPF-211944): Command L5 'dspfgen' finished on processor #5: time:Mon Oct  5 23:00:38 2026 partition: 5
+
+INFO (EXTDSPF-221951): Forked command: dspfgen 5
+
+  INFO (EXTDSPF-221508): slab: Lab net 11874 out of sync bnet=-220 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 15526 out of sync bnet=-220 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 4265 out of sync bnet=-220 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 20411 out of sync bnet=-220 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 20391 out of sync bnet=-220 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 25987 out of sync bnet=-220 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 25016 out of sync bnet=-220 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 25017 out of sync bnet=-220 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 4190 out of sync bnet=-221 
+  
+  INFO (EXTDSPF-221508): slab: Lab net 15387 out of sync bnet=-221 
+  
+  dspfgen NET printing took 0.05 user, 0.00 sys, 0.00 elapsed, 30796.0 kbytes
+dspfgen subtasks termination took 0.37 user, 0.07 sys, 0.00 elapsed, 29856.0 kbytes
+dspfgen instance forwarding took 0.00 user, 0.00 sys, 0.00 elapsed, 30636.0 kbytes
+INFO (EXTDSPF-221045): 
+
+dspfgen cleanup took 0.00 user, 0.00 sys, 0.00 elapsed, 30712.0 kbytes
+dspfgen took:  0.42 user, 0.09 sys, 0.00 elapsed, 30712.0 kbytes
+INFO (ASSREXT-35320): *** Command L692 'dspfgen' finished
+
+Output stage took  1.11 user, 0.48 sys, 1.00 elapsed, 4664.0 kbytes
+INFO (ASSREXT-35338): Output stage completed successfully at Mon Oct  5 23:00:38 2026
+
+assura_rcx took:  0.00 user, 0.00 sys, 0.00 elapsed, 4664.0 kbytes
+INFO (LBRCXM-610): Extraction finished.
+
+INFO (LBRCXM-582): Checking in license of QTS300 21.20
+
+INFO (LBRCXM-985): Summary:
+ Number of CPUs requested:		8
+ Techfile(s):
+    ~/2D2_Group_5/virtuoso/pex/qrc_tech/qrcTechFile; process name: c35b3-typical
+ License(s) used:	QTS300 (x4)
+ Design data:
+    global nets:                  0
+    LVS nets:                     3285
+    signal nets:                  1843
+    floating nets:                1442
+    ground net name:              VSS
+ Reduction statistics:
+    Dangling Rs removed:          451
+    Merged Parallel Rs:           0
+    Rs shorted by min_res option: 14550
+    Merged Parallel Self Caps:    0
+    CCs filtered by minC option:  0
+    Shorted Incomplete Nets:      0
+ Output statistics:
+    R: 18693
+    C: 124888
+    L: 0
+
+
+INFO (LBRCXM-920): Host name and peak memory report
+ Host Name:                    dic2a.edlab.test
+ Peak memory used:             1913 MB (sampled at 15s intervals)
+
+INFO (LBRCXM-982): Floating net statistics in the design:
+
+INFO (LBRCXM-702): Run ended: Mon Oct  5 23:00:38 2026
+
+
+INFO (LBRCXM-805): Quantus run took:  15s user, 10s sys, 10s elapsed
+
+
+INFO (LBRCXM-708): *****  Quantus terminated normally  *****
+
+

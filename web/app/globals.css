@@ -1,0 +1,770 @@
+:root {
+  --bg: #0b0f24;
+  --panel: #121836;
+  --panel-2: #172045;
+  --edge: #2a3566;
+  --text: #e6ecf5;
+  --dim: #8a96b8;
+  --teal: #21918c;
+  --green: #5ec962;
+  --yellow: #fde725;
+  --red: #ff8a80;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.45 system-ui, "Segoe UI", sans-serif;
+}
+
+/* One screen, no page scroll: the tabs and the shared controls along the
+   top, then the open tab - its sidebar, which scrolls on its own if it
+   must, and its views, which share what height is left. */
+.app {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  height: 100vh;
+  height: 100dvh;
+  min-height: 480px;
+  padding: 10px 14px 14px;
+}
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.top h1 {
+  margin: 0;
+  font-size: 17px;
+  white-space: nowrap;
+}
+
+.top h1 span {
+  color: var(--yellow);
+}
+
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+}
+
+.tabs button {
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 6px 9px;
+  border-color: transparent;
+  background: transparent;
+  color: var(--dim);
+}
+
+.tabs button.on {
+  background: var(--panel-2);
+  border-color: var(--teal);
+  color: var(--yellow);
+}
+
+.global {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin-left: auto;
+}
+
+.global select,
+.global button {
+  font-size: 12.5px;
+  padding: 6px 9px;
+}
+
+.global .freeze.on {
+  border-color: var(--yellow);
+  color: var(--bg);
+  background: var(--yellow);
+  font-weight: 600;
+}
+
+.body {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 304px minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  gap: 16px;
+  min-height: 0;
+}
+
+.side {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 4px;
+  scrollbar-width: thin;
+  scrollbar-color: var(--edge) transparent;
+}
+
+.lede {
+  margin: 2px 0 0;
+  color: var(--dim);
+}
+
+.note {
+  margin: 0;
+  color: var(--dim);
+  font-size: 12.5px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.field > span {
+  color: var(--dim);
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+select,
+button {
+  font: inherit;
+  color: var(--text);
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  padding: 6px 10px;
+}
+
+select {
+  max-width: 100%;
+}
+
+button {
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+button:hover:not(:disabled),
+select:hover:not(:disabled) {
+  border-color: var(--teal);
+}
+
+button:disabled,
+select:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+button.primary {
+  background: var(--teal);
+  border-color: var(--teal);
+  color: #04131a;
+  font-weight: 600;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--teal);
+}
+
+.pad {
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  touch-action: none;
+  align-self: flex-start;
+  flex: none;
+}
+
+.buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.answer {
+  font-size: 26px;
+  font-weight: 600;
+  min-height: 38px;
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+}
+
+.answer b {
+  color: var(--yellow);
+  font-size: 34px;
+}
+
+.answer small {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--dim);
+}
+
+.answer .err {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--red);
+}
+
+.stats {
+  margin: 0;
+  color: var(--dim);
+  font-variant-numeric: tabular-nums;
+  min-height: 42px;
+}
+
+.log {
+  flex: 1 0 48px;
+  margin: 0;
+  padding: 8px;
+  max-height: 110px;
+  overflow: auto;
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  color: var(--dim);
+  font-size: 11.5px;
+  white-space: pre-wrap;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  min-height: 0;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 8px 16px;
+}
+
+.toggle {
+  display: flex;
+}
+
+.toggle button {
+  border-radius: 0;
+  font-size: 12.5px;
+  padding: 7px 11px;
+}
+
+.toggle button + button {
+  margin-left: -1px;
+}
+
+.toggle button:first-child {
+  border-radius: 6px 0 0 6px;
+}
+
+.toggle button:last-child {
+  border-radius: 0 6px 6px 0;
+}
+
+.toggle button.on {
+  position: relative;
+  background: var(--panel-2);
+  border-color: var(--teal);
+  color: var(--yellow);
+}
+
+/* Who answers, when it isn't the model: the link to the CYD, or what the
+   simulated board is, and the drift correction. */
+.linkbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  padding: 6px 10px;
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  background: var(--panel);
+  font-size: 13px;
+}
+
+.linkbar button {
+  font-size: 13px;
+  padding: 4px 10px;
+}
+
+.linkbar button.stop {
+  border-color: var(--red);
+  color: var(--red);
+  font-weight: 600;
+}
+
+.linkbar button.stop:hover {
+  background: var(--red);
+  color: #04131a;
+}
+
+.linkbar .status {
+  flex: 1 1 280px;
+  color: var(--dim);
+}
+
+.linkbar.busy .status {
+  color: var(--text);
+}
+
+.linkbar.ok .status {
+  color: var(--green);
+}
+
+.linkbar.warn {
+  border-color: var(--yellow);
+}
+
+.linkbar.warn .status {
+  color: var(--yellow);
+}
+
+.linkbar.error {
+  border-color: var(--red);
+}
+
+.linkbar.error .status {
+  color: var(--red);
+}
+
+.linkbar select {
+  font-size: 13px;
+  padding: 3px 8px;
+}
+
+.linkbar .lastlog {
+  max-width: 320px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--dim);
+  font-family: ui-monospace, monospace;
+  font-size: 11.5px;
+}
+
+.toolbar .drift {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  align-self: center;
+  margin-left: auto;
+  white-space: nowrap;
+  font-size: 13px;
+}
+
+.views {
+  flex: 1;
+  display: grid;
+  grid-template-rows: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 12px;
+  min-height: 0;
+}
+
+.stack {
+  position: relative;
+  min-height: 0;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  background: radial-gradient(ellipse at 40% 30%, #141c40, var(--bg) 70%);
+  overflow: hidden;
+}
+
+.stack canvas {
+  display: block;
+  cursor: grab;
+}
+
+.stack.flat canvas {
+  cursor: default;
+}
+
+/* Over a view: what is being asked, the camera, and the colours. */
+.stack .caption {
+  position: absolute;
+  left: 12px;
+  top: 10px;
+  right: 230px;
+  color: var(--text);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  text-shadow: 0 1px 3px var(--bg);
+  pointer-events: none;
+}
+
+.stack .camera {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  display: flex;
+}
+
+.stack .camera button {
+  font-size: 12px;
+  padding: 4px 9px;
+  border-radius: 0;
+  background: rgba(18, 24, 54, 0.85);
+}
+
+.stack .camera button + button {
+  margin-left: -1px;
+}
+
+.stack .camera button:first-child {
+  border-radius: 6px 0 0 6px;
+}
+
+.stack .camera button:last-child {
+  border-radius: 0 6px 6px 0;
+}
+
+.stack .camera button.on {
+  position: relative;
+  border-color: var(--teal);
+  color: var(--yellow);
+}
+
+.stack .legend {
+  position: absolute;
+  left: 12px;
+  bottom: 9px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--dim);
+  font-size: 11.5px;
+  pointer-events: none;
+}
+
+.stack .legend i {
+  width: 120px;
+  height: 8px;
+  border-radius: 4px;
+  background: linear-gradient(90deg, #440154, #3b528b, #21918c, #5ec962, #fde725);
+}
+
+.maps {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 8px 10px;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  background: var(--panel);
+  scrollbar-width: thin;
+  scrollbar-color: var(--edge) transparent;
+}
+
+.maps canvas {
+  display: block;
+}
+
+/* A mode's tab: its scene fills the main column. */
+.main > .stack {
+  flex: 1;
+}
+
+.banner {
+  margin: 0;
+  padding: 6px 9px;
+  border-left: 3px solid var(--teal);
+  background: var(--panel);
+  border-radius: 0 6px 6px 0;
+  font-size: 13px;
+  min-height: 32px;
+}
+
+.score {
+  font-size: 15px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.score b {
+  font-size: 26px;
+  color: var(--yellow);
+}
+
+.score span {
+  margin-left: auto;
+  color: var(--dim);
+  font-size: 13px;
+}
+
+.buttons {
+  flex-wrap: wrap;
+}
+
+.buttons select {
+  flex: 1;
+  min-width: 0;
+}
+
+/* The ten digits: SCAN lights them as it asks; 3x3 and FEAT pick one. */
+.digits {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: 3px;
+}
+
+.digits .lamp,
+.digits button {
+  text-align: center;
+  padding: 5px 0;
+  border-radius: 5px;
+  border: 1px solid var(--edge);
+  background: var(--panel);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.digits .yes,
+.digits button.yes {
+  background: var(--green);
+  color: var(--bg);
+}
+
+.digits .no,
+.digits button.no {
+  background: #4a2030;
+}
+
+.digits .challenging,
+.digits button.on {
+  background: #ffb020;
+  color: var(--bg);
+}
+
+.digits .won {
+  background: var(--yellow);
+  color: var(--bg);
+}
+
+.digits .lost {
+  background: #6a4a10;
+}
+
+/* The relay neuron: the nine inputs as the relays hold them. */
+.neuron {
+  border: 1px solid var(--edge);
+  border-radius: 8px;
+  background: var(--panel);
+  padding: 8px 9px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-variant-numeric: tabular-nums;
+}
+
+.neuron-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.neuron-head span {
+  color: var(--dim);
+  font-size: 11.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.neuron-head small {
+  margin-left: auto;
+  color: var(--text);
+  font-size: 12px;
+  text-align: right;
+}
+
+.nine {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+}
+
+.nine > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4px;
+  padding: 3px 6px;
+  border-radius: 4px;
+  background: #1a2348;
+  font-size: 11.5px;
+  min-width: 0;
+}
+
+.nine > div b {
+  font-weight: 500;
+  color: var(--dim);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nine > div i {
+  font-style: normal;
+  color: var(--green);
+}
+
+.nine > div i.neg {
+  color: var(--red);
+}
+
+.nine > div.on {
+  background: #0e5f80;
+}
+
+.nine > div.on b {
+  color: #e8f8ff;
+}
+
+.nine.pick button {
+  padding: 8px 0;
+  font-size: 13px;
+}
+
+.nine.pick button.on {
+  background: #0e5f80;
+  border-color: #38c6ff;
+}
+
+.nine.ttt button {
+  height: 38px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.columns {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 3px;
+}
+
+.columns button {
+  padding: 8px 0;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.neuron-out {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12.5px;
+}
+
+.neuron-out .match {
+  padding: 0 7px;
+  border-radius: 4px;
+  background: #1a2348;
+  color: var(--dim);
+}
+
+.neuron-out .match.yes {
+  background: var(--yellow);
+  color: var(--bg);
+  font-weight: 600;
+}
+
+.neuron-out .match.off {
+  outline: 2px solid var(--red);
+}
+
+.neuron-count {
+  margin: 0;
+  color: var(--dim);
+  font-size: 11.5px;
+}
+
+.neuron-count b {
+  color: var(--red);
+  font-weight: 500;
+}
+
+.truth {
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  width: 100%;
+}
+
+.truth th,
+.truth td {
+  border: 1px solid var(--edge);
+  padding: 3px 6px;
+  text-align: center;
+}
+
+.truth th {
+  color: var(--dim);
+  font-weight: 500;
+  font-size: 12px;
+}
+
+.truth td.yes {
+  background: #1e4a2a;
+  color: var(--green);
+}
+
+.truth td.no {
+  background: #4a2030;
+  color: var(--red);
+}
+
+.curve {
+  width: 100%;
+  height: 48px;
+  background: var(--panel);
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+}
+
+.curve text {
+  fill: var(--dim);
+  font-size: 9px;
+}
+
+/* Narrow screens: one column, and the page scrolls. */
+@media (max-width: 860px) {
+  .app {
+    height: auto;
+  }
+
+  .body {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+  }
+
+  .main > .stack {
+    min-height: 380px;
+  }
+
+  .side {
+    overflow: visible;
+  }
+
+  .views {
+    grid-template-rows: 380px auto;
+  }
+
+  .maps {
+    overflow: visible;
+  }
+}

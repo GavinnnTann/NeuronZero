@@ -1,0 +1,7 @@
+Removed Pin From Net: NetName=GND Pin=C11-2
+Removed Pin From Net: NetName=5V Pin=R15-2
+Removed Pin From Net: NetName=GND Pin=R16-1
+Added Pin To Net: NetName=AGND Pin=C11-2
+Added Pin To Net: NetName=AVCC Pin=R15-2
+Added Pin To Net: NetName=AGND Pin=R16-1
+Added Pin To Net: NetName=5V Pin=U6-17

@@ -1,0 +1,791 @@
+
+ 	 Check Design Report (c)
+	 ------------------- 
+No subdesign's name is greater than 1.5k in length.
+
+ Feedthrough Module(s)
+ -------------------------
+No feed through module in 'nz_chip'
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+No unresolved references in design 'nz_chip'
+
+No empty modules in design 'nz_chip'
+
+ Unloaded Pin(s), Port(s)
+ -------------------------
+No unloaded sequential element in 'nz_chip'
+
+No unloaded port in 'nz_chip'
+
+ Unloaded Combinational Pin(s)
+ -------------------------------
+No unloaded combinational element in 'nz_chip'
+
+ Assigns
+ ------- 
+Total number of assign statements in design 'nz_chip' : 0
+
+ Undriven Port(s)/Pin(s)
+ ------------------------
+The following combinational pin(s) in design 'nz_chip' are undriven
+pin:nz_chip/u_pad_gnd0/A
+pin:nz_chip/u_pad_gnd1/A
+pin:nz_chip/u_pad_vdd0/A
+pin:nz_chip/u_pad_vdd1/A
+Total number of combinational undriven pins in design 'nz_chip' : 4
+
+No undriven sequential pin in 'nz_chip'
+
+No undriven hierarchical pin in 'nz_chip'
+
+No undriven port in 'nz_chip'
+
+ Multidriven Port(s)/Pin(s)
+--------------------------
+
+No multidriven combinational pin in 'nz_chip'
+
+No multidriven sequential pin in 'nz_chip'
+
+No multidriven hierarchical pin in 'nz_chip'
+
+No multidriven ports in 'nz_chip'
+
+No multidriven unloaded nets in 'nz_chip'
+
+  Constant Pin(s)
+  ----------------
+design 'nz_chip' has the following constant input combinational pin(s)
+pin:nz_chip/u_pad_sda/A
+Total number of constant combinational pins in design 'nz_chip' : 1
+
+design 'nz_chip' has the following constant input sequential pin(s)
+pin:nz_chip/u_core/rst_sync_reg[0]/D
+Total number of constant sequential pins in design 'nz_chip' : 1
+
+No constant hierarchical pin(s) in design 'nz_chip'
+
+No constant connected ports in design 'nz_chip'
+
+  Preserved instances(s)
+  ----------------
+No preserved combinational instance(s) in design 'nz_chip'
+design 'nz_chip' has the following preserved sequential instance(s)
+inst:nz_chip/u_core/g_neuron[0].u_neuron
+inst:nz_chip/u_core/g_neuron[1].u_neuron
+inst:nz_chip/u_core/g_neuron[2].u_neuron
+inst:nz_chip/u_core/g_neuron[3].u_neuron
+inst:nz_chip/u_core/g_neuron[4].u_neuron
+inst:nz_chip/u_core/g_neuron[5].u_neuron
+inst:nz_chip/u_core/g_neuron[6].u_neuron
+inst:nz_chip/u_core/g_neuron[7].u_neuron
+inst:nz_chip/u_core/g_neuron[8].u_neuron
+inst:nz_chip/u_core/g_neuron[9].u_neuron
+Total number of preserved sequential instances in design 'nz_chip' : 10
+No preserved hierarchical instance(s) in design 'nz_chip'
+
+  Physical only instances(s)
+  ----------------
+No physical only instance(s) in design 'nz_chip'
+
+  Logical only instance(s) and linked libcells
+    -----------------------------------------
+design 'nz_chip' has following logical only instance(s)
+inst:nz_chip/g_fire[0].u_pad
+inst:nz_chip/g_fire[1].u_pad
+inst:nz_chip/g_fire[2].u_pad
+inst:nz_chip/g_fire[3].u_pad
+inst:nz_chip/g_fire[4].u_pad
+inst:nz_chip/g_fire[5].u_pad
+inst:nz_chip/g_fire[6].u_pad
+inst:nz_chip/g_fire[7].u_pad
+inst:nz_chip/g_fire[8].u_pad
+inst:nz_chip/g_fire[9].u_pad
+inst:nz_chip/g_pixel[0].u_pad
+inst:nz_chip/g_pixel[1].u_pad
+inst:nz_chip/g_pixel[2].u_pad
+inst:nz_chip/g_pixel[3].u_pad
+inst:nz_chip/g_pixel[4].u_pad
+inst:nz_chip/g_pixel[5].u_pad
+inst:nz_chip/g_pixel[6].u_pad
+inst:nz_chip/g_pixel[7].u_pad
+inst:nz_chip/g_pixel[8].u_pad
+inst:nz_chip/u_pad_clk
+inst:nz_chip/u_pad_gnd0
+inst:nz_chip/u_pad_gnd1
+inst:nz_chip/u_pad_rstn
+inst:nz_chip/u_pad_scl
+inst:nz_chip/u_pad_sda
+inst:nz_chip/u_pad_vdd0
+inst:nz_chip/u_pad_vdd1
+inst:nz_chip/g9
+inst:nz_chip/u_core/g_neuron[0].u_neuron
+inst:nz_chip/u_core/g_neuron[1].u_neuron
+inst:nz_chip/u_core/g_neuron[2].u_neuron
+inst:nz_chip/u_core/g_neuron[3].u_neuron
+inst:nz_chip/u_core/g_neuron[4].u_neuron
+inst:nz_chip/u_core/g_neuron[5].u_neuron
+inst:nz_chip/u_core/g_neuron[6].u_neuron
+inst:nz_chip/u_core/g_neuron[7].u_neuron
+inst:nz_chip/u_core/g_neuron[8].u_neuron
+inst:nz_chip/u_core/g_neuron[9].u_neuron
+inst:nz_chip/u_core/g10063
+inst:nz_chip/u_core/g10060
+inst:nz_chip/u_core/g10064
+inst:nz_chip/u_core/g10065
+inst:nz_chip/u_core/g10066
+inst:nz_chip/u_core/u_i2c_rd_o_reg
+inst:nz_chip/u_core/g10602__2398
+inst:nz_chip/u_core/g10603__5107
+inst:nz_chip/u_core/u_i2c_sda_sync_reg[2]
+inst:nz_chip/u_core/g10605
+inst:nz_chip/u_core/u_i2c_scl_sync_reg[2]
+inst:nz_chip/u_core/g10607__6260
+inst:nz_chip/u_core/g10608__4319
+inst:nz_chip/u_core/g10609
+inst:nz_chip/u_core/g10610
+inst:nz_chip/u_core/g10611__8428
+inst:nz_chip/u_core/g10612__5526
+inst:nz_chip/u_core/g10613__6783
+inst:nz_chip/u_core/g10614__3680
+inst:nz_chip/u_core/g10615__1617
+inst:nz_chip/u_core/g10616__2802
+inst:nz_chip/u_core/u_i2c_sda_sync_reg[1]
+inst:nz_chip/u_core/u_i2c_scl_sync_reg[1]
+inst:nz_chip/u_core/g10619__1705
+inst:nz_chip/u_core/g10620__5122
+inst:nz_chip/u_core/g10621__8246
+inst:nz_chip/u_core/g10622__7098
+inst:nz_chip/u_core/g10623__6131
+inst:nz_chip/u_core/g10624__1881
+inst:nz_chip/u_core/g10625
+inst:nz_chip/u_core/g10626
+inst:nz_chip/u_core/g10627__5115
+inst:nz_chip/u_core/g10628__7482
+inst:nz_chip/u_core/g10629__4733
+inst:nz_chip/u_core/g10630__6161
+inst:nz_chip/u_core/pix_s1_reg[0]
+inst:nz_chip/u_core/pix_s1_reg[6]
+inst:nz_chip/u_core/pix_s1_reg[2]
+inst:nz_chip/u_core/pix_s1_reg[1]
+inst:nz_chip/u_core/pix_s1_reg[5]
+inst:nz_chip/u_core/pix_s1_reg[7]
+inst:nz_chip/u_core/u_i2c_sda_q_reg
+inst:nz_chip/u_core/u_i2c_scl_sync_reg[0]
+inst:nz_chip/u_core/u_i2c_sda_sync_reg[0]
+inst:nz_chip/u_core/u_i2c_scl_q_reg
+inst:nz_chip/u_core/g10642
+inst:nz_chip/u_core/g10643__9315
+inst:nz_chip/u_core/pix_s1_reg[8]
+inst:nz_chip/u_core/pix_s1_reg[3]
+inst:nz_chip/u_core/g10646__9945
+inst:nz_chip/u_core/g10647__2883
+inst:nz_chip/u_core/pix_s1_reg[4]
+inst:nz_chip/u_core/g10649__2346
+inst:nz_chip/u_core/g10650__1666
+inst:nz_chip/u_core/g10651__7410
+inst:nz_chip/u_core/g10652__6417
+inst:nz_chip/u_core/g10653__5477
+inst:nz_chip/u_core/pix_s0_reg[7]
+inst:nz_chip/u_core/pix_s0_reg[2]
+inst:nz_chip/u_core/pix_s0_reg[3]
+inst:nz_chip/u_core/pix_s0_reg[4]
+inst:nz_chip/u_core/pix_s0_reg[5]
+inst:nz_chip/u_core/pix_s0_reg[6]
+inst:nz_chip/u_core/pix_s0_reg[8]
+inst:nz_chip/u_core/pix_s0_reg[1]
+inst:nz_chip/u_core/pix_s0_reg[0]
+inst:nz_chip/u_core/g10663
+inst:nz_chip/u_core/g10664
+inst:nz_chip/u_core/g10665__2398
+inst:nz_chip/u_core/g10666__5107
+inst:nz_chip/u_core/g10667__6260
+inst:nz_chip/u_core/g10668__4319
+inst:nz_chip/u_core/g10669__8428
+inst:nz_chip/u_core/g10670__5526
+inst:nz_chip/u_core/g10671__6783
+inst:nz_chip/u_core/g10672__3680
+inst:nz_chip/u_core/g10673__1617
+inst:nz_chip/u_core/g10674__2802
+inst:nz_chip/u_core/g10675
+inst:nz_chip/u_core/g10683__1705
+inst:nz_chip/u_core/g10684__5122
+inst:nz_chip/u_core/g10685__8246
+inst:nz_chip/u_core/rst_sync_reg[1]
+inst:nz_chip/u_core/g10687__7098
+inst:nz_chip/u_core/g10688__6131
+inst:nz_chip/u_core/g10689__1881
+inst:nz_chip/u_core/g10690__5115
+inst:nz_chip/u_core/g10691__7482
+inst:nz_chip/u_core/g10692
+inst:nz_chip/u_core/g10693
+inst:nz_chip/u_core/rst_sync_reg[0]
+inst:nz_chip/u_core/g10695__4733
+inst:nz_chip/u_core/g10696__6161
+inst:nz_chip/u_core/g10697__9315
+inst:nz_chip/u_core/g10698
+inst:nz_chip/u_core/g10700__9945
+inst:nz_chip/u_core/g10701__2883
+inst:nz_chip/u_core/g10702__2346
+inst:nz_chip/u_core/g10703__1666
+inst:nz_chip/u_core/g10704__7410
+inst:nz_chip/u_core/frame_reg_reg[0]
+inst:nz_chip/u_core/frame_reg_reg[1]
+inst:nz_chip/u_core/frame_reg_reg[2]
+inst:nz_chip/u_core/frame_reg_reg[3]
+inst:nz_chip/u_core/frame_reg_reg[4]
+inst:nz_chip/u_core/frame_reg_reg[5]
+inst:nz_chip/u_core/frame_reg_reg[6]
+inst:nz_chip/u_core/frame_reg_reg[7]
+inst:nz_chip/u_core/frame_reg_reg[8]
+inst:nz_chip/u_core/frame_src_reg
+inst:nz_chip/u_core/ptr_reg[0]
+inst:nz_chip/u_core/ptr_reg[1]
+inst:nz_chip/u_core/ptr_reg[2]
+inst:nz_chip/u_core/ptr_reg[3]
+inst:nz_chip/u_core/ptr_reg[4]
+inst:nz_chip/u_core/ptr_reg[5]
+inst:nz_chip/u_core/ptr_reg[6]
+inst:nz_chip/u_core/u_i2c_bit_cnt_reg[0]
+inst:nz_chip/u_core/u_i2c_bit_cnt_reg[1]
+inst:nz_chip/u_core/u_i2c_bit_cnt_reg[2]
+inst:nz_chip/u_core/u_i2c_bit_cnt_reg[3]
+inst:nz_chip/u_core/u_i2c_first_byte_reg
+inst:nz_chip/u_core/u_i2c_first_o_reg
+inst:nz_chip/u_core/u_i2c_rw_reg
+inst:nz_chip/u_core/u_i2c_scl_reg
+inst:nz_chip/u_core/u_i2c_sda_oe_o_reg
+inst:nz_chip/u_core/u_i2c_sda_reg
+inst:nz_chip/u_core/u_i2c_shreg_reg[0]
+inst:nz_chip/u_core/u_i2c_shreg_reg[1]
+inst:nz_chip/u_core/u_i2c_shreg_reg[2]
+inst:nz_chip/u_core/u_i2c_shreg_reg[3]
+inst:nz_chip/u_core/u_i2c_shreg_reg[4]
+inst:nz_chip/u_core/u_i2c_shreg_reg[5]
+inst:nz_chip/u_core/u_i2c_shreg_reg[6]
+inst:nz_chip/u_core/u_i2c_state_reg[0]
+inst:nz_chip/u_core/u_i2c_state_reg[1]
+inst:nz_chip/u_core/u_i2c_state_reg[2]
+inst:nz_chip/u_core/u_i2c_wr_data_o_reg[0]
+inst:nz_chip/u_core/u_i2c_wr_data_o_reg[1]
+inst:nz_chip/u_core/u_i2c_wr_data_o_reg[2]
+inst:nz_chip/u_core/u_i2c_wr_data_o_reg[3]
+inst:nz_chip/u_core/u_i2c_wr_data_o_reg[4]
+inst:nz_chip/u_core/u_i2c_wr_data_o_reg[5]
+inst:nz_chip/u_core/u_i2c_wr_data_o_reg[6]
+inst:nz_chip/u_core/u_i2c_wr_data_o_reg[7]
+inst:nz_chip/u_core/u_i2c_wr_o_reg
+inst:nz_chip/u_core/g17517__6417
+inst:nz_chip/u_core/g17518__5477
+inst:nz_chip/u_core/g17519__2398
+inst:nz_chip/u_core/g17520__5107
+inst:nz_chip/u_core/g17521__6260
+inst:nz_chip/u_core/g17522__4319
+inst:nz_chip/u_core/g17523__8428
+inst:nz_chip/u_core/g17524__5526
+inst:nz_chip/u_core/g17525__6783
+inst:nz_chip/u_core/g17528__3680
+inst:nz_chip/u_core/g17529__1617
+inst:nz_chip/u_core/g17530__2802
+inst:nz_chip/u_core/g17531__1705
+inst:nz_chip/u_core/g17532__5122
+inst:nz_chip/u_core/g17533__8246
+inst:nz_chip/u_core/g17534__7098
+inst:nz_chip/u_core/g17535__6131
+inst:nz_chip/u_core/g17536__1881
+inst:nz_chip/u_core/g17537__5115
+inst:nz_chip/u_core/g17538__7482
+inst:nz_chip/u_core/g17539__4733
+inst:nz_chip/u_core/g17540__6161
+inst:nz_chip/u_core/g17542__9315
+inst:nz_chip/u_core/g17543__9945
+inst:nz_chip/u_core/g17544
+inst:nz_chip/u_core/g17545__2883
+inst:nz_chip/u_core/g17546__2346
+inst:nz_chip/u_core/g17547__1666
+inst:nz_chip/u_core/g17548__7410
+inst:nz_chip/u_core/g17550__6417
+inst:nz_chip/u_core/g17551__5477
+inst:nz_chip/u_core/g17552__2398
+inst:nz_chip/u_core/g17553__5107
+inst:nz_chip/u_core/g17554__6260
+inst:nz_chip/u_core/g17555__4319
+inst:nz_chip/u_core/g17558__8428
+inst:nz_chip/u_core/g17559__5526
+inst:nz_chip/u_core/g17560__6783
+inst:nz_chip/u_core/g17561__3680
+inst:nz_chip/u_core/g17562__1617
+inst:nz_chip/u_core/g17563__2802
+inst:nz_chip/u_core/g17565__1705
+inst:nz_chip/u_core/g17566__5122
+inst:nz_chip/u_core/g17567__8246
+inst:nz_chip/u_core/g17568__7098
+inst:nz_chip/u_core/g17569__6131
+inst:nz_chip/u_core/g17570__1881
+inst:nz_chip/u_core/g17571__5115
+inst:nz_chip/u_core/g17573__7482
+inst:nz_chip/u_core/g17574__4733
+inst:nz_chip/u_core/g17575__6161
+inst:nz_chip/u_core/g17576__9315
+inst:nz_chip/u_core/g17577__9945
+inst:nz_chip/u_core/g17578__2883
+inst:nz_chip/u_core/g17579__2346
+inst:nz_chip/u_core/g17580__1666
+inst:nz_chip/u_core/g17581__7410
+inst:nz_chip/u_core/g17582__6417
+inst:nz_chip/u_core/g17583__5477
+inst:nz_chip/u_core/g17584__2398
+inst:nz_chip/u_core/g17585
+inst:nz_chip/u_core/g17586__5107
+inst:nz_chip/u_core/g17587__6260
+inst:nz_chip/u_core/g17589__4319
+inst:nz_chip/u_core/g17590__8428
+inst:nz_chip/u_core/g17591__5526
+inst:nz_chip/u_core/g17592__6783
+inst:nz_chip/u_core/g17593__3680
+inst:nz_chip/u_core/g17594__1617
+inst:nz_chip/u_core/g17595__2802
+inst:nz_chip/u_core/g17599
+inst:nz_chip/u_core/g17600__1705
+inst:nz_chip/u_core/g17601__5122
+inst:nz_chip/u_core/g17602__8246
+inst:nz_chip/u_core/g17603__7098
+inst:nz_chip/u_core/g17604__6131
+inst:nz_chip/u_core/g17605__1881
+inst:nz_chip/u_core/g17606__5115
+inst:nz_chip/u_core/g17607__7482
+inst:nz_chip/u_core/g17608__4733
+inst:nz_chip/u_core/g17619
+inst:nz_chip/u_core/g17620
+inst:nz_chip/u_core/g17621__6161
+inst:nz_chip/u_core/g17622__9315
+inst:nz_chip/u_core/g17623__9945
+inst:nz_chip/u_core/g17624__2883
+inst:nz_chip/u_core/g17625__2346
+inst:nz_chip/u_core/g17626__1666
+inst:nz_chip/u_core/g17627__7410
+inst:nz_chip/u_core/g17628__6417
+inst:nz_chip/u_core/g17629__5477
+inst:nz_chip/u_core/g17630__2398
+inst:nz_chip/u_core/g17631__5107
+inst:nz_chip/u_core/g17632__6260
+inst:nz_chip/u_core/g17633__4319
+inst:nz_chip/u_core/g17634__8428
+inst:nz_chip/u_core/g17635__5526
+inst:nz_chip/u_core/g17636__6783
+inst:nz_chip/u_core/g17637__3680
+inst:nz_chip/u_core/g17638__1617
+inst:nz_chip/u_core/g17639__2802
+inst:nz_chip/u_core/g17640__1705
+inst:nz_chip/u_core/g17641__5122
+inst:nz_chip/u_core/g17644
+inst:nz_chip/u_core/g17645__8246
+inst:nz_chip/u_core/g17646__7098
+inst:nz_chip/u_core/g17647__6131
+inst:nz_chip/u_core/g17648__1881
+inst:nz_chip/u_core/g17649__5115
+inst:nz_chip/u_core/g17650__7482
+inst:nz_chip/u_core/g17651__4733
+inst:nz_chip/u_core/g17652__6161
+inst:nz_chip/u_core/g17653__9315
+inst:nz_chip/u_core/g17654__9945
+inst:nz_chip/u_core/g17655__2883
+inst:nz_chip/u_core/g17656__2346
+inst:nz_chip/u_core/g17657__1666
+inst:nz_chip/u_core/g17658__7410
+inst:nz_chip/u_core/g17659__6417
+inst:nz_chip/u_core/g17660__5477
+inst:nz_chip/u_core/g17661__2398
+inst:nz_chip/u_core/g17662__5107
+inst:nz_chip/u_core/g17676__6260
+inst:nz_chip/u_core/g17677__4319
+inst:nz_chip/u_core/g17678__8428
+inst:nz_chip/u_core/g17679__5526
+inst:nz_chip/u_core/g17680__6783
+inst:nz_chip/u_core/g17681__3680
+inst:nz_chip/u_core/g17682__1617
+inst:nz_chip/u_core/g17683__2802
+inst:nz_chip/u_core/g17684__1705
+inst:nz_chip/u_core/g17685__5122
+inst:nz_chip/u_core/g17686__8246
+inst:nz_chip/u_core/g17687__7098
+inst:nz_chip/u_core/g17688__6131
+inst:nz_chip/u_core/g17689__1881
+inst:nz_chip/u_core/g17690__5115
+inst:nz_chip/u_core/g17691__7482
+inst:nz_chip/u_core/g17692__4733
+inst:nz_chip/u_core/g17693__6161
+inst:nz_chip/u_core/g17694__9315
+inst:nz_chip/u_core/g17695__9945
+inst:nz_chip/u_core/g17696__2883
+inst:nz_chip/u_core/g17697__2346
+inst:nz_chip/u_core/g17698__1666
+inst:nz_chip/u_core/g17699
+inst:nz_chip/u_core/g17700__7410
+inst:nz_chip/u_core/g17701__6417
+inst:nz_chip/u_core/g17702__5477
+inst:nz_chip/u_core/g17703__2398
+inst:nz_chip/u_core/g17704__5107
+inst:nz_chip/u_core/g17705__6260
+inst:nz_chip/u_core/g17706__4319
+inst:nz_chip/u_core/g17707__8428
+inst:nz_chip/u_core/g17708__5526
+inst:nz_chip/u_core/g17709__6783
+inst:nz_chip/u_core/g17710__3680
+inst:nz_chip/u_core/g17711__1617
+inst:nz_chip/u_core/g17712__2802
+inst:nz_chip/u_core/g17713__1705
+inst:nz_chip/u_core/g17714__5122
+inst:nz_chip/u_core/g17715__8246
+inst:nz_chip/u_core/g17716__7098
+inst:nz_chip/u_core/g17717__6131
+inst:nz_chip/u_core/g17718__1881
+inst:nz_chip/u_core/g17719__5115
+inst:nz_chip/u_core/g17720__7482
+inst:nz_chip/u_core/g17721__4733
+inst:nz_chip/u_core/g17722__6161
+inst:nz_chip/u_core/g17723__9315
+inst:nz_chip/u_core/g17727
+inst:nz_chip/u_core/g17728
+inst:nz_chip/u_core/g17729__9945
+inst:nz_chip/u_core/g17730__2883
+inst:nz_chip/u_core/g17731__2346
+inst:nz_chip/u_core/g17732__1666
+inst:nz_chip/u_core/g17733__7410
+inst:nz_chip/u_core/g17734__6417
+inst:nz_chip/u_core/g17735__5477
+inst:nz_chip/u_core/g17736__2398
+inst:nz_chip/u_core/g17737__5107
+inst:nz_chip/u_core/g17738__6260
+inst:nz_chip/u_core/g17739__4319
+inst:nz_chip/u_core/g17740__8428
+inst:nz_chip/u_core/g17741__5526
+inst:nz_chip/u_core/g17742__6783
+inst:nz_chip/u_core/g17743__3680
+inst:nz_chip/u_core/g17744__1617
+inst:nz_chip/u_core/g17745__2802
+inst:nz_chip/u_core/g17746__1705
+inst:nz_chip/u_core/g17747__5122
+inst:nz_chip/u_core/g17748__8246
+inst:nz_chip/u_core/g17749__7098
+inst:nz_chip/u_core/g17750__6131
+inst:nz_chip/u_core/g17751__1881
+inst:nz_chip/u_core/g17752__5115
+inst:nz_chip/u_core/g17753__7482
+inst:nz_chip/u_core/g17754__4733
+inst:nz_chip/u_core/g17755__6161
+inst:nz_chip/u_core/g17756
+inst:nz_chip/u_core/g17757
+inst:nz_chip/u_core/g17758
+inst:nz_chip/u_core/g17759
+inst:nz_chip/u_core/g17760
+inst:nz_chip/u_core/g17761__9315
+inst:nz_chip/u_core/g17762__9945
+inst:nz_chip/u_core/g17763__2883
+inst:nz_chip/u_core/g17764__2346
+inst:nz_chip/u_core/g17765__1666
+inst:nz_chip/u_core/g17766__7410
+inst:nz_chip/u_core/g17767__6417
+inst:nz_chip/u_core/g17768__5477
+inst:nz_chip/u_core/g17769__2398
+inst:nz_chip/u_core/g17770__5107
+inst:nz_chip/u_core/g17771__6260
+inst:nz_chip/u_core/g17772
+inst:nz_chip/u_core/g17773__4319
+inst:nz_chip/u_core/g17774__8428
+inst:nz_chip/u_core/g17775__5526
+inst:nz_chip/u_core/g17776__6783
+inst:nz_chip/u_core/g17777__3680
+inst:nz_chip/u_core/g17778__1617
+inst:nz_chip/u_core/g17779__2802
+inst:nz_chip/u_core/g17780__1705
+inst:nz_chip/u_core/g17781__5122
+inst:nz_chip/u_core/g17782__8246
+inst:nz_chip/u_core/g17783__7098
+inst:nz_chip/u_core/g17784__6131
+inst:nz_chip/u_core/g17785
+inst:nz_chip/u_core/g17786
+inst:nz_chip/u_core/g17787
+inst:nz_chip/u_core/g17788
+inst:nz_chip/u_core/g17789__1881
+inst:nz_chip/u_core/g17790__5115
+inst:nz_chip/u_core/g17791__7482
+inst:nz_chip/u_core/g17792__4733
+inst:nz_chip/u_core/g17793__6161
+inst:nz_chip/u_core/g17794__9315
+inst:nz_chip/u_core/g17795__9945
+inst:nz_chip/u_core/g17796__2883
+inst:nz_chip/u_core/g17797__2346
+inst:nz_chip/u_core/g17798__1666
+inst:nz_chip/u_core/g17799__7410
+inst:nz_chip/u_core/g17800__6417
+inst:nz_chip/u_core/g17801__5477
+inst:nz_chip/u_core/g17802__2398
+inst:nz_chip/u_core/g17803__5107
+inst:nz_chip/u_core/g17804__6260
+inst:nz_chip/u_core/g17805__4319
+inst:nz_chip/u_core/g17806__8428
+inst:nz_chip/u_core/g17807__5526
+inst:nz_chip/u_core/g17808__6783
+inst:nz_chip/u_core/g17809__3680
+inst:nz_chip/u_core/g17810__1617
+inst:nz_chip/u_core/g17811__2802
+inst:nz_chip/u_core/g17812__1705
+inst:nz_chip/u_core/g17813__5122
+inst:nz_chip/u_core/g17814__8246
+inst:nz_chip/u_core/g17815__7098
+inst:nz_chip/u_core/g17816__6131
+inst:nz_chip/u_core/g17817
+inst:nz_chip/u_core/g17818
+inst:nz_chip/u_core/g17819
+inst:nz_chip/u_core/g17820__1881
+inst:nz_chip/u_core/g17821__5115
+inst:nz_chip/u_core/g17822__7482
+inst:nz_chip/u_core/g17823__4733
+inst:nz_chip/u_core/g17824__6161
+inst:nz_chip/u_core/g17825__9315
+inst:nz_chip/u_core/g17826__9945
+inst:nz_chip/u_core/g17827__2883
+inst:nz_chip/u_core/g17828__2346
+inst:nz_chip/u_core/g17829__1666
+inst:nz_chip/u_core/g17830__7410
+inst:nz_chip/u_core/g17831__6417
+inst:nz_chip/u_core/g17832__5477
+inst:nz_chip/u_core/g17833__2398
+inst:nz_chip/u_core/g17834__5107
+inst:nz_chip/u_core/g17835__6260
+inst:nz_chip/u_core/g17836__4319
+inst:nz_chip/u_core/g17837__8428
+inst:nz_chip/u_core/g17838__5526
+inst:nz_chip/u_core/g17839__6783
+inst:nz_chip/u_core/g17840__3680
+inst:nz_chip/u_core/g17841__1617
+inst:nz_chip/u_core/g17842__2802
+inst:nz_chip/u_core/g17843__1705
+inst:nz_chip/u_core/g17844__5122
+inst:nz_chip/u_core/g17845__8246
+inst:nz_chip/u_core/g17846__7098
+inst:nz_chip/u_core/g17847__6131
+inst:nz_chip/u_core/g17848
+inst:nz_chip/u_core/g17849
+inst:nz_chip/u_core/g17850__1881
+inst:nz_chip/u_core/g17851__5115
+inst:nz_chip/u_core/g17852__7482
+inst:nz_chip/u_core/g17853__4733
+inst:nz_chip/u_core/g17854__6161
+inst:nz_chip/u_core/g17855__9315
+inst:nz_chip/u_core/g17856__9945
+inst:nz_chip/u_core/g17857__2883
+inst:nz_chip/u_core/g17858__2346
+inst:nz_chip/u_core/g17859__1666
+inst:nz_chip/u_core/g17860__7410
+inst:nz_chip/u_core/g17861__6417
+inst:nz_chip/u_core/g17862__5477
+inst:nz_chip/u_core/g17863__2398
+inst:nz_chip/u_core/g17864__5107
+inst:nz_chip/u_core/g17865__6260
+inst:nz_chip/u_core/g17866
+inst:nz_chip/u_core/g17867
+inst:nz_chip/u_core/g17868
+inst:nz_chip/u_core/g17869
+inst:nz_chip/u_core/g17870
+inst:nz_chip/u_core/g17871__4319
+inst:nz_chip/u_core/g17872__8428
+inst:nz_chip/u_core/g17873__5526
+inst:nz_chip/u_core/g17874__6783
+inst:nz_chip/u_core/g17875__3680
+inst:nz_chip/u_core/g17876__1617
+inst:nz_chip/u_core/g17877__2802
+inst:nz_chip/u_core/g17878__1705
+inst:nz_chip/u_core/g17879__5122
+inst:nz_chip/u_core/g17880__8246
+inst:nz_chip/u_core/g17881__7098
+inst:nz_chip/u_core/g17882__6131
+inst:nz_chip/u_core/g17883__1881
+inst:nz_chip/u_core/g17884__5115
+inst:nz_chip/u_core/g17885__7482
+inst:nz_chip/u_core/g17886__4733
+inst:nz_chip/u_core/g17887__6161
+inst:nz_chip/u_core/g17888
+inst:nz_chip/u_core/g17889
+inst:nz_chip/u_core/g17890
+inst:nz_chip/u_core/g17891
+inst:nz_chip/u_core/g17892
+inst:nz_chip/u_core/g17893__9315
+inst:nz_chip/u_core/g17894__9945
+inst:nz_chip/u_core/g17895__2883
+inst:nz_chip/u_core/g17896__2346
+inst:nz_chip/u_core/g17897__1666
+inst:nz_chip/u_core/g17898__7410
+inst:nz_chip/u_core/g17899__6417
+inst:nz_chip/u_core/g17900__5477
+inst:nz_chip/u_core/g17901__2398
+inst:nz_chip/u_core/g17902__5107
+inst:nz_chip/u_core/g17903__6260
+inst:nz_chip/u_core/g17904__4319
+inst:nz_chip/u_core/g17905__8428
+inst:nz_chip/u_core/g17906__5526
+inst:nz_chip/u_core/g17907__6783
+inst:nz_chip/u_core/g17908
+inst:nz_chip/u_core/g17909
+inst:nz_chip/u_core/g17910
+inst:nz_chip/u_core/g17911
+inst:nz_chip/u_core/g17912
+inst:nz_chip/u_core/g17913
+inst:nz_chip/u_core/g17914
+inst:nz_chip/u_core/g17915
+inst:nz_chip/u_core/g17916__3680
+inst:nz_chip/u_core/g17917__1617
+inst:nz_chip/u_core/g17918__2802
+inst:nz_chip/u_core/g17919__1705
+inst:nz_chip/u_core/g17920__5122
+inst:nz_chip/u_core/g17921__8246
+inst:nz_chip/u_core/g17922__7098
+inst:nz_chip/u_core/g17923__6131
+inst:nz_chip/u_core/g17924__1881
+inst:nz_chip/u_core/g17925__5115
+inst:nz_chip/u_core/g17926__7482
+inst:nz_chip/u_core/g17927__4733
+inst:nz_chip/u_core/g17928__6161
+inst:nz_chip/u_core/g17929__9315
+inst:nz_chip/u_core/g17930__9945
+inst:nz_chip/u_core/g17931__2883
+inst:nz_chip/u_core/g17932
+inst:nz_chip/u_core/g17933
+inst:nz_chip/u_core/g17934
+inst:nz_chip/u_core/g17935__2346
+inst:nz_chip/u_core/g17936__1666
+inst:nz_chip/u_core/g17937__7410
+inst:nz_chip/u_core/g17938__6417
+inst:nz_chip/u_core/g17939__5477
+inst:nz_chip/u_core/g17940__2398
+inst:nz_chip/u_core/g17941__5107
+inst:nz_chip/u_core/g17942__6260
+inst:nz_chip/u_core/g17943__4319
+inst:nz_chip/u_core/g17944__8428
+inst:nz_chip/u_core/g17945
+inst:nz_chip/u_core/g17946
+inst:nz_chip/u_core/g17947
+inst:nz_chip/u_core/g17948
+inst:nz_chip/u_core/g17949
+inst:nz_chip/u_core/g17950
+inst:nz_chip/u_core/g17951
+inst:nz_chip/u_core/g17952
+inst:nz_chip/u_core/g17953__5526
+inst:nz_chip/u_core/g17954__6783
+inst:nz_chip/u_core/g17955__3680
+inst:nz_chip/u_core/g17956__1617
+inst:nz_chip/u_core/g17957__2802
+inst:nz_chip/u_core/g17958__1705
+inst:nz_chip/u_core/g17959__5122
+inst:nz_chip/u_core/g17960__8246
+inst:nz_chip/u_core/g17961__7098
+inst:nz_chip/u_core/g17962__6131
+inst:nz_chip/u_core/g17963__1881
+inst:nz_chip/u_core/g17964
+inst:nz_chip/u_core/g17965
+inst:nz_chip/u_core/g17991
+inst:nz_chip/u_core/g18002
+inst:nz_chip/u_core/g18003
+inst:nz_chip/u_core/g18011
+inst:nz_chip/u_core/g18012
+inst:nz_chip/u_core/g18022
+inst:nz_chip/u_core/g18023
+inst:nz_chip/u_core/g18024
+inst:nz_chip/u_core/g18025
+inst:nz_chip/u_core/g18055
+inst:nz_chip/u_core/drc_bufs18078
+inst:nz_chip/u_core/drc_bufs18084
+inst:nz_chip/u_core/drc_bufs18086
+inst:nz_chip/u_core/drc_bufs18090
+inst:nz_chip/u_core/drc_bufs18094
+inst:nz_chip/u_core/drc_bufs18098
+inst:nz_chip/u_core/drc_bufs18102
+inst:nz_chip/u_core/drc_bufs18106
+Total number of logical only instances in design 'nz_chip' : 611
+
+design 'nz_chip' has the following logical only libcells linked to above instance(s)
+lib_cell:default_emulate_libset_max/c35_IOLIB_TYP/BU4P
+lib_cell:default_emulate_libset_max/c35_IOLIB_TYP/ICDP
+lib_cell:default_emulate_libset_max/c35_IOLIB_TYP/ICP
+lib_cell:default_emulate_libset_max/c35_IOLIB_TYP/GND3ALLP
+lib_cell:default_emulate_libset_max/c35_IOLIB_TYP/ICUP
+lib_cell:default_emulate_libset_max/c35_IOLIB_TYP/ISP
+lib_cell:default_emulate_libset_max/c35_IOLIB_TYP/BBC4P
+lib_cell:default_emulate_libset_max/c35_IOLIB_TYP/VDD3ALLP
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/INV0
+lib_cell:default_emulate_libset_max/nz_neuron/nz_neuron
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/INV15
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/CLKIN8
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/DF3
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/NOR21
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/NAND22
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/INV3
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/AOI211
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/NAND41
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/CLKIN2
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/MUX26
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/NOR31
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/DFC3
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/NOR40
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/NAND31
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/CLKIN3
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/INV2
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/DFEC1
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/DFEC3
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/IMUX21
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/AOI2111
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/MUX22
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/OAI222
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/AOI221
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/OAI212
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/OAI311
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/OAI2111
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/AOI311
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/IMUX20
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/BUF2
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/INV6
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/BUF6
+
+Libcells with no corresponding LEF
+----------------------------------
+No libcell(s) found.
+
+LEF cells with no corresponding libcell
+---------------------------------------
+
+No physical (LEF) cells found.
+
+ Summary
+ ------- 
+
+              Name                       Total
+----------------------------------------------
+Unresolved References                        0
+Empty Modules                                0
+Unloaded Port(s)                             0
+Unloaded Sequential Pin(s)                   0
+Unloaded Combinational Pin(s)                0
+Assigns                                      0
+Undriven Port(s)                             0
+Undriven Leaf Pin(s)                         4
+Undriven hierarchical pin(s)                 0
+Multidriven Port(s)                          0
+Multidriven Leaf Pin(s)                      0
+Multidriven hierarchical Pin(s)              0
+Multidriven unloaded net(s)                  0
+Constant Port(s)                             0
+Constant Leaf Pin(s)                         2
+Constant hierarchical Pin(s)                 0
+Preserved leaf instance(s)                  10
+Preserved hierarchical instance(s)           0
+Feedthrough Modules(s)                       0
+Libcells with no LEF cell                    0
+Physical (LEF) cells with no libcell         0
+Subdesigns with long module name             0
+Physical only instance(s)                    0
+Logical only instance(s)                   611
+
+  Done Checking the design.

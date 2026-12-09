@@ -1,0 +1,352 @@
+NET clk_i bias_reg_4.C node_o_reg_4.C bias_reg_0.C w_reg_1_3.C w_reg_3_3.C node_o_reg_2.C w_reg_6_1.C w_reg_8_3.C w_reg_5_2.C w_reg_2_1.C w_reg_3_1.C w_reg_0_1.C w_reg_4_3.C w_reg_6_3.C node_o_reg_5.C w_reg_1_1.C node_o_reg_6.C w_reg_2_0.C node_o_reg_3.C w_reg_1_0.C w_reg_3_0.C w_reg_0_0.C w_reg_5_3.C w_reg_3_2.C w_reg_4_0.C w_reg_4_2.C node_o_reg_1.C w_reg_2_2.C w_reg_5_0.C w_reg_6_0.C node_o_reg_7.C w_reg_7_3.C w_reg_0_2.C w_reg_7_0.C bias_reg_3.C w_reg_8_0.C w_reg_5_1.C bias_reg_5.C node_o_reg_0.C bias_reg_1.C w_reg_8_1.C node_o_reg_8.C w_reg_7_1.C w_reg_6_2.C fire_o_reg.C w_reg_2_3.C w_reg_4_1.C w_reg_1_2.C w_reg_7_2.C bias_reg_2.C bias_reg_6.C w_reg_0_3.C bias_reg_7.C w_reg_8_2.C
+NET rstn_i w_reg_1_3.RN w_reg_0_3.RN fire_o_reg.RN node_o_reg_0.SN node_o_reg_1.SN node_o_reg_2.SN node_o_reg_3.SN node_o_reg_4.SN node_o_reg_5.SN bias_reg_6.SN node_o_reg_6.SN node_o_reg_7.SN node_o_reg_8.SN w_reg_8_2.RN bias_reg_3.SN w_reg_7_2.RN w_reg_8_3.RN bias_reg_7.SN w_reg_6_2.RN w_reg_3_3.RN w_reg_4_3.RN w_reg_5_3.RN w_reg_6_3.RN w_reg_5_2.RN w_reg_7_3.RN bias_reg_2.SN bias_reg_4.SN bias_reg_0.SN w_reg_1_1.RN bias_reg_1.SN bias_reg_5.SN w_reg_8_0.RN w_reg_2_1.RN w_reg_8_1.RN w_reg_3_1.RN w_reg_4_1.RN w_reg_5_1.RN w_reg_0_0.RN w_reg_0_1.RN w_reg_1_0.RN w_reg_2_0.RN w_reg_3_0.RN w_reg_4_0.RN w_reg_6_1.RN w_reg_5_0.RN w_reg_2_3.RN w_reg_6_0.RN w_reg_4_2.RN w_reg_3_2.RN w_reg_2_2.RN w_reg_1_2.RN w_reg_7_0.RN w_reg_0_2.RN w_reg_7_1.RN
+NET we_i g872.A
+NET addr_i<2:0>
+NET addr_i<2> g1555__4733.B g1562.A
+NET addr_i<1> g1556__6161.A g1555__4733.A g1557__9315.B
+NET addr_i<0> g1536__8246.B g1564.A g1538__6131.B g1543__5115.A
+NET data_i<7:0>
+NET data_i<7> bias_reg_7.D w_reg_5_3.D w_reg_1_3.D w_reg_7_3.D w_reg_3_3.D
+NET data_i<6> w_reg_7_2.D w_reg_3_2.D bias_reg_6.D w_reg_1_2.D w_reg_5_2.D
+NET data_i<5> w_reg_7_1.D w_reg_1_1.D w_reg_3_1.D bias_reg_5.D w_reg_5_1.D
+NET data_i<4> bias_reg_4.D w_reg_1_0.D w_reg_3_0.D w_reg_5_0.D w_reg_7_0.D
+NET data_i<3> bias_reg_3.D w_reg_4_3.D w_reg_6_3.D w_reg_2_3.D w_reg_8_3.D w_reg_0_3.D
+NET data_i<2> w_reg_6_2.D w_reg_8_2.D w_reg_2_2.D w_reg_0_2.D bias_reg_2.D w_reg_4_2.D
+NET data_i<1> bias_reg_1.D w_reg_8_1.D w_reg_6_1.D w_reg_0_1.D w_reg_4_1.D w_reg_2_1.D
+NET data_i<0> w_reg_4_0.D w_reg_6_0.D w_reg_2_0.D bias_reg_0.D w_reg_0_0.D w_reg_8_0.D
+NET rdata_o<7:0>
+NET rdata_o<7> g1506__7098.Q
+NET rdata_o<6> g1507__6131.Q
+NET rdata_o<5> g1505__8246.Q
+NET rdata_o<4> g1508__1881.Q
+NET rdata_o<3> g1503__1705.Q
+NET rdata_o<2> g1504__5122.Q
+NET rdata_o<1> g1501__1617.Q
+NET rdata_o<0> g1502__2802.Q
+NET pixel_i<8:0>
+NET pixel_i<8> g1026__8246.A g1028__6131.A g1031__7482.A g1027__7098.A
+NET pixel_i<7> g1022__1617.A g1020__6783.A g1019__5526.A g1014__2398.A
+NET pixel_i<6> g1067__3680.A g1061__5107.A g1066__6783.A g1064__8428.A
+NET pixel_i<5> g1025__5122.A g1052__9315.A g1030__5115.A g1059__5477.A
+NET pixel_i<4> g1018__8428.A g1021__3680.A g1065__5526.A g1063__4319.A
+NET pixel_i<3> g1051__6161.A g1056__1666.A g1050__4733.A g1024__1705.A
+NET pixel_i<2> g1029__1881.A g1055__2346.A g1062__6260.A g1017__4319.A
+NET pixel_i<1> g1015__5107.A g1023__2802.A g1054__2883.A g1016__6260.A
+NET pixel_i<0> g1060__2398.A g1053__9945.A g1058__6417.A g1057__7410.A
+NET node_o<8:0>
+NET node_o<8> node_o_reg_8.Q
+NET node_o<7> node_o_reg_7.Q
+NET node_o<6> node_o_reg_6.Q
+NET node_o<5> node_o_reg_5.Q
+NET node_o<4> node_o_reg_4.Q
+NET node_o<3> node_o_reg_3.Q
+NET node_o<2> node_o_reg_2.Q
+NET node_o<1> node_o_reg_1.Q
+NET node_o<0> node_o_reg_0.Q
+NET fire_o fire_o_reg.Q
+NET bias<0> csa_g2008__2883.B bias_reg_0.Q g1524__4319.D
+NET bias<1> csa_g2002__5115.B g1522__5107.D bias_reg_1.Q
+NET bias<2> g1516__2346.B csa_g1999__7098.B bias_reg_2.Q
+NET bias<3> g1514__9945.D bias_reg_3.Q
+NET bias<4> bias_reg_4.Q csa_g1988__4319.B csa_g1987__6260.B g1517__1666.D csa_g1991__5526.A
+NET bias<5> csa_g1987__6260.C g1515__2883.B csa_g1983__5477.B bias_reg_5.Q
+NET bias<6> csa_g1979__1666.B bias_reg_6.Q g1520__5477.D
+NET bias<7> bias_reg_7.Q
+NET node_next<0> csa_g1980__7410.S node_o_reg_0.D
+NET node_next<1> csa_g1965__5122.S node_o_reg_1.D
+NET node_next<2> csa_g1959__5526.S node_o_reg_2.D
+NET node_next<3> csa_g1957__4319.S node_o_reg_3.D
+NET node_next<4> csa_g1956__6260.S node_o_reg_4.D
+NET node_next<5> node_o_reg_5.D csa_g1955__5107.S
+NET node_next<6> csa_g1954__2398.S node_o_reg_6.D
+NET node_next<7> node_o_reg_7.D csa_g1953__5477.S
+NET node_next<8> node_o_reg_8.D csa_g1952.Q
+NET w0<0> g1532__5122.B w_reg_0_0.Q g1060__2398.B
+NET w0<1> g1058__6417.B g1522__5107.B w_reg_0_1.Q
+NET w0<2> w_reg_0_2.Q g1057__7410.B g1521__2398.B
+NET w0<3> g1053__9945.B g1528__3680.B w_reg_0_3.Q
+NET w1<0> w_reg_1_0.Q g1016__6260.B g1523__6260.B
+NET w1<1> w_reg_1_1.Q g1518__7410.B g1054__2883.B
+NET w1<2> g1520__5477.B g1015__5107.B w_reg_1_2.Q
+NET w1<3> g1511__4733.B w_reg_1_3.Q g1023__2802.B
+NET w2<0> g1017__4319.B g1510__7482.B w_reg_2_0.Q
+NET w2<1> w_reg_2_1.Q g1530__2802.B g1062__6260.B
+NET w2<2> g1521__2398.D w_reg_2_2.Q g1055__2346.B
+NET w2<3> g1514__9945.B w_reg_2_3.Q g1029__1881.B
+NET w3<0> g1523__6260.D g1050__4733.B w_reg_3_0.Q
+NET w3<1> w_reg_3_1.Q g1056__1666.B
+NET w3<2> g1051__6161.B g1512__6161.B w_reg_3_2.Q
+NET w3<3> g1024__1705.B g1513__9315.B w_reg_3_3.Q
+NET w4<0> g1021__3680.B w_reg_4_0.Q g1527__6783.B
+NET w4<1> g1018__8428.B w_reg_4_1.Q g1519__6417.D
+NET w4<2> g1525__8428.B g1065__5526.B w_reg_4_2.Q
+NET w4<3> w_reg_4_3.Q g1063__4319.B g1509__5115.D
+NET w5<0> g1052__9315.B w_reg_5_0.Q g1517__1666.B
+NET w5<1> g1059__5477.B g1518__7410.D w_reg_5_1.Q
+NET w5<2> g1512__6161.D g1030__5115.B w_reg_5_2.Q
+NET w5<3> g1025__5122.B w_reg_5_3.Q g1511__4733.D
+NET w6<0> g1067__3680.B g1510__7482.D w_reg_6_0.Q
+NET w6<1> g1066__6783.B g1529__1617.B w_reg_6_1.Q
+NET w6<2> w_reg_6_2.Q g1516__2346.D g1064__8428.B
+NET w6<3> w_reg_6_3.Q g1061__5107.B g1531__1705.B
+NET w7<0> g1014__2398.B w_reg_7_0.Q
+NET w7<1> w_reg_7_1.Q g1022__1617.B g1515__2883.D
+NET w7<2> g1020__6783.B w_reg_7_2.Q
+NET w7<3> w_reg_7_3.Q g1019__5526.B g1513__9315.D
+NET w8<0> w_reg_8_0.Q g1031__7482.B g1524__4319.B
+NET w8<1> g1519__6417.B w_reg_8_1.Q g1028__6131.B
+NET w8<2> g1526__5526.B g1027__7098.B w_reg_8_2.Q
+NET w8<3> g1026__8246.B g1509__5115.B w_reg_8_3.Q
+NET n_0 g868__2346.A g867__2883.A g869__1666.A g870__7410.A g871__6417.A g866__9945.A g872.Q
+NET n_1 w_reg_5_2.E w_reg_4_1.E w_reg_5_3.E w_reg_4_2.E w_reg_4_0.E w_reg_5_1.E w_reg_5_0.E g871__6417.Q w_reg_4_3.E
+NET n_100 csa_g2001__1881.CI g1035.Q
+NET n_101 g998.Q csa_g2000__6131.CI
+NET n_102 csa_g2002__5115.A g1036.Q
+NET n_103 g997.Q csa_g1999__7098.A
+NET n_104 g1005.Q csa_g2007__9945.A
+NET n_105 csa_g1997__5122.A g999.Q
+NET n_106 csa_g1996__1705.A g1044.Q
+NET n_107 g1037.Q csa_g1994__1617.A
+NET n_108 g1011.Q g2016.CI
+NET n_109 csa_g1998__8246.A g1032.Q
+NET n_11 w_reg_7_0.QN g1508__1881.A
+NET n_110 csa_g1993__3680.CI g1038.Q
+NET n_111 g1033.Q csa_g1995__2802.CI
+NET n_112 g1006.Q g2014.B csa_g2005__6161.A
+NET n_113 csa_g1998__8246.CI g1003.Q
+NET n_114 g1000.Q csa_g1985__5107.B
+NET n_115 g1047.Q csa_g1978__2346.B
+NET n_116 g1045.Q csa_g2005__6161.B g2014.A
+NET n_117 g1034.Q csa_g1997__5122.B
+NET n_118 g1041.Q csa_g1993__3680.A
+NET n_119 g1012.Q csa_g1995__2802.A
+NET n_120 g1007.Q csa_g2001__1881.A
+NET n_121 csa_g2000__6131.B g1049.Q
+NET n_122 g1048.Q csa_g1996__1705.CI
+NET n_123 g1046.Q csa_g1994__1617.CI
+NET n_124 g1043.Q g2016.B
+NET n_125 csa_g1998__8246.B g996.Q
+NET n_126 csa_g1996__1705.B g1004.Q
+NET n_127 csa_g1994__1617.B g1002.Q
+NET n_128 g1001.Q g2016.A
+NET n_129 g1013.Q csa_g2008__2883.A
+NET n_13 g1505__8246.A w_reg_3_1.QN
+NET n_130 csa_g1993__3680.B g1010.Q
+NET n_131 csa_g1995__2802.B g1009.Q
+NET n_132 csa_g2001__1881.B g1008.Q
+NET n_14 g1544__7482.B g1557__9315.Q g1543__5115.B
+NET n_15 g1542__1881.A g1538__6131.A g1556__6161.Q
+NET n_156 g2.Q csa_g1955__5107.B
+NET n_157 csa_g1958__8428.A g2013.Q
+NET n_158 csa_g1963__2802.B g2014.Q
+NET n_16 g1537__7098.A g1536__8246.A g1555__4733.Q
+NET n_160 g3.A g2016.CO
+NET n_161 csa_g1987__6260.A g3.Q csa_g1991__5526.B csa_g1988__4319.A
+NET n_162 g2016.S csa_g1971__7482.B csa_g1989__8428.B
+NET n_17 g1541.A g1529__1617.A g1516__2346.C g1513__9315.C g1531__1705.A g1515__2883.C g1544__7482.Q g1510__7482.C
+NET n_18 g1518__7410.C g1509__5115.C g1512__6161.C g1519__6417.C g1511__4733.C g1517__1666.A g1527__6783.A g1525__8428.A g1540.A g1543__5115.Q
+NET n_19 g1539.Q g1509__5115.A g1526__5526.A g1519__6417.A g1524__4319.A
+NET n_2 w_reg_1_3.E w_reg_0_0.E g870__7410.Q w_reg_1_1.E w_reg_1_2.E w_reg_0_3.E w_reg_1_0.E w_reg_0_1.E w_reg_0_2.E
+NET n_20 g1515__2883.A g1524__4319.C g1516__2346.A g1514__9945.C g1520__5477.C g1517__1666.C g1535.Q g1522__5107.C
+NET n_21 g1523__6260.A g1511__4733.A g1534.Q g1522__5107.A g1520__5477.A g1518__7410.A g1532__5122.A g1521__2398.A g1528__3680.A
+NET n_22 g1514__9945.A g1533.Q g1513__9315.A g1512__6161.A g1510__7482.A g1523__6260.C g1530__2802.A g1521__2398.C
+NET n_23 g1502__2802.D g1532__5122.Q
+NET n_24 g1503__1705.C g1531__1705.Q
+NET n_25 g1501__1617.D g1530__2802.Q
+NET n_26 g1529__1617.Q g1501__1617.C
+NET n_27 g1503__1705.D g1528__3680.Q
+NET n_28 g1527__6783.Q g1502__2802.C
+NET n_29 g1504__5122.D g1526__5526.Q
+NET n_3 g869__1666.Q w_reg_8_0.E w_reg_8_3.E w_reg_8_1.E w_reg_8_2.E
+NET n_30 g1504__5122.C g1525__8428.Q
+NET n_31 g1524__4319.Q g1502__2802.A
+NET n_32 g1508__1881.D g1523__6260.Q
+NET n_33 g1522__5107.Q g1501__1617.B
+NET n_34 g1521__2398.Q g1504__5122.B
+NET n_35 g1520__5477.Q g1507__6131.D
+NET n_36 g1519__6417.Q g1501__1617.A
+NET n_37 g1518__7410.Q g1505__8246.C
+NET n_38 g1517__1666.Q g1508__1881.C
+NET n_39 g1516__2346.Q g1504__5122.A
+NET n_4 w_reg_6_3.E g868__2346.Q w_reg_7_1.E w_reg_6_0.E w_reg_6_2.E w_reg_7_2.E w_reg_6_1.E w_reg_7_3.E w_reg_7_0.E
+NET n_40 g1515__2883.Q g1505__8246.D
+NET n_41 g1514__9945.Q g1503__1705.B
+NET n_42 g1506__7098.D g1513__9315.Q
+NET n_43 g1512__6161.Q g1507__6131.C
+NET n_44 g1511__4733.Q g1506__7098.C
+NET n_45 g1502__2802.B g1510__7482.Q
+NET n_46 g1503__1705.A g1509__5115.Q
+NET n_47 g1067__3680.Q g1049.A
+NET n_48 g1048.A g1066__6783.Q
+NET n_49 g1065__5526.Q g1047.A
+NET n_5 bias_reg_4.E bias_reg_0.E bias_reg_5.E bias_reg_1.E bias_reg_6.E bias_reg_2.E g867__2883.Q bias_reg_3.E bias_reg_7.E
+NET n_50 g1064__8428.Q g1046.A
+NET n_51 g1063__4319.Q g1045.A
+NET n_52 g1044.A g1062__6260.Q
+NET n_53 g1043.A g1061__5107.Q
+NET n_54 g1042.A g1060__2398.Q
+NET n_55 g1059__5477.Q g1041.A
+NET n_56 g1040.A g1058__6417.Q
+NET n_57 g1057__7410.Q g1039.A
+NET n_58 g1056__1666.Q g1038.A
+NET n_59 g1055__2346.Q g1037.A
+NET n_6 w_reg_3_3.E w_reg_2_0.E w_reg_3_1.E w_reg_2_3.E g866__9945.Q w_reg_2_2.E w_reg_3_2.E w_reg_2_1.E w_reg_3_0.E
+NET n_60 g1036.A g1054__2883.Q
+NET n_61 g1035.A g1053__9945.Q
+NET n_62 g1052__9315.Q g1034.A
+NET n_63 g1051__6161.Q g1033.A
+NET n_64 g1050__4733.Q g1032.A
+NET n_65 g1031__7482.Q g1013.A
+NET n_66 g1012.A g1030__5115.Q
+NET n_67 g1029__1881.Q g1011.A
+NET n_68 g1028__6131.Q g1010.A
+NET n_69 g1027__7098.Q g1009.A
+NET n_7 g1542__1881.B g1537__7098.B g1564.Q g1544__7482.A
+NET n_70 g1008.A g1026__8246.Q
+NET n_71 g1025__5122.Q g1007.A
+NET n_72 g1006.A g1024__1705.Q
+NET n_73 g1005.A g1023__2802.Q
+NET n_74 g1004.A g1022__1617.Q
+NET n_75 g1021__3680.Q g1003.A
+NET n_76 g1020__6783.Q g1002.A
+NET n_77 g1019__5526.Q g1001.A
+NET n_78 g1000.A g1018__8428.Q
+NET n_79 g1017__4319.Q g999.A
+NET n_8 w_reg_7_2.QN g1507__6131.A
+NET n_80 g998.A g1016__6260.Q
+NET n_81 g997.A g1015__5107.Q
+NET n_82 g996.A g1014__2398.Q
+NET n_83 g1542__1881.Q g1539.A g869__1666.B
+NET n_84 g871__6417.B g1540.Q
+NET n_85 g1535.A g867__2883.B g1506__7098.B g1538__6131.Q
+NET n_86 g1533.A g1505__8246.B g866__9945.B g1536__8246.Q
+NET n_87 g1508__1881.B g1507__6131.B g868__2346.B g1541.Q
+NET n_88 g1534.A g870__7410.B g1537__7098.Q
+NET n_9 g1557__9315.A g1556__6161.B g1562.Q
+NET n_97 g1042.Q csa_g2000__6131.A
+NET n_98 g1040.Q csa_g2002__5115.CI
+NET n_99 csa_g1999__7098.CI g1039.Q
+NET t_0 g1506__7098.A bias_reg_7.QN csa_g1953__5477.B
+NET t_1 csa_g2007__9945.B bias_reg_3.QN
+NET t_12 csa_g1976__2883.B csa_g2002__5115.CO
+NET t_13 csa_g1975__9945.A csa_g2002__5115.S
+NET t_14 csa_g1992__6783.B csa_g1970__5115.B csa_g2001__1881.CO
+NET t_15 csa_g1989__8428.A csa_g1971__7482.A csa_g2001__1881.S
+NET t_16 csa_g1985__5107.CI csa_g2000__6131.CO
+NET t_17 csa_g2000__6131.S csa_g1980__7410.B
+NET t_18 csa_g1999__7098.CO csa_g1982__6417.B
+NET t_19 csa_g1999__7098.S csa_g1976__2883.A
+NET t_20 csa_g1975__9945.B csa_g1998__8246.CO
+NET t_21 csa_g1980__7410.CI csa_g1998__8246.S
+NET t_22 csa_g1997__5122.CO csa_g1974__9315.B
+NET t_23 csa_g1980__7410.A csa_g1997__5122.S
+NET t_24 csa_g1978__2346.CI csa_g1996__1705.CO
+NET t_25 csa_g1996__1705.S csa_g1974__9315.A
+NET t_26 csa_g1982__6417.A csa_g1995__2802.CO
+NET t_27 csa_g1995__2802.S csa_g1976__2883.CI
+NET t_28 csa_g1994__1617.CO csa_g1982__6417.CI
+NET t_29 csa_g1969__1881.A csa_g1994__1617.S
+NET t_30 csa_g1978__2346.A csa_g1993__3680.CO
+NET t_31 csa_g1975__9945.CI csa_g1993__3680.S
+NET t_32 csa_g1992__6783.Q csa_g1972__4733.S
+NET t_33 csa_g1991__5526.Q csa_g1990.A csa_g1988__4319.C
+NET t_34 csa_g1990.Q csa_g1983__5477.A
+NET t_35 csa_g1989__8428.Q csa_g1973__6161.S
+NET t_36 g2013.B csa_g1967__7098.B csa_g1988__4319.Q
+NET t_37 csa_g1987__6260.Q csa_g1986.A csa_g1983__5477.C
+NET t_38 csa_g1979__1666.A csa_g1986.Q
+NET t_39 csa_g1969__1881.B csa_g1985__5107.CO
+NET t_4 csa_g1985__5107.A csa_g2008__2883.CO
+NET t_40 csa_g1985__5107.S csa_g1974__9315.CI
+NET t_42 g2.A csa_g1962__1617.B csa_g1983__5477.Q
+NET t_43 csa_g1963__2802.A csa_g1982__6417.S
+NET t_44 csa_g1981.A csa_g1972__4733.B csa_g1982__6417.CO
+NET t_45 csa_g1972__4733.A csa_g1981.Q csa_g1970__5115.C
+NET t_46 csa_g1980__7410.CO csa_g1965__5122.B
+NET t_48 csa_g1979__1666.CO csa_g1953__5477.A
+NET t_49 csa_g1954__2398.B csa_g1979__1666.S
+NET t_5 csa_g2008__2883.S csa_g1997__5122.CI
+NET t_50 csa_g1978__2346.S csa_g1964__1705.B
+NET t_51 csa_g1978__2346.CO csa_g1977.A csa_g1973__6161.B
+NET t_52 csa_g1971__7482.C csa_g1973__6161.A csa_g1977.Q
+NET t_53 csa_g1976__2883.CO csa_g1963__2802.CI
+NET t_54 csa_g1964__1705.CI csa_g1976__2883.S
+NET t_55 csa_g1975__9945.CO csa_g1969__1881.CI
+NET t_56 csa_g1975__9945.S csa_g1965__5122.A
+NET t_57 csa_g1964__1705.A csa_g1974__9315.CO
+NET t_58 csa_g1974__9315.S csa_g1965__5122.CI
+NET t_59 csa_g1960__6783.B csa_g1973__6161.Q
+NET t_6 csa_g1970__5115.A csa_g1992__6783.A csa_g2007__9945.CO
+NET t_60 csa_g1972__4733.Q csa_g1958__8428.B
+NET t_61 csa_g1971__7482.Q g2013.C csa_g1967__7098.C
+NET t_62 csa_g1970__5115.Q g2.B csa_g1962__1617.A
+NET t_63 csa_g1960__6783.A csa_g1969__1881.CO
+NET t_64 csa_g1959__5526.B csa_g1969__1881.S
+NET t_66 csa_g1962__1617.C g2.C csa_g1967__7098.Q
+NET t_68 csa_g1965__5122.CO csa_g1959__5526.A
+NET t_7 csa_g2005__6161.C csa_g2007__9945.S g2014.C
+NET t_70 csa_g1957__4319.B csa_g1964__1705.CO
+NET t_71 csa_g1959__5526.CI csa_g1964__1705.S
+NET t_72 csa_g1958__8428.CI csa_g1963__2802.CO
+NET t_73 csa_g1963__2802.S csa_g1960__6783.CI
+NET t_74 csa_g1954__2398.A csa_g1962__1617.Q
+NET t_76 csa_g1960__6783.CO csa_g1956__6260.B
+NET t_77 csa_g1960__6783.S csa_g1957__4319.A
+NET t_78 csa_g1957__4319.CI csa_g1959__5526.CO
+NET t_80 csa_g1955__5107.A csa_g1958__8428.CO
+NET t_81 csa_g1956__6260.A csa_g1958__8428.S
+NET t_82 csa_g1956__6260.CI csa_g1957__4319.CO
+NET t_84 csa_g1956__6260.CO csa_g1955__5107.CI
+NET t_86 csa_g1955__5107.CO csa_g1954__2398.CI
+NET t_88 csa_g1954__2398.CO csa_g1953__5477.CI
+NET t_9 csa_g2005__6161.Q g2013.A csa_g1967__7098.A
+NET t_90 csa_g1952.A fire_o_reg.D csa_g1953__5477.CO
+NET net1 node_o_reg_7.QN
+NET net2 node_o_reg_6.QN
+NET net3 node_o_reg_5.QN
+NET net4 node_o_reg_4.QN
+NET net5 node_o_reg_3.QN
+NET net6 node_o_reg_2.QN
+NET net7 node_o_reg_1.QN
+NET net8 node_o_reg_0.QN
+NET net9 fire_o_reg.QN
+NET net10 node_o_reg_8.QN
+NET net11 w_reg_4_3.QN
+NET net12 w_reg_5_3.QN
+NET net13 w_reg_6_3.QN
+NET net14 w_reg_7_3.QN
+NET net15 w_reg_8_3.QN
+NET net16 w_reg_5_2.QN
+NET net17 w_reg_6_2.QN
+NET net18 w_reg_8_2.QN
+NET net19 bias_reg_2.QN
+NET net20 bias_reg_6.QN
+NET net21 w_reg_0_3.QN
+NET net22 w_reg_1_3.QN
+NET net23 w_reg_2_3.QN
+NET net24 w_reg_3_3.QN
+NET net25 w_reg_7_1.QN
+NET net26 w_reg_8_1.QN
+NET net27 bias_reg_1.QN
+NET net28 bias_reg_5.QN
+NET net29 w_reg_0_2.QN
+NET net30 w_reg_1_2.QN
+NET net31 w_reg_2_2.QN
+NET net32 w_reg_3_2.QN
+NET net33 w_reg_4_2.QN
+NET net34 bias_reg_0.QN
+NET net35 bias_reg_4.QN
+NET net36 w_reg_0_1.QN
+NET net37 w_reg_1_1.QN
+NET net38 w_reg_2_1.QN
+NET net39 w_reg_4_1.QN
+NET net40 w_reg_5_1.QN
+NET net41 w_reg_6_1.QN
+NET net42 w_reg_0_0.QN
+NET net43 w_reg_1_0.QN
+NET net44 w_reg_2_0.QN
+NET net45 w_reg_3_0.QN
+NET net46 w_reg_4_0.QN
+NET net47 w_reg_5_0.QN
+NET net48 w_reg_6_0.QN
+NET net49 w_reg_8_0.QN

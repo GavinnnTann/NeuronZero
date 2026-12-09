@@ -1,0 +1,7 @@
+# The ASIC flow runs on Linux: keep its sources LF in every checkout.
+asic/** text=auto eol=lf
+
+# Documents that can look like text to git: never convert their line endings.
+*.pdf binary
+*.docx binary
+*.xlsx binary

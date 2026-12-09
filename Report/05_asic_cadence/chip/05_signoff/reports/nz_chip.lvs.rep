@@ -1,0 +1,37 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : nz_chip.lvs.rep
+ERC Summary File         : result.sum
+LVS Comparison Report    : nz_chip.lvs.rep.cls
+LVS Find Shorts Report   : nz_chip.lvs.rep.shorts
+Layout Name              : ../GDS/nz_chip.gds ("nz_chip")
+User Name                : <user>
+Creation Time            : Tue Oct  6 01:41:21 2026
+Current directory        : ~/2D2_Group_5/virtuoso/lvs_chip
+PVS Version              : 22.20.005-s504 Sun May 7 19:07:09 PDT 2023
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_FIND_SHORTS  -by_layer  -cell primary
+    LVS_FIND_SHORTS result file "nz_chip.lvs.rep.shorts"
+
+Warnings and errors of connectivity for cell "VDD3ALLP"
+-------------------------------------------------------
+
+[WARN] Different labels for net 3, it is assigned to "vdd3r1!":
+    [1] Label "vdd3r1!" on layer 604(M3PIN) at (1.450, 322.900)
+    [2] Label "vdd3r1!" on layer 604(M3PIN) at (99.450, 322.900)
+    [3] Label "vdd3r2!" on layer 604(M3PIN) at (1.450, 267.100)
+    [4] Label "vdd3r2!" on layer 604(M3PIN) at (99.350, 267.100)
+

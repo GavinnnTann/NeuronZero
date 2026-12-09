@@ -1,0 +1,52 @@
+xrun(64): 23.03-s004: (c) Copyright 1995-2023 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	23.03-s004: Started on Oct 05, 2026 at 22:25:10 +08
+xrun
+	-64bit
+	-timescale 1ns/1ps
+	-access +rwc
+	-top tb_nz_neuron
+	../RTL/TB/tb_nz_neuron.sv
+	../RTL/SRC/nz_neuron.v
+	-define DUMP_VCD="../LOG/wave_rtl.vcd"
+	-xmlibdirname xcelium_rtl.d
+	-l ../LOG/SIM_rtl.log
+file: ../RTL/TB/tb_nz_neuron.sv
+	module worklib.tb_nz_neuron:sv
+		errors: 0, warnings: 0
+file: ../RTL/SRC/nz_neuron.v
+	module worklib.nz_neuron:v
+		errors: 0, warnings: 0
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+	Top level design units:
+		tb_nz_neuron
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.nz_neuron:v <0x2b1e3f09>
+			streams:  13, words:  8781
+		worklib.tb_nz_neuron:sv <0x667a0413>
+			streams:  17, words: 20064
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                 2       2
+		Registers:              34      34
+		Scalar wires:            5       -
+		Vectored wires:          7       -
+		Always blocks:           4       4
+		Initial blocks:          5       5
+		Pseudo assignments:      9       -
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_nz_neuron:sv
+Loading snapshot worklib.tb_nz_neuron:sv .................... Done
+xcelium> source /home/usr/cad_tools/EDA/cdns/XCELIUMMAIN23-03-004/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,PRUASZ: Unpacked array at "tb_nz_neuron.exp_mem" of 51712 elements exceeds limit of 16384 - not probed
+ Use 'probe -create -unpacked 51712 tb_nz_neuron.exp_mem' or 'setenv SHM_UNPACKED_LIMIT 51712' to adjust limit.
+[INFO] 101 programs, 52319 checks, 20210 fires
+TB PASS
+Simulation complete via $finish(1) at time 2104920 NS + 0
+../RTL/TB/tb_nz_neuron.sv:117         $finish();
+xcelium> exit
+TOOL:	xrun(64)	23.03-s004: Exiting on Oct 05, 2026 at 22:25:12 +08  (total: 00:00:02)

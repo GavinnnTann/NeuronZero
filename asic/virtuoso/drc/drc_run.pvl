@@ -1,0 +1,3 @@
+// DRC of the neuron macro: the AMS C35B3C0 PVS deck, on the GDS strmout wrote.
+results_db "nz_neuron.drc.db" -ascii;
+include "$AMS_DIR/pvs/c35b3/c35b3c0/drc.pvl"

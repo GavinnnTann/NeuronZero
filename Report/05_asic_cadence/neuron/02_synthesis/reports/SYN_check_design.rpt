@@ -1,0 +1,378 @@
+
+ 	 Check Design Report (c)
+	 ------------------- 
+No subdesign's name is greater than 1.5k in length.
+
+ Feedthrough Module(s)
+ -------------------------
+No feed through module in 'nz_neuron'
+
+  Unresolved References & Empty Modules
+  ------------------------------------- 
+No unresolved references in design 'nz_neuron'
+
+No empty modules in design 'nz_neuron'
+
+ Unloaded Pin(s), Port(s)
+ -------------------------
+No unloaded sequential element in 'nz_neuron'
+
+No unloaded port in 'nz_neuron'
+
+ Unloaded Combinational Pin(s)
+ -------------------------------
+No unloaded combinational element in 'nz_neuron'
+
+ Assigns
+ ------- 
+Total number of assign statements in design 'nz_neuron' : 0
+
+ Undriven Port(s)/Pin(s)
+ ------------------------
+No undriven combinational pin in 'nz_neuron'
+
+No undriven sequential pin in 'nz_neuron'
+
+No undriven hierarchical pin in 'nz_neuron'
+
+No undriven port in 'nz_neuron'
+
+ Multidriven Port(s)/Pin(s)
+--------------------------
+
+No multidriven combinational pin in 'nz_neuron'
+
+No multidriven sequential pin in 'nz_neuron'
+
+No multidriven hierarchical pin in 'nz_neuron'
+
+No multidriven ports in 'nz_neuron'
+
+No multidriven unloaded nets in 'nz_neuron'
+
+  Constant Pin(s)
+  ----------------
+No constant combinational pin(s) in design 'nz_neuron'
+
+No constant sequential pin(s) in design 'nz_neuron'
+
+No constant hierarchical pin(s) in design 'nz_neuron'
+
+No constant connected ports in design 'nz_neuron'
+
+  Preserved instances(s)
+  ----------------
+No preserved combinational instance(s) in design 'nz_neuron'
+No preserved sequential instance(s) in design 'nz_neuron'
+No preserved hierarchical instance(s) in design 'nz_neuron'
+
+  Physical only instances(s)
+  ----------------
+No physical only instance(s) in design 'nz_neuron'
+
+  Logical only instance(s) and linked libcells
+    -----------------------------------------
+design 'nz_neuron' has following logical only instance(s)
+inst:nz_neuron/g996
+inst:nz_neuron/g997
+inst:nz_neuron/g998
+inst:nz_neuron/g999
+inst:nz_neuron/g1000
+inst:nz_neuron/g1001
+inst:nz_neuron/g1002
+inst:nz_neuron/g1003
+inst:nz_neuron/g1004
+inst:nz_neuron/g1005
+inst:nz_neuron/g1006
+inst:nz_neuron/g1007
+inst:nz_neuron/g1008
+inst:nz_neuron/g1009
+inst:nz_neuron/g1010
+inst:nz_neuron/g1011
+inst:nz_neuron/g1012
+inst:nz_neuron/g1013
+inst:nz_neuron/g1014__2398
+inst:nz_neuron/g1015__5107
+inst:nz_neuron/g1016__6260
+inst:nz_neuron/g1017__4319
+inst:nz_neuron/g1018__8428
+inst:nz_neuron/g1019__5526
+inst:nz_neuron/g1020__6783
+inst:nz_neuron/g1021__3680
+inst:nz_neuron/g1022__1617
+inst:nz_neuron/g1023__2802
+inst:nz_neuron/g1024__1705
+inst:nz_neuron/g1025__5122
+inst:nz_neuron/g1026__8246
+inst:nz_neuron/g1027__7098
+inst:nz_neuron/g1028__6131
+inst:nz_neuron/g1029__1881
+inst:nz_neuron/g1030__5115
+inst:nz_neuron/g1031__7482
+inst:nz_neuron/g1032
+inst:nz_neuron/g1033
+inst:nz_neuron/g1034
+inst:nz_neuron/g1035
+inst:nz_neuron/g1036
+inst:nz_neuron/g1037
+inst:nz_neuron/g1038
+inst:nz_neuron/g1039
+inst:nz_neuron/g1040
+inst:nz_neuron/g1041
+inst:nz_neuron/g1042
+inst:nz_neuron/g1043
+inst:nz_neuron/g1044
+inst:nz_neuron/g1045
+inst:nz_neuron/g1046
+inst:nz_neuron/g1047
+inst:nz_neuron/g1048
+inst:nz_neuron/g1049
+inst:nz_neuron/g1050__4733
+inst:nz_neuron/g1051__6161
+inst:nz_neuron/g1052__9315
+inst:nz_neuron/g1053__9945
+inst:nz_neuron/g1054__2883
+inst:nz_neuron/g1055__2346
+inst:nz_neuron/g1056__1666
+inst:nz_neuron/g1057__7410
+inst:nz_neuron/g1058__6417
+inst:nz_neuron/g1059__5477
+inst:nz_neuron/g1060__2398
+inst:nz_neuron/g1061__5107
+inst:nz_neuron/g1062__6260
+inst:nz_neuron/g1063__4319
+inst:nz_neuron/g1064__8428
+inst:nz_neuron/g1065__5526
+inst:nz_neuron/g1066__6783
+inst:nz_neuron/g1067__3680
+inst:nz_neuron/g1501__1617
+inst:nz_neuron/g1502__2802
+inst:nz_neuron/g1503__1705
+inst:nz_neuron/g1504__5122
+inst:nz_neuron/g1505__8246
+inst:nz_neuron/g1506__7098
+inst:nz_neuron/g1507__6131
+inst:nz_neuron/g1508__1881
+inst:nz_neuron/g1509__5115
+inst:nz_neuron/g1510__7482
+inst:nz_neuron/g1511__4733
+inst:nz_neuron/g1512__6161
+inst:nz_neuron/g1513__9315
+inst:nz_neuron/g1514__9945
+inst:nz_neuron/g1515__2883
+inst:nz_neuron/g1516__2346
+inst:nz_neuron/g1517__1666
+inst:nz_neuron/g1518__7410
+inst:nz_neuron/g1519__6417
+inst:nz_neuron/g1520__5477
+inst:nz_neuron/g1521__2398
+inst:nz_neuron/g1522__5107
+inst:nz_neuron/g1523__6260
+inst:nz_neuron/g1524__4319
+inst:nz_neuron/g1525__8428
+inst:nz_neuron/g1526__5526
+inst:nz_neuron/g1527__6783
+inst:nz_neuron/g1528__3680
+inst:nz_neuron/g1529__1617
+inst:nz_neuron/g1530__2802
+inst:nz_neuron/g1531__1705
+inst:nz_neuron/g1532__5122
+inst:nz_neuron/g1533
+inst:nz_neuron/g1534
+inst:nz_neuron/g1535
+inst:nz_neuron/g1536__8246
+inst:nz_neuron/g1537__7098
+inst:nz_neuron/g1538__6131
+inst:nz_neuron/g1539
+inst:nz_neuron/g1540
+inst:nz_neuron/g1541
+inst:nz_neuron/g1542__1881
+inst:nz_neuron/g1543__5115
+inst:nz_neuron/g1544__7482
+inst:nz_neuron/fire_o_reg
+inst:nz_neuron/node_o_reg[6]
+inst:nz_neuron/node_o_reg[8]
+inst:nz_neuron/node_o_reg[2]
+inst:nz_neuron/node_o_reg[7]
+inst:nz_neuron/node_o_reg[5]
+inst:nz_neuron/node_o_reg[4]
+inst:nz_neuron/node_o_reg[0]
+inst:nz_neuron/node_o_reg[1]
+inst:nz_neuron/node_o_reg[3]
+inst:nz_neuron/g1555__4733
+inst:nz_neuron/g1556__6161
+inst:nz_neuron/g1557__9315
+inst:nz_neuron/g1562
+inst:nz_neuron/g1564
+inst:nz_neuron/w_reg[3][2]
+inst:nz_neuron/bias_reg[1]
+inst:nz_neuron/bias_reg[2]
+inst:nz_neuron/w_reg[1][3]
+inst:nz_neuron/w_reg[2][0]
+inst:nz_neuron/w_reg[2][1]
+inst:nz_neuron/w_reg[2][2]
+inst:nz_neuron/bias_reg[3]
+inst:nz_neuron/w_reg[2][3]
+inst:nz_neuron/w_reg[3][0]
+inst:nz_neuron/w_reg[3][1]
+inst:nz_neuron/bias_reg[0]
+inst:nz_neuron/bias_reg[4]
+inst:nz_neuron/bias_reg[5]
+inst:nz_neuron/w_reg[3][3]
+inst:nz_neuron/w_reg[4][0]
+inst:nz_neuron/w_reg[4][1]
+inst:nz_neuron/w_reg[4][2]
+inst:nz_neuron/bias_reg[6]
+inst:nz_neuron/w_reg[4][3]
+inst:nz_neuron/w_reg[5][0]
+inst:nz_neuron/bias_reg[7]
+inst:nz_neuron/w_reg[7][1]
+inst:nz_neuron/w_reg[5][2]
+inst:nz_neuron/w_reg[0][0]
+inst:nz_neuron/w_reg[0][1]
+inst:nz_neuron/w_reg[5][3]
+inst:nz_neuron/w_reg[6][0]
+inst:nz_neuron/w_reg[6][1]
+inst:nz_neuron/w_reg[6][2]
+inst:nz_neuron/w_reg[0][2]
+inst:nz_neuron/w_reg[6][3]
+inst:nz_neuron/w_reg[7][0]
+inst:nz_neuron/w_reg[5][1]
+inst:nz_neuron/w_reg[7][2]
+inst:nz_neuron/w_reg[0][3]
+inst:nz_neuron/w_reg[1][0]
+inst:nz_neuron/w_reg[7][3]
+inst:nz_neuron/w_reg[8][0]
+inst:nz_neuron/w_reg[8][1]
+inst:nz_neuron/w_reg[1][1]
+inst:nz_neuron/w_reg[8][2]
+inst:nz_neuron/w_reg[8][3]
+inst:nz_neuron/w_reg[1][2]
+inst:nz_neuron/g866__9945
+inst:nz_neuron/g867__2883
+inst:nz_neuron/g868__2346
+inst:nz_neuron/g869__1666
+inst:nz_neuron/g870__7410
+inst:nz_neuron/g871__6417
+inst:nz_neuron/g872
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1952
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1953__5477
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1954__2398
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1955__5107
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1956__6260
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1957__4319
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1958__8428
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1959__5526
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1960__6783
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1962__1617
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1963__2802
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1964__1705
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1965__5122
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1967__7098
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1969__1881
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1970__5115
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1971__7482
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1972__4733
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1973__6161
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1974__9315
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1975__9945
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1976__2883
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1977
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1978__2346
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1979__1666
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1980__7410
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1981
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1982__6417
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1983__5477
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1985__5107
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1986
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1987__6260
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1988__4319
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1989__8428
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1990
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1991__5526
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1992__6783
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1993__3680
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1994__1617
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1995__2802
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1996__1705
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1997__5122
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1998__8246
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g1999__7098
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g2000__6131
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g2001__1881
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g2002__5115
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g2005__6161
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g2007__9945
+inst:nz_neuron/csa_tree_ADD_TC_OP_8_groupi_g2008__2883
+inst:nz_neuron/g2
+inst:nz_neuron/g2013
+inst:nz_neuron/g2014
+inst:nz_neuron/g3
+inst:nz_neuron/g2016
+Total number of logical only instances in design 'nz_neuron' : 237
+
+design 'nz_neuron' has the following logical only libcells linked to above instance(s)
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/INV3
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/INV2
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/NAND22
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/NAND41
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/OAI2111
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/AOI221
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/NOR21
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/DFC3
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/DFP3
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/CLKIN3
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/DFEC1
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/DFEP1
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/ADD32
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/IMAJ31
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/MAJ31
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/IMUX21
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/ADD22
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/AOI211
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/NOR31
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/XOR21
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/XNR31
+lib_cell:default_emulate_libset_max/c35_CORELIB_TYP/INV0
+
+Libcells with no corresponding LEF
+----------------------------------
+No libcell(s) found.
+
+LEF cells with no corresponding libcell
+---------------------------------------
+
+No physical (LEF) cells found.
+
+ Summary
+ ------- 
+
+              Name                       Total
+----------------------------------------------
+Unresolved References                        0
+Empty Modules                                0
+Unloaded Port(s)                             0
+Unloaded Sequential Pin(s)                   0
+Unloaded Combinational Pin(s)                0
+Assigns                                      0
+Undriven Port(s)                             0
+Undriven Leaf Pin(s)                         0
+Undriven hierarchical pin(s)                 0
+Multidriven Port(s)                          0
+Multidriven Leaf Pin(s)                      0
+Multidriven hierarchical Pin(s)              0
+Multidriven unloaded net(s)                  0
+Constant Port(s)                             0
+Constant Leaf Pin(s)                         0
+Constant hierarchical Pin(s)                 0
+Preserved leaf instance(s)                   0
+Preserved hierarchical instance(s)           0
+Feedthrough Modules(s)                       0
+Libcells with no LEF cell                    0
+Physical (LEF) cells with no libcell         0
+Subdesigns with long module name             0
+Physical only instance(s)                    0
+Logical only instance(s)                   237
+
+  Done Checking the design.

@@ -1,0 +1,4 @@
+// LVS of the neuron macro: the AMS C35B3C0 PVS deck, with our reports.
+lvs_report_file "nz_neuron.lvs.rep";
+results_db -erc "nz_neuron.erc.db" -ascii;
+include "$AMS_DIR/pvs/c35b3/c35b3c0/lvs.pvl"

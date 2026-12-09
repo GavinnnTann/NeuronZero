@@ -1,0 +1,200 @@
+xrun(64): 23.03-s004: (c) Copyright 1995-2023 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	23.03-s004: Started on Oct 05, 2026 at 22:25:12 +08
+xrun
+	-64bit
+	-timescale 1ns/1ps
+	-access +rwc
+	-top tb_nz_neuron
+	../RTL/TB/tb_nz_neuron.sv
+	-v /home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_CORELIB.v
+	-v /home/usr/cad_tools/PDK/AMS410/verilog/udp.v
+	../SYN/nz_neuron_sync.v
+	-define SDF_SYN_USE
+	-define DUMP_VCD="../LOG/wave_syn.vcd"
+	-xmlibdirname xcelium_syn.d
+	-l ../LOG/SIM_syn.log
+file: ../RTL/TB/tb_nz_neuron.sv
+	module worklib.tb_nz_neuron:sv
+		errors: 0, warnings: 0
+file: ../SYN/nz_neuron_sync.v
+	module worklib.nz_neuron:v
+		errors: 0, warnings: 0
+file: /home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_CORELIB.v
+	module c35_CORELIB.ADD22:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.ADD32:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.AOI211:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.AOI221:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.CLKIN3:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.DFC3:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.DFEC1:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.DFEP1:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.DFP3:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.IMAJ31:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.IMUX21:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.INV0:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.INV2:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.INV3:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.MAJ31:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.NAND22:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.NAND41:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.NOR21:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.NOR31:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.OAI2111:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.XNR31:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.XOR21:v
+		errors: 0, warnings: 0
+file: /home/usr/cad_tools/PDK/AMS410/verilog/udp.v
+	primitive udp.U_ADDR2_S:v
+		errors: 0, warnings: 0
+	primitive udp.U_ADDR2_C:v
+		errors: 0, warnings: 0
+	primitive udp.U_FD_P_RB_NO:v
+		errors: 0, warnings: 0
+	primitive udp.U_FD_P_SB_NO:v
+		errors: 0, warnings: 0
+	primitive udp.U_MUX_2_1:v
+		errors: 0, warnings: 0
+	primitive udp.U_MUX_2_1_INV:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+		Caching library 'udp' ....... Done
+		Caching library 'c35_CORELIB' ....... Done
+	Top level design units:
+		tb_nz_neuron
+	Reading SDF file from location "../SYN/nz_neuron_delays.sdf"
+	Writing compiled SDF file to "nz_neuron_delays.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     nz_neuron_delays.sdf.X
+		Log file:              
+		Backannotation scope:  tb_nz_neuron.dut0_neuron
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.449)) of instance tb_nz_neuron.dut0_neuron.fire_o_reg of module DFC3 <../SYN/nz_neuron_delays.sdf, line 1432>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.372)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[6]  of module DFP3 <../SYN/nz_neuron_delays.sdf, line 1458>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.372)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[8]  of module DFP3 <../SYN/nz_neuron_delays.sdf, line 1484>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.372)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[2]  of module DFP3 <../SYN/nz_neuron_delays.sdf, line 1510>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.372)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[7]  of module DFP3 <../SYN/nz_neuron_delays.sdf, line 1536>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.372)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[5]  of module DFP3 <../SYN/nz_neuron_delays.sdf, line 1562>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.372)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[4]  of module DFP3 <../SYN/nz_neuron_delays.sdf, line 1588>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.372)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[0]  of module DFP3 <../SYN/nz_neuron_delays.sdf, line 1614>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.372)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[1]  of module DFP3 <../SYN/nz_neuron_delays.sdf, line 1640>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.372)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[3]  of module DFP3 <../SYN/nz_neuron_delays.sdf, line 1666>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][2]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 1749>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.308)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[1]  of module DFEP1 <../SYN/nz_neuron_delays.sdf, line 1780>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.308)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[2]  of module DFEP1 <../SYN/nz_neuron_delays.sdf, line 1811>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][3]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 1842>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][0]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 1873>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][1]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 1904>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][2]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 1935>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.308)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[3]  of module DFEP1 <../SYN/nz_neuron_delays.sdf, line 1966>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][3]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 1997>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][0]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2028>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][1]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2059>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.308)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[0]  of module DFEP1 <../SYN/nz_neuron_delays.sdf, line 2090>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.308)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[4]  of module DFEP1 <../SYN/nz_neuron_delays.sdf, line 2121>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.308)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[5]  of module DFEP1 <../SYN/nz_neuron_delays.sdf, line 2152>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][3]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2183>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][0]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2214>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][1]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2245>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][2]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2276>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.308)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[6]  of module DFEP1 <../SYN/nz_neuron_delays.sdf, line 2307>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][3]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2338>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][0]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2369>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge SN) (posedge C) (0.308)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[7]  of module DFEP1 <../SYN/nz_neuron_delays.sdf, line 2400>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][1]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2431>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][2]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2462>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][0]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2493>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][1]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2524>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][3]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2555>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][0]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2586>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][1]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2617>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][2]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2648>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][2]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2679>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][3]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2710>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][0]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2741>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][1]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2772>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][2]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2803>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][3]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2834>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][0]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2865>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][3]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2896>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][0]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2927>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][1]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2958>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][1]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 2989>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][2]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 3020>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][3]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 3051>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (REMOVAL (posedge RN) (posedge C) (0.394)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][2]  of module DFEC1 <../SYN/nz_neuron_delays.sdf, line 3082>.
+	Annotation completed with 0 Errors and 54 Warnings
+	SDF statistics: 
+		 No. of Pathdelays = 718     	 No. of Disabled Pathdelays = 0        Annotated = 100.00% (718/718) 
+		 No. of Tchecks    = 662     	 No. of Disabled Tchecks    = 0        Annotated = 91.84% (608/662) 
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+		 Path Delays	           718	             0	               718	                100.00
+		      $setup	           196	             0	               196	                100.00
+		       $hold	           250	             0	               196	                 78.40
+		      $width	           162	             0	               162	                100.00
+		   $recovery	            54	             0	                54	                100.00
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.tb_nz_neuron:sv <0x03649915>
+			streams:  18, words: 20579
+		c35_CORELIB.DFEP1:v <0x6d3f394a>
+			streams:   0, words:     0
+		c35_CORELIB.DFEC1:v <0x24632959>
+			streams:   0, words:     0
+		c35_CORELIB.DFP3:v <0x18425963>
+			streams:   0, words:     0
+		c35_CORELIB.DFC3:v <0x6f9080fc>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:               239      24
+		UDPs:                  160       6
+		Primitives:            315       8
+		Timing outputs:        324       7
+		Registers:              80      32
+		Scalar wires:          382       -
+		Expanded wires:         37       5
+		Initial blocks:          6       6
+		Pseudo assignments:      9       -
+		Timing checks:         662      26
+		Interconnect:          612       -
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_nz_neuron:sv
+Loading snapshot worklib.tb_nz_neuron:sv .................... Done
+xcelium> source /home/usr/cad_tools/EDA/cdns/XCELIUMMAIN23-03-004/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,PRUASZ: Unpacked array at "tb_nz_neuron.exp_mem" of 51712 elements exceeds limit of 16384 - not probed
+ Use 'probe -create -unpacked 51712 tb_nz_neuron.exp_mem' or 'setenv SHM_UNPACKED_LIMIT 51712' to adjust limit.
+[INFO] 101 programs, 52319 checks, 20210 fires
+TB PASS
+Simulation complete via $finish(1) at time 2104920 NS + 0
+../RTL/TB/tb_nz_neuron.sv:117         $finish();
+xcelium> exit
+TOOL:	xrun(64)	23.03-s004: Exiting on Oct 05, 2026 at 22:25:13 +08  (total: 00:00:01)

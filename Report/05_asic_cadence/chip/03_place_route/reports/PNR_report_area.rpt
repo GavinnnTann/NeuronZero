@@ -1,0 +1,4 @@
+    Hinst Name       Module Name          Inst Count           Total Area
+----------------------------------------------------------------------
+nz_chip                                          976          1697293.800
+  u_core             nz_core                     947           778141.000

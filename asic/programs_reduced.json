@@ -1,0 +1,1250 @@
+{
+ "source": "asic/weight_study.py: every shipped program in its smallest exact form, fires on a.x + k >= 0",
+ "weight_bits": 4,
+ "bias_bits": 6,
+ "acc_bits": 8,
+ "programs": [
+  {
+   "name": "px-digit-0",
+   "weights": [
+    -2,
+    3,
+    3,
+    7,
+    -6,
+    7,
+    6,
+    3,
+    0
+   ],
+   "bias": -21,
+   "agree": 512,
+   "node_min": -29,
+   "node_max": 8
+  },
+  {
+   "name": "px-digit-1",
+   "weights": [
+    -4,
+    -1,
+    -2,
+    -4,
+    5,
+    -3,
+    0,
+    0,
+    -3
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -19,
+   "node_max": 3
+  },
+  {
+   "name": "px-digit-2",
+   "weights": [
+    1,
+    0,
+    -2,
+    -4,
+    2,
+    0,
+    7,
+    1,
+    6
+   ],
+   "bias": -10,
+   "agree": 512,
+   "node_min": -16,
+   "node_max": 7
+  },
+  {
+   "name": "px-digit-3",
+   "weights": [
+    -1,
+    3,
+    0,
+    -6,
+    6,
+    4,
+    0,
+    4,
+    4
+   ],
+   "bias": -17,
+   "agree": 512,
+   "node_min": -24,
+   "node_max": 4
+  },
+  {
+   "name": "px-digit-4",
+   "weights": [
+    -1,
+    -4,
+    1,
+    6,
+    4,
+    2,
+    -4,
+    -2,
+    -3
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -16,
+   "node_max": 11
+  },
+  {
+   "name": "px-digit-5",
+   "weights": [
+    2,
+    7,
+    2,
+    6,
+    6,
+    -5,
+    5,
+    2,
+    1
+   ],
+   "bias": -24,
+   "agree": 512,
+   "node_min": -29,
+   "node_max": 7
+  },
+  {
+   "name": "px-digit-6",
+   "weights": [
+    -5,
+    -3,
+    -6,
+    4,
+    2,
+    -1,
+    5,
+    4,
+    3
+   ],
+   "bias": -7,
+   "agree": 512,
+   "node_min": -22,
+   "node_max": 11
+  },
+  {
+   "name": "px-digit-7",
+   "weights": [
+    3,
+    3,
+    2,
+    -4,
+    -2,
+    1,
+    -2,
+    -2,
+    -4
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -15,
+   "node_max": 8
+  },
+  {
+   "name": "px-digit-8",
+   "weights": [
+    2,
+    4,
+    2,
+    1,
+    7,
+    -2,
+    2,
+    3,
+    -1
+   ],
+   "bias": -18,
+   "agree": 512,
+   "node_min": -21,
+   "node_max": 3
+  },
+  {
+   "name": "px-digit-9",
+   "weights": [
+    1,
+    5,
+    2,
+    1,
+    4,
+    0,
+    -4,
+    -3,
+    -2
+   ],
+   "bias": -7,
+   "agree": 512,
+   "node_min": -16,
+   "node_max": 6
+  },
+  {
+   "name": "ft-digit-0",
+   "weights": [
+    3,
+    4,
+    -6,
+    -4,
+    5,
+    3,
+    -1,
+    -6,
+    -5
+   ],
+   "bias": -7,
+   "agree": 512,
+   "node_min": -29,
+   "node_max": 8
+  },
+  {
+   "name": "ft-digit-1",
+   "weights": [
+    -4,
+    -3,
+    5,
+    6,
+    7,
+    -6,
+    -4,
+    -7,
+    2
+   ],
+   "bias": -11,
+   "agree": 512,
+   "node_min": -35,
+   "node_max": 9
+  },
+  {
+   "name": "ft-digit-2",
+   "weights": [
+    4,
+    -4,
+    -2,
+    3,
+    4,
+    0,
+    1,
+    -2,
+    4
+   ],
+   "bias": -10,
+   "agree": 512,
+   "node_min": -18,
+   "node_max": 6
+  },
+  {
+   "name": "ft-digit-3",
+   "weights": [
+    5,
+    -3,
+    -2,
+    2,
+    1,
+    -6,
+    -3,
+    5,
+    -3
+   ],
+   "bias": -3,
+   "agree": 512,
+   "node_min": -20,
+   "node_max": 10
+  },
+  {
+   "name": "ft-digit-4",
+   "weights": [
+    -3,
+    -1,
+    -3,
+    -4,
+    2,
+    -1,
+    0,
+    -2,
+    2
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -16,
+   "node_max": 2
+  },
+  {
+   "name": "ft-digit-5",
+   "weights": [
+    2,
+    -3,
+    5,
+    -5,
+    0,
+    -4,
+    -5,
+    2,
+    -2
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -20,
+   "node_max": 8
+  },
+  {
+   "name": "ft-digit-6",
+   "weights": [
+    1,
+    -2,
+    3,
+    -3,
+    2,
+    3,
+    6,
+    0,
+    1
+   ],
+   "bias": -9,
+   "agree": 512,
+   "node_min": -14,
+   "node_max": 7
+  },
+  {
+   "name": "ft-digit-7",
+   "weights": [
+    -1,
+    -3,
+    -2,
+    4,
+    -6,
+    -1,
+    -1,
+    -2,
+    2
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -17,
+   "node_max": 5
+  },
+  {
+   "name": "ft-digit-8",
+   "weights": [
+    1,
+    2,
+    0,
+    -2,
+    0,
+    3,
+    -4,
+    1,
+    4
+   ],
+   "bias": -7,
+   "agree": 512,
+   "node_min": -13,
+   "node_max": 4
+  },
+  {
+   "name": "ft-digit-9",
+   "weights": [
+    -4,
+    7,
+    -1,
+    -3,
+    -5,
+    -4,
+    -1,
+    2,
+    2
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -20,
+   "node_max": 9
+  },
+  {
+   "name": "ft-pair-0v1",
+   "weights": [
+    5,
+    6,
+    -7,
+    -7,
+    1,
+    7,
+    1,
+    1,
+    -4
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -19,
+   "node_max": 20
+  },
+  {
+   "name": "ft-pair-0v2",
+   "weights": [
+    1,
+    4,
+    -2,
+    -3,
+    1,
+    1,
+    -1,
+    -1,
+    -3
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -11,
+   "node_max": 6
+  },
+  {
+   "name": "ft-pair-0v3",
+   "weights": [
+    -1,
+    3,
+    -2,
+    -4,
+    2,
+    5,
+    2,
+    -5,
+    -1
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -15,
+   "node_max": 10
+  },
+  {
+   "name": "ft-pair-0v4",
+   "weights": [
+    7,
+    3,
+    -1,
+    0,
+    3,
+    5,
+    0,
+    0,
+    -4
+   ],
+   "bias": -7,
+   "agree": 512,
+   "node_min": -12,
+   "node_max": 11
+  },
+  {
+   "name": "ft-pair-0v5",
+   "weights": [
+    1,
+    4,
+    -6,
+    -2,
+    2,
+    5,
+    2,
+    -5,
+    -1
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -16,
+   "node_max": 12
+  },
+  {
+   "name": "ft-pair-0v6",
+   "weights": [
+    2,
+    4,
+    -4,
+    0,
+    3,
+    -1,
+    -4,
+    -2,
+    -2
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -14,
+   "node_max": 8
+  },
+  {
+   "name": "ft-pair-0v7",
+   "weights": [
+    4,
+    3,
+    0,
+    -3,
+    7,
+    4,
+    1,
+    0,
+    -1
+   ],
+   "bias": -6,
+   "agree": 512,
+   "node_min": -10,
+   "node_max": 13
+  },
+  {
+   "name": "ft-pair-0v8",
+   "weights": [
+    2,
+    2,
+    -4,
+    -2,
+    4,
+    1,
+    3,
+    -6,
+    -7
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -21,
+   "node_max": 10
+  },
+  {
+   "name": "ft-pair-0v9",
+   "weights": [
+    5,
+    -2,
+    -1,
+    0,
+    6,
+    5,
+    1,
+    -3,
+    -2
+   ],
+   "bias": -5,
+   "agree": 512,
+   "node_min": -13,
+   "node_max": 12
+  },
+  {
+   "name": "ft-pair-1v2",
+   "weights": [
+    -5,
+    -1,
+    2,
+    2,
+    2,
+    -5,
+    -3,
+    -3,
+    0
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -19,
+   "node_max": 4
+  },
+  {
+   "name": "ft-pair-1v3",
+   "weights": [
+    -5,
+    -1,
+    2,
+    2,
+    3,
+    -1,
+    0,
+    -7,
+    4
+   ],
+   "bias": -4,
+   "agree": 512,
+   "node_min": -18,
+   "node_max": 7
+  },
+  {
+   "name": "ft-pair-1v4",
+   "weights": [
+    1,
+    -2,
+    4,
+    5,
+    1,
+    -1,
+    -1,
+    0,
+    0
+   ],
+   "bias": -5,
+   "agree": 512,
+   "node_min": -9,
+   "node_max": 6
+  },
+  {
+   "name": "ft-pair-1v5",
+   "weights": [
+    -5,
+    -1,
+    0,
+    7,
+    4,
+    -2,
+    0,
+    -7,
+    2
+   ],
+   "bias": -6,
+   "agree": 512,
+   "node_min": -21,
+   "node_max": 7
+  },
+  {
+   "name": "ft-pair-1v6",
+   "weights": [
+    -3,
+    0,
+    0,
+    3,
+    3,
+    -4,
+    -5,
+    -2,
+    1
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -15,
+   "node_max": 6
+  },
+  {
+   "name": "ft-pair-1v7",
+   "weights": [
+    0,
+    0,
+    3,
+    0,
+    7,
+    0,
+    0,
+    0,
+    2
+   ],
+   "bias": -7,
+   "agree": 512,
+   "node_min": -7,
+   "node_max": 5
+  },
+  {
+   "name": "ft-pair-1v8",
+   "weights": [
+    -3,
+    -5,
+    3,
+    5,
+    3,
+    -7,
+    0,
+    -3,
+    0
+   ],
+   "bias": -3,
+   "agree": 512,
+   "node_min": -21,
+   "node_max": 8
+  },
+  {
+   "name": "ft-pair-1v9",
+   "weights": [
+    0,
+    -4,
+    3,
+    4,
+    5,
+    -1,
+    0,
+    -2,
+    1
+   ],
+   "bias": -5,
+   "agree": 512,
+   "node_min": -12,
+   "node_max": 8
+  },
+  {
+   "name": "ft-pair-2v3",
+   "weights": [
+    0,
+    -1,
+    1,
+    1,
+    3,
+    4,
+    3,
+    -4,
+    5
+   ],
+   "bias": -7,
+   "agree": 512,
+   "node_min": -12,
+   "node_max": 10
+  },
+  {
+   "name": "ft-pair-2v4",
+   "weights": [
+    7,
+    -2,
+    4,
+    6,
+    2,
+    2,
+    1,
+    3,
+    0
+   ],
+   "bias": -7,
+   "agree": 512,
+   "node_min": -9,
+   "node_max": 18
+  },
+  {
+   "name": "ft-pair-2v5",
+   "weights": [
+    2,
+    0,
+    -6,
+    7,
+    4,
+    3,
+    5,
+    -4,
+    6
+   ],
+   "bias": -8,
+   "agree": 512,
+   "node_min": -18,
+   "node_max": 19
+  },
+  {
+   "name": "ft-pair-2v6",
+   "weights": [
+    0,
+    -1,
+    -3,
+    4,
+    4,
+    -3,
+    -3,
+    -1,
+    2
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -13,
+   "node_max": 8
+  },
+  {
+   "name": "ft-pair-2v7",
+   "weights": [
+    3,
+    0,
+    1,
+    0,
+    6,
+    2,
+    1,
+    1,
+    1
+   ],
+   "bias": -5,
+   "agree": 512,
+   "node_min": -5,
+   "node_max": 10
+  },
+  {
+   "name": "ft-pair-2v8",
+   "weights": [
+    1,
+    -6,
+    0,
+    6,
+    3,
+    -5,
+    4,
+    -1,
+    0
+   ],
+   "bias": -3,
+   "agree": 512,
+   "node_min": -15,
+   "node_max": 11
+  },
+  {
+   "name": "ft-pair-2v9",
+   "weights": [
+    5,
+    -5,
+    1,
+    5,
+    7,
+    1,
+    2,
+    -1,
+    2
+   ],
+   "bias": -9,
+   "agree": 512,
+   "node_min": -15,
+   "node_max": 14
+  },
+  {
+   "name": "ft-pair-3v4",
+   "weights": [
+    6,
+    -1,
+    2,
+    4,
+    0,
+    0,
+    -2,
+    4,
+    -3
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -8,
+   "node_max": 14
+  },
+  {
+   "name": "ft-pair-3v5",
+   "weights": [
+    2,
+    1,
+    -6,
+    7,
+    0,
+    -1,
+    -1,
+    1,
+    0
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -9,
+   "node_max": 10
+  },
+  {
+   "name": "ft-pair-3v6",
+   "weights": [
+    3,
+    1,
+    -2,
+    4,
+    2,
+    -6,
+    -7,
+    3,
+    -1
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -17,
+   "node_max": 12
+  },
+  {
+   "name": "ft-pair-3v7",
+   "weights": [
+    6,
+    1,
+    3,
+    -1,
+    7,
+    0,
+    1,
+    7,
+    -1
+   ],
+   "bias": -6,
+   "agree": 512,
+   "node_min": -8,
+   "node_max": 19
+  },
+  {
+   "name": "ft-pair-3v8",
+   "weights": [
+    3,
+    -3,
+    1,
+    3,
+    1,
+    -6,
+    0,
+    2,
+    -2
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -12,
+   "node_max": 9
+  },
+  {
+   "name": "ft-pair-3v9",
+   "weights": [
+    6,
+    -6,
+    2,
+    5,
+    4,
+    -1,
+    0,
+    2,
+    -1
+   ],
+   "bias": -4,
+   "agree": 512,
+   "node_min": -12,
+   "node_max": 15
+  },
+  {
+   "name": "ft-pair-4v5",
+   "weights": [
+    -5,
+    3,
+    -7,
+    -1,
+    1,
+    0,
+    2,
+    -3,
+    5
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -17,
+   "node_max": 10
+  },
+  {
+   "name": "ft-pair-4v6",
+   "weights": [
+    -5,
+    2,
+    -5,
+    0,
+    2,
+    -4,
+    -5,
+    -2,
+    7
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -23,
+   "node_max": 9
+  },
+  {
+   "name": "ft-pair-4v7",
+   "weights": [
+    -1,
+    2,
+    0,
+    -7,
+    6,
+    1,
+    1,
+    0,
+    2
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -10,
+   "node_max": 10
+  },
+  {
+   "name": "ft-pair-4v8",
+   "weights": [
+    -7,
+    -3,
+    -2,
+    -1,
+    2,
+    -7,
+    3,
+    -4,
+    6
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -26,
+   "node_max": 9
+  },
+  {
+   "name": "ft-pair-4v9",
+   "weights": [
+    -2,
+    -7,
+    -1,
+    -1,
+    7,
+    0,
+    1,
+    -4,
+    3
+   ],
+   "bias": -2,
+   "agree": 512,
+   "node_min": -17,
+   "node_max": 9
+  },
+  {
+   "name": "ft-pair-5v6",
+   "weights": [
+    0,
+    0,
+    1,
+    1,
+    1,
+    -3,
+    -4,
+    1,
+    0
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -8,
+   "node_max": 3
+  },
+  {
+   "name": "ft-pair-5v7",
+   "weights": [
+    4,
+    1,
+    7,
+    -5,
+    7,
+    1,
+    1,
+    4,
+    0
+   ],
+   "bias": -5,
+   "agree": 512,
+   "node_min": -10,
+   "node_max": 20
+  },
+  {
+   "name": "ft-pair-5v8",
+   "weights": [
+    1,
+    -4,
+    4,
+    1,
+    2,
+    -6,
+    0,
+    1,
+    -1
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -12,
+   "node_max": 8
+  },
+  {
+   "name": "ft-pair-5v9",
+   "weights": [
+    5,
+    -7,
+    7,
+    0,
+    5,
+    -1,
+    0,
+    1,
+    0
+   ],
+   "bias": -5,
+   "agree": 512,
+   "node_min": -13,
+   "node_max": 13
+  },
+  {
+   "name": "ft-pair-6v7",
+   "weights": [
+    4,
+    1,
+    4,
+    -3,
+    7,
+    4,
+    5,
+    1,
+    1
+   ],
+   "bias": -11,
+   "agree": 512,
+   "node_min": -14,
+   "node_max": 16
+  },
+  {
+   "name": "ft-pair-6v8",
+   "weights": [
+    1,
+    -2,
+    3,
+    0,
+    2,
+    0,
+    7,
+    0,
+    -1
+   ],
+   "bias": -5,
+   "agree": 512,
+   "node_min": -8,
+   "node_max": 8
+  },
+  {
+   "name": "ft-pair-6v9",
+   "weights": [
+    5,
+    -4,
+    5,
+    0,
+    7,
+    4,
+    7,
+    0,
+    1
+   ],
+   "bias": -13,
+   "agree": 512,
+   "node_min": -17,
+   "node_max": 16
+  },
+  {
+   "name": "ft-pair-7v8",
+   "weights": [
+    -2,
+    -3,
+    -1,
+    5,
+    -4,
+    -4,
+    0,
+    -1,
+    3
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -16,
+   "node_max": 7
+  },
+  {
+   "name": "ft-pair-7v9",
+   "weights": [
+    1,
+    -6,
+    -1,
+    6,
+    -1,
+    -1,
+    0,
+    -2,
+    1
+   ],
+   "bias": -1,
+   "agree": 512,
+   "node_min": -12,
+   "node_max": 7
+  },
+  {
+   "name": "ft-pair-8v9",
+   "weights": [
+    7,
+    -1,
+    3,
+    1,
+    6,
+    7,
+    0,
+    1,
+    4
+   ],
+   "bias": -11,
+   "agree": 512,
+   "node_min": -12,
+   "node_max": 18
+  },
+  {
+   "name": "flappy-safe",
+   "weights": [
+    0,
+    2,
+    6,
+    2,
+    4,
+    4,
+    0,
+    1,
+    0
+   ],
+   "bias": -13,
+   "agree": 512,
+   "node_min": -13,
+   "node_max": 6
+  },
+  {
+   "name": "flappy-calm",
+   "weights": [
+    1,
+    5,
+    4,
+    1,
+    3,
+    6,
+    -1,
+    1,
+    -1
+   ],
+   "bias": -14,
+   "agree": 512,
+   "node_min": -16,
+   "node_max": 7
+  },
+  {
+   "name": "flappy-eager",
+   "weights": [
+    0,
+    1,
+    2,
+    6,
+    1,
+    0,
+    0,
+    1,
+    0
+   ],
+   "bias": -4,
+   "agree": 512,
+   "node_min": -4,
+   "node_max": 7
+  },
+  {
+   "name": "ladder-zero",
+   "weights": [
+    1,
+    1,
+    1,
+    1,
+    -2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "bias": -7,
+   "agree": 512,
+   "node_min": -9,
+   "node_max": 1
+  }
+ ]
+}

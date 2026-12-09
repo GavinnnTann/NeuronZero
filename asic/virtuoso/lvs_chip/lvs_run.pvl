@@ -1,0 +1,32 @@
+// LVS of the chip: the AMS C35B3C0 PVS deck, with our reports.
+lvs_report_file "nz_chip.lvs.rep";
+results_db -erc "nz_chip.erc.db" -ascii;
+// The nd/pd junction diodes are all in the IOLIB pads (ESD and input
+// protection; the core cells have none). The pads' cmos_sch give them an
+// area and no perimeter, so the deck's p check could only ever report
+// "missing". Check area alone, at the deck's 1 % - a procedure rule placed
+// before the deck's own takes their place (PVS lvs_check_property, ex. 6).
+lvs_check_property D ( nd ) [
+    property a
+    a_lay = layout_numeric_value( a )
+    a_src = source_numeric_value( a )
+    disc = 100 * abs( a_lay - a_src ) / a_src
+    if( disc > 1 ) {
+        report_numeric_discrepancy( a, disc )
+    }
+]
+lvs_check_property D ( pd ) [
+    property a
+    a_lay = layout_numeric_value( a )
+    a_src = source_numeric_value( a )
+    disc = 100 * abs( a_lay - a_src ) / a_src
+    if( disc > 1 ) {
+        report_numeric_discrepancy( a, disc )
+    }
+]
+include "$AMS_DIR/pvs/c35b3/c35b3c0/lvs.pvl"
+// The supply pads join their core pin A to the pad-ring rails through
+// marked vias, which the deck extracts as rx(short_via) devices; their
+// cmos_sch has the same joins as short_via cells, which run_lvs.sh defines
+// as filtered (shorted) resistors. Short the layout's side the same way.
+lvs_filter_device rx ( short_via ) -short;

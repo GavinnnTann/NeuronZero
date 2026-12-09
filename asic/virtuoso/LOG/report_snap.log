@@ -1,0 +1,419 @@
+\# Program start time:     UTC 2026.11.30 06:34:31.527
+\# Local time: +08 (UTC+08:00) 2026.11.30 14:34:31.527
+\o Program:		@(#)$CDS: virtuoso version 6.1.8-64b 07/11/2023 19:24 (sjfhw317) $
+\o Hierarchy:		/home/usr/cad_tools/EDA/cdns/IC618-ISR33/tools.lnx86/dfII/
+\o Sub version:		sub-version  IC6.1.8-64b.500.33  (64-bit addresses)
+\# Command line:	/home/usr/cad_tools/EDA/cdns/IC618-ISR33/tools/dfII/bin/64bit/virtuoso -replay report_snap.il -log LOG/report_snap.log
+\# Host name (type):	dic2a.edlab.test (x86_64)
+\# Operating system:	Linux 3.10.0-1160.119.1.el7.x86_64 #1 SMP Tue May 14 11:55:25 EDT 2024
+\# Linux /etc/issue:	\S
+\# Linux /etc/issue:	Kernel \r on an \m
+\# X display name (WxH):	:99 (2000x1700)
+\# Available geometry:			TL(0:0) BR(1999:1699)
+\# X server:			The X.Org Foundation
+\# Depth of Visual (Root):	24 (24)
+\# Number of Planes Used:	24
+\# X version:		11.0 (vendor release 12004000)
+\# X resource pool:	base 0x400000, mask 0x1fffff (2097151), shift 0
+\# 			current id 0x0, current max 0x1ffffa (2097146)
+\# Max data seg size:	     unlimited
+\# Max process size:	     unlimited
+\# Initial sbrk value:	        617 MB
+\# Available memory:	    746,399 MB
+\# System memory:	    778,602 MB
+\# Maximum memory size:	    778,275 MB
+\# Max mem available:	    746,689 MB
+\# Initial memory used:	        290 MB
+\#        process size:	      1,893 MB
+\# Thread usage limits (effective/default):	maxthreads 4096/4096 maxload 40.00/40.00
+\# Qt version:		5.9.1
+\# Window Manager:	other
+\# User Name:		<user>
+\o Working Directory:	dic2a.edlab.test:~/2D2_Group_5/virtuoso
+\# Process Id:		58409
+\o 
+\o COPYRIGHT (C) 1992-2023  CADENCE DESIGN SYSTEMS INC.  ALL RIGHTS RESERVED.
+\o           (C) 1992-2023  UNIX SYSTEMS Laboratories INC.,
+\o                          Reproduced with permission.
+\o 
+\o This Cadence Design Systems program and online documentation are
+\o proprietary/confidential information and may be disclosed/used only
+\o as authorized in a license agreement controlling such use and disclosure.
+\o 
+\o           RESTRICTED RIGHTS NOTICE (SHORT FORM)
+\o Use/reproduction/disclosure is subject to restriction
+\o set forth at FAR 1252.227-19 or its equivalent.
+\o Loading geView.cxt 
+\o Loading menuBuilder.cxt 
+\o Loading schView.cxt 
+\o Loading selectSv.cxt 
+\o Loading pegasusui.cxt
+\o Loading wireEdit.cxt 
+\o Loading pte2.cxt 
+\o Loading xlUI.cxt 
+\o Loading auCore.cxt 
+\o Loading vhdl.cxt 
+\o Loading seismic.cxt 
+\o Loading ci.cxt 
+\o Loading ams.cxt 
+\# Memory report: using         442 MB, process size 2,066 MB at UTC 2026.11.30 06:34:33.073
+\o Loading adexlDM.cxt 
+\o Loading cpf.cxt 
+\o Loading cli.cxt 
+\o Loading lp.cxt 
+\# [14:34:31.244610] Configured Lic search path (22.01-s002): <licence servers>
+\o Virtuoso Framework License (111) was checked out successfully. Total checkout time was 0.02s.
+\w *WARNING* LIB NZ_DOC from File ~/2D2_Group_5/virtuoso/cds.lib Line 15 redefines
+\w LIB NZ_DOC from the same file (defined earlier.)
+\w *WARNING* LIB NZ_DOC from File ~/2D2_Group_5/virtuoso/cds.lib Line 16 redefines
+\w LIB NZ_DOC from the same file (defined earlier.)
+\o ......................................................................................
+\o            ams AG HIT-Kit v.ams_4.10
+\o ......................................................................................
+\o COPYRIGHT (c) 2012 Full Service Foundry @ ams AG.  ALL RIGHTS RESERVED
+\o This HIT-Kit and attached documentation are confidential information and may 
+\o only be used as authorized by the HIT-Kit license agreement.
+\o ......................................................................................
+\o Loading generic HIT-Kit skill context.
+\o Loading the environment file.
+\o Setting the default HIT-Kit options
+\o Loading simulator default settings.
+\o Using GDSII mapping file - "/home/usr/cad_tools/PDK/AMS410/cds/HK_C35/TECH_C35B3/strmInOut.layertable"
+\o HitKit On-Line Documentation not enabled - does ~/data.reg exist?
+\o END OF DEFAULTS
+\o Loading process specific call-back routines.
+\o function ams_ResCallback redefined
+\o function ams_ResCapCallback redefined
+\o function ams_CapCallback redefined
+\o function ams_MosCallback redefined
+\o function ams_HvmosCB redefined
+\o function ams_check_DPTUB redefined
+\o function ams_isoCB redefined
+\o Loading all available p-cell functions.
+\o No mx check
+\o ROD pcell code loaded
+\o Loading default bindkeys.
+\o Setting the prompt.
+\o Loading ./.cdsinit_local file from .cdsinit file.
+\o LOAD LOCAL CUSTOMIZATION.
+\o END OF LOCAL CUSTOMIZATION.
+\o Loading $HOME/.cdsinit_personal file from .cdsinit file.
+\o END OF USER CUSTOMIZATION.
+\o Loading simulator default settings.
+\o END OF SITE CUSTOMIZATION.
+\p hitkit: ams_4.10  Tech: c35b3c0  User: <user> 
+\i ; Virtuoso: the report's transistor-level pictures. Run from asic/virtuoso:
+\i ;   xvfb-run -a -s "-screen 0 2000x1600x24" virtuoso -replay report_snap.il
+\# [14:34:34.070274] Periodic Lic check successful
+\# [14:34:34.070289] Feature usage summary:
+\# [14:34:34.070289] 111
+\i ;
+\i ;  * every CORELIB cell the neuron uses: its cmos_sch (transistors) and its
+\i ;    layout - img/cells/<CELL>_sch.png, <CELL>_lay.png;
+\i ;  * the neuron macro's layout, zoomed on one cell of each block, down to
+\i ;    the transistors - img/nz_neuron_lay_<inst>.png;
+\i ;  * the chip's layout: a whole neuron macro in the core, the SDA pad and
+\i ;    a corner of the pad ring - img/nz_chip_lay_*.png.
+\i ; Schematics are exported black on white; layouts as Virtuoso draws them.
+\i nzCells = '("ADD22" "ADD32" "AOI211" "AOI221" "CLKIN3" "DFC3" "DFEC1" "DFEP1" "DFP3"
+\i             "IMAJ31" "IMUX21" "INV0" "INV2" "INV3" "MAJ31" "NAND22" "NAND41" "NOR21"
+\i             "NOR22" "NOR31" "OAI2111" "XNR31" "XOR21")
+\t ("ADD22" "ADD32" "AOI211" "AOI221" "CLKIN3"
+\t     "DFC3" "DFEC1" "DFEP1" "DFP3" "IMAJ31"
+\t     "IMUX21" "INV0" "INV2" "INV3" "MAJ31"
+\t     "NAND22" "NAND41" "NOR21" "NOR22" "NOR31"
+\t     "OAI2111" "XNR31" "XOR21"
+\t )
+\p hitkit: ams_4.10  Tech: c35b3c0  User: <user> 
+\i procedure( nzSave(win file w h bw)
+\i     let( (props)
+\i         props = list(list("drawGridOn" nil) list("drawAxesOn" nil))
+\i         hiRedraw(win)
+\i         unless( errset(
+\i             if( bw
+\i                 hiExportImage(?fileName file ?window win ?width w ?height h ?windowProps props
+\i                               ?colorType 'biColor ?bgColor "white" ?fgColor "black")
+\i                 hiExportImage(?fileName file ?window win ?width w ?height h ?windowProps props)) t)
+\i             printf("[ERROR]: export %s\n" file))
+\i         printf("[INFO]: wrote %s\n" file)))
+\t nzSave
+\p hitkit: ams_4.10  Tech: c35b3c0  User: <user> 
+\i procedure( nzZoomTo(win box m)
+\i     hiZoomIn(win list((xCoord(car(box)) - m):(yCoord(car(box)) - m)
+\i                       (xCoord(cadr(box)) + m):(yCoord(cadr(box)) + m))))
+\t nzZoomTo
+\p hitkit: ams_4.10  Tech: c35b3c0  User: <user> 
+\i ; ---- the cells ----------------------------------------------------------
+\i createDir("img/cells")
+\t nil
+\p hitkit: ams_4.10  Tech: c35b3c0  User: <user> 
+\i foreach( c nzCells
+\i     let( (win)
+\i         when( win = geOpen(?lib "CORELIB" ?cell c ?view "cmos_sch" ?mode "r")
+\i             hiResizeWindow(win list(0:0 1600:1200))
+\i             hiZoomAbsoluteScale(win 0.9)
+\i             nzSave(win sprintf(nil "img/cells/%s_sch.png" c) 1600 1200 t)
+\i             hiCloseWindow(win))
+\i         when( win = geOpen(?lib "CORELIB" ?cell c ?view "layout" ?mode "r")
+\i             hiResizeWindow(win list(0:0 1200:1200))
+\i             win->stopLevel = 32
+\i             hiZoomAbsoluteScale(win 0.9)
+\i             nzSave(win sprintf(nil "img/cells/%s_lay.png" c) 1200 1200 nil)
+\i             hiCloseWindow(win))))
+\# Current Window: window(2)
+\w *WARNING* LIB NZ_DOC from File ~/2D2_Group_5/virtuoso/cds.lib Line 15 redefines
+\w LIB NZ_DOC from the same file (defined earlier.)
+\w *WARNING* LIB NZ_DOC from File ~/2D2_Group_5/virtuoso/cds.lib Line 16 redefines
+\w LIB NZ_DOC from the same file (defined earlier.)
+\o Loading schematic.cxt 
+\o Loading vb.cxt 
+\o Loading nt.cxt 
+\o Loading oi.cxt 
+\o Loading see.cxt 
+\o Loading treeAssistant.cxt 
+\o Loading asst.cxt 
+\o Loading hsm.cxt 
+\o Loading oasis.cxt 
+\o Loading simui.cxt 
+\o Loading le.cxt 
+\o Loading layerProc.cxt 
+\o Saved to 'img/cells/ADD22_sch.png'
+\o [INFO]: wrote img/cells/ADD22_sch.png
+\# Current Window: window(3)
+\o Loading drdEdit.cxt 
+\o Loading soi.cxt 
+\o Loading vfoCmd.cxt 
+\o Loading wsp.cxt 
+\o Load shared object file /home/usr/cad_tools/EDA/cdns/ASSURA41/tools.lnx86/assura/lib/64bit/libavview.so
+\o Version:  @(#)$CDS: libavview.so version av4.1:Production:dfII6.1.8-64b:IC6.1.8-64b.500.25 09/19/22 00:42 (sjfhw885) $
+\o Version:  Assura:"6.1.8", layout editor:"6.1.8"
+\o The QRC UI context file was successfully loaded
+\o Loading sna.cxt
+\w *WARNING* hiEnableMenuItem: menu item not in the menu.
+\# Memory report: using         587 MB, process size 2,238 MB at UTC 2026.11.30 06:34:35.170
+\w *WARNING* hiDisableMenuItem: Can't find qrcRAnalysis in menu qrcMenu.
+\o INFO: Adding Quantus SND Analysis into Assura Menu
+\o Loading mpt.cxt 
+\o Loading lx.cxt 
+\o Loading lce.cxt 
+\o Loading rte.cxt 
+\o Loading ia.cxt 
+\o Loading vca.cxt 
+\o Loading atd.cxt 
+\o Saved to 'img/cells/ADD22_lay.png'
+\o [INFO]: wrote img/cells/ADD22_lay.png
+\# Current Window: window(4)
+\o Saved to 'img/cells/ADD32_sch.png'
+\o [INFO]: wrote img/cells/ADD32_sch.png
+\# Current Window: window(5)
+\o Saved to 'img/cells/ADD32_lay.png'
+\o [INFO]: wrote img/cells/ADD32_lay.png
+\# Current Window: window(6)
+\o Saved to 'img/cells/AOI211_sch.png'
+\o [INFO]: wrote img/cells/AOI211_sch.png
+\# Current Window: window(7)
+\o Saved to 'img/cells/AOI211_lay.png'
+\o [INFO]: wrote img/cells/AOI211_lay.png
+\# Current Window: window(8)
+\o Saved to 'img/cells/AOI221_sch.png'
+\o [INFO]: wrote img/cells/AOI221_sch.png
+\# Current Window: window(9)
+\o Saved to 'img/cells/AOI221_lay.png'
+\o [INFO]: wrote img/cells/AOI221_lay.png
+\# Current Window: window(10)
+\o Saved to 'img/cells/CLKIN3_sch.png'
+\o [INFO]: wrote img/cells/CLKIN3_sch.png
+\# Current Window: window(11)
+\o Saved to 'img/cells/CLKIN3_lay.png'
+\o [INFO]: wrote img/cells/CLKIN3_lay.png
+\# Current Window: window(12)
+\o Saved to 'img/cells/DFC3_sch.png'
+\o [INFO]: wrote img/cells/DFC3_sch.png
+\# Current Window: window(13)
+\o Saved to 'img/cells/DFC3_lay.png'
+\o [INFO]: wrote img/cells/DFC3_lay.png
+\# Current Window: window(14)
+\o Saved to 'img/cells/DFEC1_sch.png'
+\o [INFO]: wrote img/cells/DFEC1_sch.png
+\# Current Window: window(15)
+\o Saved to 'img/cells/DFEC1_lay.png'
+\o [INFO]: wrote img/cells/DFEC1_lay.png
+\# Current Window: window(16)
+\o Saved to 'img/cells/DFEP1_sch.png'
+\o [INFO]: wrote img/cells/DFEP1_sch.png
+\# Current Window: window(17)
+\o Saved to 'img/cells/DFEP1_lay.png'
+\o [INFO]: wrote img/cells/DFEP1_lay.png
+\# Current Window: window(18)
+\o Saved to 'img/cells/DFP3_sch.png'
+\o [INFO]: wrote img/cells/DFP3_sch.png
+\# Current Window: window(19)
+\o Saved to 'img/cells/DFP3_lay.png'
+\o [INFO]: wrote img/cells/DFP3_lay.png
+\# Current Window: window(20)
+\o Saved to 'img/cells/IMAJ31_sch.png'
+\o [INFO]: wrote img/cells/IMAJ31_sch.png
+\# Current Window: window(21)
+\o Saved to 'img/cells/IMAJ31_lay.png'
+\o [INFO]: wrote img/cells/IMAJ31_lay.png
+\# Current Window: window(22)
+\o Saved to 'img/cells/IMUX21_sch.png'
+\o [INFO]: wrote img/cells/IMUX21_sch.png
+\# Current Window: window(23)
+\o Saved to 'img/cells/IMUX21_lay.png'
+\o [INFO]: wrote img/cells/IMUX21_lay.png
+\# Current Window: window(24)
+\# Available memory:        746,102 MB at UTC 2026.11.30 06:34:42.229
+\# Memory report: Maximum memory size now 746,743 MB at UTC 2026.11.30 06:34:42.229
+\# Thread usage report: 45 active threads, active load 1.40 at UTC 2026.11.30 06:34:42.229
+\o Saved to 'img/cells/INV0_sch.png'
+\o [INFO]: wrote img/cells/INV0_sch.png
+\# Current Window: window(25)
+\o Saved to 'img/cells/INV0_lay.png'
+\o [INFO]: wrote img/cells/INV0_lay.png
+\# Current Window: window(26)
+\o Saved to 'img/cells/INV2_sch.png'
+\o [INFO]: wrote img/cells/INV2_sch.png
+\# Current Window: window(27)
+\o Saved to 'img/cells/INV2_lay.png'
+\o [INFO]: wrote img/cells/INV2_lay.png
+\# Current Window: window(28)
+\o Saved to 'img/cells/INV3_sch.png'
+\o [INFO]: wrote img/cells/INV3_sch.png
+\# Current Window: window(29)
+\o Saved to 'img/cells/INV3_lay.png'
+\o [INFO]: wrote img/cells/INV3_lay.png
+\# Current Window: window(30)
+\o Saved to 'img/cells/MAJ31_sch.png'
+\o [INFO]: wrote img/cells/MAJ31_sch.png
+\# Current Window: window(31)
+\o Saved to 'img/cells/MAJ31_lay.png'
+\o [INFO]: wrote img/cells/MAJ31_lay.png
+\# Current Window: window(32)
+\o Saved to 'img/cells/NAND22_sch.png'
+\o [INFO]: wrote img/cells/NAND22_sch.png
+\# Current Window: window(33)
+\o Saved to 'img/cells/NAND22_lay.png'
+\o [INFO]: wrote img/cells/NAND22_lay.png
+\# Current Window: window(34)
+\o Saved to 'img/cells/NAND41_sch.png'
+\o [INFO]: wrote img/cells/NAND41_sch.png
+\# Current Window: window(35)
+\o Saved to 'img/cells/NAND41_lay.png'
+\o [INFO]: wrote img/cells/NAND41_lay.png
+\# Current Window: window(36)
+\o Saved to 'img/cells/NOR21_sch.png'
+\o [INFO]: wrote img/cells/NOR21_sch.png
+\# Current Window: window(37)
+\o Saved to 'img/cells/NOR21_lay.png'
+\o [INFO]: wrote img/cells/NOR21_lay.png
+\# Current Window: window(38)
+\o Saved to 'img/cells/NOR22_sch.png'
+\o [INFO]: wrote img/cells/NOR22_sch.png
+\# Current Window: window(39)
+\o Saved to 'img/cells/NOR22_lay.png'
+\o [INFO]: wrote img/cells/NOR22_lay.png
+\# Current Window: window(40)
+\o Saved to 'img/cells/NOR31_sch.png'
+\o [INFO]: wrote img/cells/NOR31_sch.png
+\# Current Window: window(41)
+\o Saved to 'img/cells/NOR31_lay.png'
+\o [INFO]: wrote img/cells/NOR31_lay.png
+\# Current Window: window(42)
+\o Saved to 'img/cells/OAI2111_sch.png'
+\o [INFO]: wrote img/cells/OAI2111_sch.png
+\# Current Window: window(43)
+\o Saved to 'img/cells/OAI2111_lay.png'
+\o [INFO]: wrote img/cells/OAI2111_lay.png
+\# Current Window: window(44)
+\o Saved to 'img/cells/XNR31_sch.png'
+\o [INFO]: wrote img/cells/XNR31_sch.png
+\# Current Window: window(45)
+\o Saved to 'img/cells/XNR31_lay.png'
+\o [INFO]: wrote img/cells/XNR31_lay.png
+\# Current Window: window(46)
+\o Saved to 'img/cells/XOR21_sch.png'
+\o [INFO]: wrote img/cells/XOR21_sch.png
+\# Current Window: window(47)
+\o Saved to 'img/cells/XOR21_lay.png'
+\o [INFO]: wrote img/cells/XOR21_lay.png
+\t ("ADD22" "ADD32" "AOI211" "AOI221" "CLKIN3"
+\t     "DFC3" "DFEC1" "DFEP1" "DFP3" "IMAJ31"
+\t     "IMUX21" "INV0" "INV2" "INV3" "MAJ31"
+\t     "NAND22" "NAND41" "NOR21" "NOR22" "NOR31"
+\t     "OAI2111" "XNR31" "XOR21"
+\t )
+\p hitkit: ams_4.10  Tech: c35b3c0  User: <user> 
+\i ; ---- the neuron macro, one cell of each block ------------------------------
+\i let( (win cv inst)
+\i     win = geOpen(?lib "NZ_NEURON" ?cell "nz_neuron" ?view "layout" ?mode "r")
+\i     cv = geGetEditCellView(win)
+\i     hiResizeWindow(win list(0:0 1600:1200))
+\i     win->stopLevel = 32
+\i     foreach( pair '(("w_reg[0][0]" "w_reg_0_0") ("bias_reg[7]" "bias_reg_7")
+\i                     ("csa_tree_ADD_TC_OP_8_groupi_g1953__5477" "adder_add32")
+\i                     ("g1014__2398" "gating_nand") ("node_o_reg[8]" "node_o_reg_8")
+\i                     ("fire_o_reg" "fire_o_reg"))
+\i         inst = dbFindAnyInstByName(cv car(pair))
+\i         if( inst then
+\i             nzZoomTo(win inst->bBox 8.0)
+\i             nzSave(win sprintf(nil "img/nz_neuron_lay_%s.png" cadr(pair)) 1600 1200 nil)
+\i         else printf("[ERROR]: no instance %s\n" car(pair)))))
+\# Current Window: window(48)
+\o Saved to 'img/nz_neuron_lay_w_reg_0_0.png'
+\o [INFO]: wrote img/nz_neuron_lay_w_reg_0_0.png
+\o Saved to 'img/nz_neuron_lay_bias_reg_7.png'
+\o [INFO]: wrote img/nz_neuron_lay_bias_reg_7.png
+\o Saved to 'img/nz_neuron_lay_adder_add32.png'
+\o [INFO]: wrote img/nz_neuron_lay_adder_add32.png
+\o Saved to 'img/nz_neuron_lay_gating_nand.png'
+\o [INFO]: wrote img/nz_neuron_lay_gating_nand.png
+\o Saved to 'img/nz_neuron_lay_node_o_reg_8.png'
+\o [INFO]: wrote img/nz_neuron_lay_node_o_reg_8.png
+\o Saved to 'img/nz_neuron_lay_fire_o_reg.png'
+\o [INFO]: wrote img/nz_neuron_lay_fire_o_reg.png
+\t (("w_reg[0][0]" "w_reg_0_0") 
+\t     ("bias_reg[7]" "bias_reg_7") 
+\t     ("csa_tree_ADD_TC_OP_8_groupi_g1953__5477" "adder_add32") 
+\t     ("g1014__2398" "gating_nand") 
+\t     ("node_o_reg[8]" "node_o_reg_8")
+\t     ("fire_o_reg" "fire_o_reg")
+\t )
+\p hitkit: ams_4.10  Tech: c35b3c0  User: <user> 
+\i ; ---- the chip ---------------------------------------------------------------
+\i when( ddGetObj("NZ_CHIP")
+\i     let( (win cv inst bb)
+\i         win = geOpen(?lib "NZ_CHIP" ?cell "nz_chip" ?view "layout" ?mode "r")
+\i         cv = geGetEditCellView(win)
+\i         hiResizeWindow(win list(0:0 1600:1200))
+\i         win->stopLevel = 32
+\i         foreach( inst cv->instances
+\i             when( rexMatchp("g_neuron.0..u_neuron" inst->name)
+\i                 nzZoomTo(win inst->bBox 20.0)
+\i                 nzSave(win "img/nz_chip_lay_neuron0.png" 1600 1200 nil)))
+\i         foreach( inst cv->instances
+\i             when( rexMatchp("u_pad_sda$" inst->name)
+\i                 nzZoomTo(win inst->bBox 20.0)
+\i                 nzSave(win "img/nz_chip_lay_pad_sda.png" 1600 1200 nil)))
+\i         bb = cv->bBox
+\i         hiZoomIn(win list(car(bb) (xCoord(car(bb)) + 420):(yCoord(car(bb)) + 420)))
+\i         nzSave(win "img/nz_chip_lay_corner.png" 1600 1600 nil)))
+\# Current Window: window(49)
+\o Saved to 'img/nz_chip_lay_neuron0.png'
+\o [INFO]: wrote img/nz_chip_lay_neuron0.png
+\o Saved to 'img/nz_chip_lay_pad_sda.png'
+\o [INFO]: wrote img/nz_chip_lay_pad_sda.png
+\# Memory report: using         690 MB, process size 2,347 MB at UTC 2026.11.30 06:34:52.119
+\o Saved to 'img/nz_chip_lay_corner.png'
+\o [INFO]: wrote img/nz_chip_lay_corner.png
+\t t
+\p hitkit: ams_4.10  Tech: c35b3c0  User: <user> 
+\i exit()
+\o 
+\# Current Window: window(48) Window cellview: NZ_NEURON:nz_neuron:layout  Application: Layout
+\# Lic Summary:
+\# [14:34:54.237120] Cdslmd servers: patience DIC
+\# [14:34:54.237137] Feature usage summary:
+\# [14:34:54.237138] 111
+\# Memory report: on exit            680 MB, process size 2,338 MB at UTC 2026.11.30 06:34:54.237
+\# Memory report: peak usage         690 MB, process size 2,347 MB

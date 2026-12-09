@@ -1,0 +1,21 @@
+{
+ "corner": "cmostm",
+ "period_ns": 20.0,
+ "checks": 518,
+ "errors": 0,
+ "first_errors": [],
+ "clk_to_q_ns": {
+  "min": 0.651,
+  "max": 0.827,
+  "slowest": [
+   "fire_o",
+   "frame 1f0"
+  ],
+  "transitions": 762
+ },
+ "power_mw": {
+  "average": 1.298,
+  "peak": 32.91
+ },
+ "timepoints": 115021
+}

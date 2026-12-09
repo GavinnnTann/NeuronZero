@@ -1,0 +1,6 @@
+dest_sch_lib := NZ_CHIP
+ref_lib_list := CORELIB,IOLIB_3M,NZ_NEURON
+structural_views := 1
+power_net := vdd!
+ground_net := gnd!
+log_file_name := LOG/ihdl_chip.log

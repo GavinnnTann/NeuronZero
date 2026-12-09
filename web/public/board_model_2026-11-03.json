@@ -1,0 +1,40 @@
+{
+ "mu": [
+  0.0,
+  1.0,
+  4.0,
+  8.0,
+  10.5,
+  12.5,
+  14.0,
+  16.0,
+  19.0,
+  21.5
+ ],
+ "sigma": [
+  1.0,
+  3.5,
+  4.0,
+  4.5,
+  3.0,
+  2.0,
+  3.0,
+  5.0,
+  5.5,
+  7.0
+ ],
+ "count": [
+  0,
+  38,
+  28,
+  36,
+  32,
+  33,
+  35,
+  32,
+  21,
+  18
+ ],
+ "flips": 273,
+ "source": "board.py flip points on 2026-11-03: 300 random programs, each found by a binary search on the bias; 7 that hit the search's limits and 20 more than 3 sigma off a linear fit dropped"
+}

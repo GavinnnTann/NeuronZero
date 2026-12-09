@@ -1,0 +1,15 @@
+corner   period  MHz    result   clk->q (ns)    power (mW)
+cmostm   20      50     PASS     0.518-0.622    0.834
+cmostm   10      100    PASS     0.517-0.622    1.666
+cmostm   5       200    PASS     0.518-0.622    3.389
+cmostm   4       250    FAIL(51) 0.518-0.763    4.363
+cmostm   3.5     286    FAIL(55) 0.518-0.704    4.914
+cmostm   3       333    FAIL(80) 0.518-0.706    5.676
+cmostm   2.5     400    FAIL(195) 0.518-0.889    6.753
+cmosws   20      50     PASS     0.746-0.912    0.832
+cmosws   10      100    PASS     0.746-0.912    1.681
+cmosws   8       125    PASS     0.746-0.912    2.113
+cmosws   6       167    FAIL(38) 0.745-1.112    2.895
+cmosws   5       200    FAIL(62) 0.745-0.953    3.461
+cmosws   4.5     222    FAIL(62) 0.746-0.977    3.832
+cmosws   4       250    FAIL(85) 0.746-1.059    4.273

@@ -1,0 +1,48 @@
+==============================================================================
+                 RELAY NEURAL ACCELERATOR - BILL OF MATERIALS                 
+                 contact-ladder build, 3x3 digit-"0" detector                 
+==============================================================================
+
+  Relays ................ 19  (9 input + 8 border + 1 centre + 1 output, all G6S-2 DC5)
+  Logic rail ............ 5 V
+  Coil current (all on) . 534 mA
+  Supply ................ 5 V, 2 A
+  Precision resistors ... none
+  Calibration ........... none
+
+------------------------------------------------------------------------------
+QTY  VALUE            REFS                       PURPOSE
+------------------------------------------------------------------------------
+ 19  G6S-2 DC5        KI1,KI2,KI3,KI4,KI5,KI...  DPDT signal relay
+ 10  1N4148           D1,D2,D3,D4,D5,D6,D7,D...  flyback clamp
+  1  100k             R1                         pull-down on the ladder outp
+  1  LED green        D11                        indicator
+  1  330              R2                         LED series resistor
+  2  TBD62083APG      U1,U2                      DMOS sink driver bank 1 of 2
+  2  74HCT595         U3,U4                      shift register 1 of 2
+  1  470u             C1                         bulk reservoir
+  4  100n             C2,C3,C4,C5                decoupling
+  1  Conn_01x05       J1                         host (ESP32 CYD)
+  1  Conn_01x02       J2                         supply
+------------------------------------------------------------------------------
+
+RELAY: G6S-2 DC5
+  coil 5 V / 178 ohm = 28.1 mA nominal
+  must operate 21.1 mA, must release 2.8 mA
+  operate 4 ms max, coil L 514 mH (solved from operate time)
+
+PER-STAGE WIRING (each of the 8 border relays, DPDT):
+  pole 1:  COM = A_in   NO = A_out   NC = B_out
+  pole 2:  COM = B_in   NO = B_out   (NC unused)
+
+COIL DRIVE (nominal supply):
+  input rank    sink driver 4.91 V  27.6 mA  margin +30.9 %  pull-in 4.09 ms
+  weight rank   contact     5.00 V  28.1 mA  margin +33.3 %  pull-in 4.00 ms
+  output relay  ladder      5.00 V  28.1 mA  margin +33.3 %  pull-in 4.00 ms
+
+CORNERS (weakest rank):
+  5.00 V, coil 23 C    input rank     +30.9 %  input to output 12.09 ms
+  4.75 V, coil 23 C    input rank     +24.4 %  input to output 13.61 ms
+  5.00 V, coil 53 C    input rank     +17.4 %  input to output 14.26 ms
+  4.75 V, coil 53 C    input rank     +11.5 %  input to output 16.83 ms
+==============================================================================

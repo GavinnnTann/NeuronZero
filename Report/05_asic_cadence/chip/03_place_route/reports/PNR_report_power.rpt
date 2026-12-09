@@ -1,0 +1,105 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 22.32-s080_1 (64bit) 04/24/2023 15:07 (Linux 3.10.0-693.el7.x86_64)
+*	
+*
+* 	Date & Time:	2026-Oct-06 01:39:59 (2026-Oct-05 17:39:59 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: nz_chip
+*
+*	Liberty Libraries used: 
+*	        wc: /home/usr/cad_tools/PDK/AMS410/liberty/c35_3.3V/c35_CORELIB_WC.lib
+*	        wc: /home/usr/cad_tools/PDK/AMS410/liberty/c35_3.3V/c35_IOLIB_WC.lib
+*	        wc: ../../neuron/PNR/nz_neuron_wc.lib
+*
+*	Power Domain used: 
+*              Rail:    vdd3r2!      Voltage:       2.97 
+*              Rail:    vdd3r1!      Voltage:       2.97 
+*              Rail:     vdd3o!      Voltage:       2.97 
+*              Rail:        VDD      Voltage:          3 
+*
+*       Power View : wc
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile ../LOG/PNR_report_power.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        9.23738734 	   44.7674%
+Total Switching Power:      11.20739657 	   54.3147%
+Total Leakage Power:         0.18939228 	    0.9179%
+Total Power:                20.63417619 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                         1.064      0.1416   0.0004858       1.206       5.846 
+Macro                                  0       1.537           0       1.537       7.451 
+IO                                 6.476       3.885      0.1876       10.55       51.12 
+Combinational                      1.107       3.007    0.001295       4.115       19.94 
+Clock (Combinational)             0.5906       2.637   4.205e-05       3.227       15.64 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                              9.237       11.21      0.1894       20.63         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+vdd3o!                   2.97      2.159       1.295     0.06252       3.516       17.04 
+vdd3r1!                  2.97      2.159       1.295     0.06252       3.516       17.04 
+VDD                         3      2.762       7.323    0.001823       10.09       48.88 
+vdd3r2!                  2.97      2.159       1.295     0.06252       3.516       17.04 
+
+
+Clock                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+clk                                1.651       2.798   0.0001195       4.449       21.56 
+-----------------------------------------------------------------------------------------
+Total (excluding duplicates)       1.651       2.798   0.0001195       4.449       21.56 
+-----------------------------------------------------------------------------------------
+Clock: clk
+Clock Period: 0.020000 usec 
+Clock Toggle Rate:   100.0000 Mhz 
+Clock Static Probability:  0.5000
+
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*                Highest Average Power:                 u_pad_clk (ICP):            1.221 
+*                Highest Leakage Power:                u_pad_rstn (ICUP):           0.0206 
+*          Total Cap:      1.66315e-10 F
+*          Total instances in design:   976
+*          Total instances in design with no power:     6
+*          Total instances in design with no activity:     6
+*          Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

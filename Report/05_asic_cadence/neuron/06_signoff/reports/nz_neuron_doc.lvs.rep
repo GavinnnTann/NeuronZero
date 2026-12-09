@@ -1,0 +1,27 @@
+			*****************************************************
+			**                                                 **
+			**                L V S  R E P O R T               **
+			**                                                 **
+			*****************************************************
+
+
+Report File Name         : nz_neuron_doc.lvs.rep
+ERC Summary File         : result.sum
+LVS Comparison Report    : nz_neuron_doc.lvs.rep.cls
+LVS Find Shorts Report   : nz_neuron_doc.lvs.rep.shorts
+Layout Name              : ../GDS/nz_neuron.gds ("nz_neuron")
+User Name                : <user>
+Creation Time            : Mon Nov 30 14:23:08 2026
+Current directory        : ~/2D2_Group_5/virtuoso/lvs_doc
+PVS Version              : 22.20.005-s504 Sun May 7 19:07:09 PDT 2023
+
+
+			*****************************************************
+			**                                                 **
+			**            D E V E X T  R E P O R T             **
+			**                                                 **
+			*****************************************************
+
+
+    LVS_FIND_SHORTS  -by_layer  -cell primary
+    LVS_FIND_SHORTS result file "nz_neuron_doc.lvs.rep.shorts"

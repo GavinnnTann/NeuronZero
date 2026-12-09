@@ -1,0 +1,5 @@
+schCheck NZ_DOC/nz_neuron/schematic: 0 errors, 2 warnings
+warning: Pin "Q" on instance "bias_reg_7": floating output.
+
+warning: Floating net "bias<7>" at (23.3625, -8.2125).
+

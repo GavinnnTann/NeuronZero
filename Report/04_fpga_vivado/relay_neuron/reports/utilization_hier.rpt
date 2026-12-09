@@ -1,0 +1,33 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.1 (win64) Build 3865809 Sun May  7 15:05:29 MDT 2023
+| Date         : Mon Nov 30 14:39:44 2026
+| Host         : Gavinnn running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/vrep/rep_neuron/utilization_hier.rpt
+| Design       : relay_neuron_top
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++----------------------+--------------+------------+------------+---------+------+-----+--------+--------+------------+
+|       Instance       |    Module    | Total LUTs | Logic LUTs | LUTRAMs | SRLs | FFs | RAMB36 | RAMB18 | DSP Blocks |
++----------------------+--------------+------------+------------+---------+------+-----+--------+--------+------------+
+| relay_neuron_top     |        (top) |        212 |        212 |       0 |    0 | 195 |      0 |      0 |          0 |
+|   (relay_neuron_top) |        (top) |         21 |         21 |       0 |    0 | 101 |      0 |      0 |          0 |
+|   core_inst          | relay_neuron |        103 |        103 |       0 |    0 |  23 |      0 |      0 |          0 |
+|   rx_inst            |      uart_rx |         50 |         50 |       0 |    0 |  40 |      0 |      0 |          0 |
+|   tx_inst            |      uart_tx |         39 |         39 |       0 |    0 |  31 |      0 |      0 |          0 |
++----------------------+--------------+------------+------------+---------+------+-----+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

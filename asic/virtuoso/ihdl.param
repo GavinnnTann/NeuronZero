@@ -1,0 +1,6 @@
+dest_sch_lib := NZ_NEURON
+ref_lib_list := CORELIB
+structural_views := 1
+power_net := vdd!
+ground_net := gnd!
+log_file_name := LOG/ihdl.log

@@ -1,0 +1,127 @@
+{
+  "source": "flappy.py --train: DAgger on the teacher, closed-loop quantisation; the neuron flaps when the node is above zero",
+  "inputs": [
+    "LOW -8",
+    "LOW 4",
+    "LOW 12",
+    "LOW 20",
+    "LOW 28",
+    "SINKING",
+    "HIT TOP",
+    "HIT BOT",
+    "CLOSE"
+  ],
+  "programs": [
+    {
+      "profile": "SAFE",
+      "trained": [
+        0.4079,
+        1.5059,
+        5.2064,
+        1.6995,
+        3.7455,
+        3.6263,
+        -0.4328,
+        0.4901,
+        -0.1598,
+        -10.0488
+      ],
+      "codes": [
+        0,
+        32,
+        96,
+        32,
+        64,
+        64,
+        0,
+        16,
+        0
+      ],
+      "bias": -200,
+      "stats": {
+        "mean": 249.524,
+        "median": 250,
+        "wins": 996,
+        "flaps_per_pipe": 2.2728,
+        "offset_px": -8.328,
+        "frames": 7514800,
+        "clearance_px": 14.739,
+        "shaves": 0.00121
+      }
+    },
+    {
+      "profile": "CALM",
+      "trained": [
+        0.9646,
+        3.6536,
+        3.566,
+        0.7987,
+        2.2156,
+        4.8642,
+        -0.6425,
+        1.0701,
+        -0.6029,
+        -10.7381
+      ],
+      "codes": [
+        16,
+        80,
+        64,
+        16,
+        48,
+        96,
+        -16,
+        16,
+        -16
+      ],
+      "bias": -216,
+      "stats": {
+        "mean": 236.595,
+        "median": 250,
+        "wins": 885,
+        "flaps_per_pipe": 2.253,
+        "offset_px": -9.073,
+        "frames": 7129150,
+        "clearance_px": 13.619,
+        "shaves": 3e-05
+      }
+    },
+    {
+      "profile": "EAGER",
+      "trained": [
+        0.1525,
+        1.0071,
+        2.6327,
+        7.2805,
+        1.5256,
+        0.5989,
+        -0.2926,
+        1.4259,
+        0.0554,
+        -8.1438
+      ],
+      "codes": [
+        0,
+        16,
+        32,
+        96,
+        16,
+        0,
+        0,
+        16,
+        0
+      ],
+      "bias": -56,
+      "stats": {
+        "mean": 248.931,
+        "median": 250,
+        "wins": 992,
+        "flaps_per_pipe": 2.4708,
+        "offset_px": -9.008,
+        "frames": 7497090,
+        "clearance_px": 14.626,
+        "shaves": 0.00122
+      }
+    }
+  ]
+}

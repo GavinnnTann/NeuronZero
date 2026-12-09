@@ -1,0 +1,734 @@
+xrun(64): 23.03-s004: (c) Copyright 1995-2023 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	23.03-s004: Started on Oct 05, 2026 at 22:25:13 +08
+xrun
+	-64bit
+	-timescale 1ns/1ps
+	-access +rwc
+	-top tb_nz_neuron
+	../RTL/TB/tb_nz_neuron.sv
+	-v /home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_CORELIB.v
+	-v /home/usr/cad_tools/PDK/AMS410/verilog/udp.v
+	../PNR/nz_neuron_pnr.v
+	-define SDF_PNR_USE
+	-define DUMP_VCD="../LOG/wave_pnr.vcd"
+	-xmlibdirname xcelium_pnr.d
+	-l ../LOG/SIM_pnr.log
+file: ../RTL/TB/tb_nz_neuron.sv
+	module worklib.tb_nz_neuron:sv
+		errors: 0, warnings: 0
+file: ../PNR/nz_neuron_pnr.v
+	module worklib.nz_neuron:v
+		errors: 0, warnings: 0
+file: /home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_CORELIB.v
+	module c35_CORELIB.ADD22:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.ADD32:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.AOI211:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.AOI221:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.CLKIN3:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.DFC3:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.DFEC1:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.DFEP1:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.DFP3:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.IMAJ31:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.IMUX21:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.INV0:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.INV2:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.INV3:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.MAJ31:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.NAND22:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.NAND41:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.NOR21:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.NOR22:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.NOR31:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.OAI2111:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.XNR31:v
+		errors: 0, warnings: 0
+	module c35_CORELIB.XOR21:v
+		errors: 0, warnings: 0
+file: /home/usr/cad_tools/PDK/AMS410/verilog/udp.v
+	primitive udp.U_ADDR2_S:v
+		errors: 0, warnings: 0
+	primitive udp.U_ADDR2_C:v
+		errors: 0, warnings: 0
+	primitive udp.U_FD_P_RB_NO:v
+		errors: 0, warnings: 0
+	primitive udp.U_FD_P_SB_NO:v
+		errors: 0, warnings: 0
+	primitive udp.U_MUX_2_1:v
+		errors: 0, warnings: 0
+	primitive udp.U_MUX_2_1_INV:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+		Caching library 'udp' ....... Done
+		Caching library 'c35_CORELIB' ....... Done
+	Top level design units:
+		tb_nz_neuron
+	Reading SDF file from location "../PNR/nz_neuron_pnr.sdf"
+	Writing compiled SDF file to "nz_neuron_pnr.sdf.X".
+	Annotating SDF timing data:
+		Compiled SDF file:     nz_neuron_pnr.sdf.X
+		Log file:              
+		Backannotation scope:  tb_nz_neuron.dut0_neuron
+		Configuration file:    
+		MTM control:           MAXIMUM
+		Scale factors:         
+		Scale type:            
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.fire_o_reg of module DFC3 <../PNR/nz_neuron_pnr.sdf, line 1940>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.fire_o_reg of module DFC3 <../PNR/nz_neuron_pnr.sdf, line 1941>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.863)) of instance tb_nz_neuron.dut0_neuron.fire_o_reg of module DFC3 <../PNR/nz_neuron_pnr.sdf, line 1947>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.026) (-0.001)) of instance tb_nz_neuron.dut0_neuron.fire_o_reg of module DFC3 <../PNR/nz_neuron_pnr.sdf, line 1948>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.001) (0.242)) of instance tb_nz_neuron.dut0_neuron.fire_o_reg of module DFC3 <../PNR/nz_neuron_pnr.sdf, line 1949>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[6]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 1961>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[6]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 1962>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.782)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[6]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 1968>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.106) (0)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[6]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 1969>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.001) (0.304)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[6]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 1970>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[8]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 1982>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[8]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 1983>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.782)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[8]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 1989>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.106) (0)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[8]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 1990>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.001) (0.304)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[8]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 1991>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[2]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2003>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[2]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2004>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.782)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[2]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2010>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.106) (0)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[2]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2011>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.001) (0.304)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[2]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2012>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[7]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2024>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[7]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2025>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.782)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[7]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2031>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.106) (0)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[7]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2032>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.001) (0.304)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[7]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2033>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[5]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2045>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[5]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2046>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.782)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[5]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2052>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.106) (0)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[5]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2053>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.001) (0.304)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[5]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2054>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[4]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2066>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[4]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2067>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.782)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[4]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2073>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.106) (0)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[4]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2074>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.001) (0.304)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[4]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2075>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[0]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2087>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[0]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2088>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.782)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[0]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2094>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.106) (0)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[0]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2095>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.001) (0.304)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[0]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2096>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[1]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2108>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[1]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2109>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.782)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[1]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2115>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.106) (0)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[1]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2116>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.001) (0.304)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[1]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2117>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[3]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2129>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[3]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2130>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.782)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[3]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2136>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.106) (0)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[3]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2137>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.001) (0.304)) of instance tb_nz_neuron.dut0_neuron.\node_o_reg[3]  of module DFP3 <../PNR/nz_neuron_pnr.sdf, line 2138>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2203>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2204>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2210>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2211>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2212>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2213>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2214>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\bias_reg[1]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2226>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\bias_reg[1]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2227>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.607)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[1]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2233>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.393) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[1]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2234>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.829) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[1]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2235>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.335) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[1]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2236>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.237) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[1]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2237>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\bias_reg[2]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2249>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\bias_reg[2]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2250>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.607)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[2]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2256>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.393) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[2]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2257>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.829) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[2]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2258>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.335) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[2]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2259>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.237) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[2]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2260>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2272>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2273>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.764)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2279>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2280>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2281>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2282>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2283>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2295>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2296>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2302>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2303>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2304>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2305>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2306>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2318>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2319>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2325>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2326>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2327>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2328>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2329>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2341>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2342>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2348>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2349>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2350>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2351>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2352>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\bias_reg[3]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2364>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\bias_reg[3]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2365>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.607)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[3]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2371>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.393) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[3]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2372>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.829) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[3]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2373>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.335) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[3]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2374>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.237) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[3]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2375>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2387>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2388>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.764)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2394>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2395>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2396>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2397>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[2][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2398>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2410>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2411>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2417>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2418>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2419>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2420>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2421>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2433>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2434>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2440>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2441>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2442>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2443>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2444>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\bias_reg[0]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2456>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\bias_reg[0]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2457>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.607)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[0]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2463>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.393) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[0]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2464>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.829) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[0]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2465>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.335) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[0]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2466>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.237) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[0]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2467>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\bias_reg[4]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2479>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\bias_reg[4]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2480>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.607)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[4]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2486>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.393) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[4]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2487>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.829) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[4]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2488>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.335) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[4]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2489>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.237) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[4]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2490>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\bias_reg[5]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2502>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\bias_reg[5]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2503>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.607)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[5]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2509>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.393) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[5]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2510>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.829) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[5]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2511>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.335) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[5]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2512>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.237) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[5]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2513>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2525>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2526>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.764)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2532>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2533>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2534>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2535>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[3][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2536>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2548>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2549>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2555>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2556>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2557>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2558>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2559>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2571>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2572>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2578>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2579>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2580>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2581>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2582>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2594>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2595>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2601>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2602>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2603>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2604>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2605>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\bias_reg[6]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2617>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\bias_reg[6]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2618>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.607)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[6]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2624>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.393) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[6]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2625>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.829) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[6]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2626>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.335) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[6]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2627>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.237) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[6]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2628>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2640>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2641>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2647>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2648>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2649>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2650>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[4][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2651>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2663>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2664>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2670>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2671>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2672>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2673>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2674>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\bias_reg[7]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2686>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\bias_reg[7]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2687>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge SN) (posedge C) (0.001) (0.607)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[7]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2693>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.393) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[7]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2694>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.829) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[7]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2695>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.335) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[7]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2696>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.237) (0)) of instance tb_nz_neuron.dut0_neuron.\bias_reg[7]  of module DFEP1 <../PNR/nz_neuron_pnr.sdf, line 2697>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2709>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2710>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2716>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2717>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2718>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2719>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2720>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2732>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2733>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2739>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2740>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2741>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2742>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2743>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2755>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2756>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2762>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2763>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2764>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2765>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2766>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2778>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2779>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2785>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2786>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2787>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2788>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2789>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2801>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2802>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.764)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2808>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2809>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2810>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2811>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2812>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2824>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2825>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2831>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2832>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2833>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2834>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2835>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2847>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2848>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2854>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2855>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2856>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2857>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2858>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2870>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2871>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2877>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2878>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2879>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2880>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2881>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2893>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2894>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2900>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2901>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2902>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2903>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2904>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2916>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2917>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2923>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2924>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2925>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2926>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[6][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2927>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2939>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2940>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2946>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2947>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2948>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2949>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2950>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2962>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2963>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2969>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2970>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2971>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2972>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[5][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2973>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2985>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2986>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2992>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2993>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2994>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2995>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 2996>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3008>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3009>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3015>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3016>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3017>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3018>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[0][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3019>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3031>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3032>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3038>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3039>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3040>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3041>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3042>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3054>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3055>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.764)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3061>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3062>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3063>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3064>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[7][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3065>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3077>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3078>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3084>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3085>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3086>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3087>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][0]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3088>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3100>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3101>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3107>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3108>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3109>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3110>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3111>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3123>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3124>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3130>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3131>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3132>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3133>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][1]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3134>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3146>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3147>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3153>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3154>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3155>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3156>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3157>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3169>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3170>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3176>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3177>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3178>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3179>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[8][3]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3180>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) QN) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3192>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3193>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (RECREM (posedge RN) (posedge C) (0.001) (0.765)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3199>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge E) (posedge C) (0.492) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3200>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge E) (posedge C) (0.709) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3201>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (posedge D) (posedge C) (0.275) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3202>.
+xmelab: *W,SDFNET: Unable to annotate to non-existent timing check (SETUPHOLD (negedge D) (posedge C) (0.357) (0)) of instance tb_nz_neuron.dut0_neuron.\w_reg[1][2]  of module DFEC1 <../PNR/nz_neuron_pnr.sdf, line 3203>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1953__5477 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3301>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1953__5477 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3302>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1953__5477 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3304>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1953__5477 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3305>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1953__5477 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3307>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1953__5477 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3308>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1954__2398 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3319>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1954__2398 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3320>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1954__2398 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3322>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1954__2398 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3323>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1954__2398 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3325>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1954__2398 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3326>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1955__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3337>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1955__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3338>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1955__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3340>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1955__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3341>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1955__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3343>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1955__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3344>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1956__6260 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3355>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1956__6260 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3356>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1956__6260 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3358>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1956__6260 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3359>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1956__6260 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3361>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1956__6260 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3362>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1957__4319 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3373>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1957__4319 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3374>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1957__4319 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3376>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1957__4319 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3377>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1957__4319 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3379>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1957__4319 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3380>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1958__8428 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3391>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1958__8428 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3392>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1958__8428 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3394>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1958__8428 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3395>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1958__8428 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3397>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1958__8428 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3398>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1959__5526 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3409>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1959__5526 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3410>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1959__5526 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3412>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1959__5526 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3413>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1959__5526 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3415>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1959__5526 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3416>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1960__6783 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3427>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1960__6783 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3428>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1960__6783 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3430>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1960__6783 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3431>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1960__6783 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3433>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1960__6783 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3434>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1963__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3457>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1963__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3458>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1963__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3460>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1963__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3461>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1963__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3463>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1963__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3464>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1964__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3475>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1964__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3476>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1964__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3478>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1964__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3479>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1964__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3481>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1964__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3482>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1965__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3493>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1965__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3494>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1965__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3496>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1965__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3497>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1965__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3499>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1965__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3500>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1969__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3523>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1969__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3524>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1969__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3526>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1969__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3527>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1969__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3529>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1969__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3530>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1972__4733 of module IMUX21 <../PNR/nz_neuron_pnr.sdf, line 3567>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1972__4733 of module IMUX21 <../PNR/nz_neuron_pnr.sdf, line 3568>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge S) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1973__6161 of module IMUX21 <../PNR/nz_neuron_pnr.sdf, line 3580>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge S) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1973__6161 of module IMUX21 <../PNR/nz_neuron_pnr.sdf, line 3581>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1974__9315 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3591>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1974__9315 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3592>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1974__9315 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3594>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1974__9315 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3595>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1974__9315 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3597>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1974__9315 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3598>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1975__9945 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3609>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1975__9945 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3610>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1975__9945 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3612>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1975__9945 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3613>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1975__9945 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3615>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1975__9945 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3616>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1976__2883 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3627>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1976__2883 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3628>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1976__2883 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3630>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1976__2883 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3631>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1976__2883 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3633>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1976__2883 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3634>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1978__2346 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3655>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1978__2346 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3656>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1978__2346 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3658>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1978__2346 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3659>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1978__2346 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3661>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1978__2346 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3662>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1979__1666 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 3673>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1979__1666 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 3674>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1979__1666 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 3676>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1979__1666 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 3677>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1980__7410 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3688>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1980__7410 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3689>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1980__7410 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3691>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1980__7410 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3692>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1980__7410 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3694>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1980__7410 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3695>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1982__6417 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3716>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1982__6417 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3717>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1982__6417 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3719>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1982__6417 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3720>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1982__6417 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3722>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1982__6417 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3723>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1985__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3746>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1985__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3747>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1985__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3749>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1985__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3750>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1985__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3752>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1985__5107 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3753>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1989__8428 of module XOR21 <../PNR/nz_neuron_pnr.sdf, line 3798>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1989__8428 of module XOR21 <../PNR/nz_neuron_pnr.sdf, line 3799>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1989__8428 of module XOR21 <../PNR/nz_neuron_pnr.sdf, line 3800>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1989__8428 of module XOR21 <../PNR/nz_neuron_pnr.sdf, line 3801>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1992__6783 of module XOR21 <../PNR/nz_neuron_pnr.sdf, line 3832>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1992__6783 of module XOR21 <../PNR/nz_neuron_pnr.sdf, line 3833>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1992__6783 of module XOR21 <../PNR/nz_neuron_pnr.sdf, line 3834>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Q) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1992__6783 of module XOR21 <../PNR/nz_neuron_pnr.sdf, line 3835>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1993__3680 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3845>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1993__3680 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3846>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1993__3680 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3848>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1993__3680 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3849>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1993__3680 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3851>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1993__3680 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3852>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1994__1617 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3863>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1994__1617 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3864>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1994__1617 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3866>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1994__1617 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3867>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1994__1617 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3869>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1994__1617 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3870>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1995__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3881>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1995__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3882>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1995__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3884>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1995__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3885>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1995__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3887>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1995__2802 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3888>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1996__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3899>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1996__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3900>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1996__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3902>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1996__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3903>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1996__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3905>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1996__1705 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3906>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1997__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3917>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1997__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3918>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1997__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3920>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1997__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3921>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1997__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3923>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1997__5122 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3924>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1998__8246 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3935>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1998__8246 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3936>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1998__8246 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3938>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1998__8246 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3939>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1998__8246 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3941>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1998__8246 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3942>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1999__7098 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3953>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1999__7098 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3954>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1999__7098 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3956>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1999__7098 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3957>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1999__7098 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3959>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g1999__7098 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3960>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2000__6131 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3971>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2000__6131 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3972>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2000__6131 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3974>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2000__6131 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3975>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2000__6131 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3977>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2000__6131 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3978>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2001__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3989>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2001__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3990>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2001__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3992>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2001__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3993>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2001__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3995>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2001__1881 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 3996>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2002__5115 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4007>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2002__5115 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4008>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2002__5115 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4010>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2002__5115 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4011>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2002__5115 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4013>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2002__5115 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4014>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2007__9945 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 4037>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2007__9945 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 4038>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2007__9945 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 4040>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2007__9945 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 4041>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2008__2883 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 4052>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2008__2883 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 4053>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2008__2883 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 4055>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.csa_tree_ADD_TC_OP_8_groupi_g2008__2883 of module ADD22 <../PNR/nz_neuron_pnr.sdf, line 4056>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Q) of instance tb_nz_neuron.dut0_neuron.g2 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4067>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Q) of instance tb_nz_neuron.dut0_neuron.g2 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4068>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Q) of instance tb_nz_neuron.dut0_neuron.g2 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4069>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Q) of instance tb_nz_neuron.dut0_neuron.g2 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4070>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.g2 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4071>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge C) Q) of instance tb_nz_neuron.dut0_neuron.g2 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4072>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Q) of instance tb_nz_neuron.dut0_neuron.g2013 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4082>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Q) of instance tb_nz_neuron.dut0_neuron.g2013 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4083>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Q) of instance tb_nz_neuron.dut0_neuron.g2013 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4084>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Q) of instance tb_nz_neuron.dut0_neuron.g2013 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4085>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.g2013 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4086>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge C) Q) of instance tb_nz_neuron.dut0_neuron.g2013 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4087>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) Q) of instance tb_nz_neuron.dut0_neuron.g2014 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4097>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) Q) of instance tb_nz_neuron.dut0_neuron.g2014 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4098>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) Q) of instance tb_nz_neuron.dut0_neuron.g2014 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4099>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) Q) of instance tb_nz_neuron.dut0_neuron.g2014 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4100>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge C) Q) of instance tb_nz_neuron.dut0_neuron.g2014 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4101>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge C) Q) of instance tb_nz_neuron.dut0_neuron.g2014 of module XNR31 <../PNR/nz_neuron_pnr.sdf, line 4102>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge A) S) of instance tb_nz_neuron.dut0_neuron.g2016 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4122>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge A) S) of instance tb_nz_neuron.dut0_neuron.g2016 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4123>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge B) S) of instance tb_nz_neuron.dut0_neuron.g2016 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4125>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge B) S) of instance tb_nz_neuron.dut0_neuron.g2016 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4126>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (posedge CI) S) of instance tb_nz_neuron.dut0_neuron.g2016 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4128>.
+xmelab: *W,SDFNEP: Unable to annotate to non-existent path (IOPATH (negedge CI) S) of instance tb_nz_neuron.dut0_neuron.g2016 of module ADD32 <../PNR/nz_neuron_pnr.sdf, line 4129>.
+	Annotation completed with 0 Errors and 580 Warnings
+	SDF statistics: 
+		 No. of Pathdelays = 718     	 No. of Disabled Pathdelays = 0        Annotated = 69.50% (499/718) 
+		 No. of Tchecks    = 662     	 No. of Disabled Tchecks    = 0        Annotated = 24.47% (162/662) 
+				        Total(T) 	   Disabled(D) 	    Annotated(A)	  Percentage(A/(T-D))
+		 Path Delays	           718	             0	               499	                 69.50
+		      $setup	           196	             0	                 0	                  0.00
+		       $hold	           250	             0	                 0	                  0.00
+		      $width	           162	             0	               162	                100.00
+		   $recovery	            54	             0	                 0	                  0.00
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.tb_nz_neuron:sv <0x03649915>
+			streams:  18, words: 20579
+		c35_CORELIB.DFEP1:v <0x6a16efc1>
+			streams:   0, words:     0
+		c35_CORELIB.DFEP1:v <0x41d5cc11>
+			streams:   0, words:     0
+		c35_CORELIB.DFEC1:v <0x0889dc02>
+			streams:   0, words:     0
+		c35_CORELIB.DFEP1:v <0x78087628>
+			streams:   0, words:     0
+		c35_CORELIB.DFEC1:v <0x3154663b>
+			streams:   0, words:     0
+		c35_CORELIB.DFP3:v <0x09964920>
+			streams:   0, words:     0
+		c35_CORELIB.DFC3:v <0x56e544c0>
+			streams:   0, words:     0
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:               239      25
+		UDPs:                  160       6
+		Primitives:            315       8
+		Timing outputs:        324       9
+		Registers:              80      32
+		Scalar wires:          382       -
+		Expanded wires:         37       5
+		Initial blocks:          6       6
+		Pseudo assignments:      9       -
+		Timing checks:         662      26
+		Interconnect:          630      80
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_nz_neuron:sv
+Loading snapshot worklib.tb_nz_neuron:sv .................... Done
+xcelium> source /home/usr/cad_tools/EDA/cdns/XCELIUMMAIN23-03-004/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,PRUASZ: Unpacked array at "tb_nz_neuron.exp_mem" of 51712 elements exceeds limit of 16384 - not probed
+ Use 'probe -create -unpacked 51712 tb_nz_neuron.exp_mem' or 'setenv SHM_UNPACKED_LIMIT 51712' to adjust limit.
+[INFO] 101 programs, 52319 checks, 20210 fires
+TB PASS
+Simulation complete via $finish(1) at time 2104920 NS + 0
+../RTL/TB/tb_nz_neuron.sv:117         $finish();
+xcelium> exit
+TOOL:	xrun(64)	23.03-s004: Exiting on Oct 05, 2026 at 22:25:14 +08  (total: 00:00:01)

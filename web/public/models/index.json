@@ -1,0 +1,86 @@
+[
+ {
+  "name": "g24_c8-16_d128-64_corrected",
+  "title": "24 x 24, for a drift-corrected board",
+  "note": "93.6% on the simulated board with the drift corrected",
+  "grid": 24,
+  "convs": [
+   8,
+   16
+  ],
+  "dense": [
+   128,
+   64
+  ],
+  "accuracy": 0.9433,
+  "questions": 3108.415,
+  "seconds": 97.90155
+ },
+ {
+  "name": "g24_c8-16_d128-64_measured",
+  "title": "24 x 24, for the board as it is",
+  "note": "93.1% on the simulated board as measured; leans on its drift",
+  "grid": 24,
+  "convs": [
+   8,
+   16
+  ],
+  "dense": [
+   128,
+   64
+  ],
+  "accuracy": 0.8494,
+  "questions": 2772.7,
+  "seconds": 88.29772
+ },
+ {
+  "name": "g12_c8-16_d128-64_corrected",
+  "title": "12 x 12, the CYD's own",
+  "note": "The one the CYD runs on its CNN screen, its drift corrected",
+  "grid": 12,
+  "convs": [
+   8,
+   16
+  ],
+  "dense": [
+   128,
+   64
+  ],
+  "accuracy": 0.9278,
+  "questions": 1087.005,
+  "seconds": 38.42207
+ },
+ {
+  "name": "g12_c8-16_d128-64",
+  "title": "12 x 12, the one that ran on the relays",
+  "note": "8 of 10 test digits right on the relay board",
+  "grid": 12,
+  "convs": [
+   8,
+   16
+  ],
+  "dense": [
+   128,
+   64
+  ],
+  "accuracy": 0.9221,
+  "questions": 1096.975,
+  "seconds": 38.72096
+ },
+ {
+  "name": "g16_c4-8_d64_edges",
+  "title": "16 x 16, CONV's edge kernels first",
+  "note": "The quickest, and sturdy on the board",
+  "grid": 16,
+  "convs": [
+   4,
+   8
+  ],
+  "dense": [
+   64
+  ],
+  "accuracy": 0.9215,
+  "questions": 756.74,
+  "seconds": 24.33593
+ }
+]

@@ -1,0 +1,89 @@
+xrun(64): 23.03-s004: (c) Copyright 1995-2023 Cadence Design Systems, Inc.
+TOOL:	xrun(64)	23.03-s004: Started on Nov 30, 2026 at 15:12:17 +08
+xrun
+	-64bit
+	-timescale 1ns/1ps
+	-access +rwc
+	-top tb_nz_chip
+	../RTL/TB/tb_nz_chip.sv
+	-v /home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_CORELIB.v
+	-v /home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_IOLIB.v
+	-v /home/usr/cad_tools/PDK/AMS410/verilog/udp.v
+	../RTL/SRC/i2c_target.v
+	../RTL/SRC/nz_chip.v
+	../RTL/SRC/nz_core.v
+	../../neuron/RTL/SRC/nz_neuron.v
+	-define DUMP_VCD="../LOG/wave_rtl.vcd"
+	-xmlibdirname xcelium_rtl.d
+	-l ../LOG/SIM_rtl.log
+Recompiling... reason: file '../RTL/SRC/i2c_target.v' is newer than expected.
+	expected: Mon Nov 30 14:28:34 2026
+	actual:   Mon Nov 30 15:12:16 2026
+file: ../RTL/TB/tb_nz_chip.sv
+	module worklib.tb_nz_chip:sv
+		errors: 0, warnings: 0
+file: /home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_IOLIB.v
+xmvlog: *W,LIBNOU: Library "/home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_CORELIB.v" given but not used.
+xmvlog: *W,LIBNOU: Library "/home/usr/cad_tools/PDK/AMS410/verilog/udp.v" given but not used.
+	Total errors/warnings found outside modules and primitives:
+		errors: 0, warnings: 2
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+		Caching library 'worklib' ....... Done
+		Caching library 'c35_IOLIB' ....... Done
+    VDD3ALLP u_pad_vdd0 ();
+                      |
+xmelab: *W,CUVWSB (../RTL/SRC/nz_chip.v,47|22): 1 inout port was not connected:
+xmelab: (/home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_IOLIB.v,2967): A
+
+    VDD3ALLP u_pad_vdd1 ();
+                      |
+xmelab: *W,CUVWSB (../RTL/SRC/nz_chip.v,48|22): 1 inout port was not connected:
+xmelab: (/home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_IOLIB.v,2967): A
+
+    GND3ALLP u_pad_gnd0 ();
+                      |
+xmelab: *W,CUVWSB (../RTL/SRC/nz_chip.v,49|22): 1 inout port was not connected:
+xmelab: (/home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_IOLIB.v,2947): A
+
+    GND3ALLP u_pad_gnd1 ();
+                      |
+xmelab: *W,CUVWSB (../RTL/SRC/nz_chip.v,50|22): 1 inout port was not connected:
+xmelab: (/home/usr/cad_tools/PDK/AMS410/verilog/c35b3/c35_IOLIB.v,2947): A
+
+	Top level design units:
+		tb_nz_chip
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.tb_nz_chip:sv <0x592580cc>
+			streams:  21, words: 33778
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		                 Instances  Unique
+		Modules:                41      13
+		Primitives:             26       2
+		Timing outputs:         24       3
+		Registers:             153      81
+		Scalar wires:           66       -
+		Expanded wires:          9       1
+		Vectored wires:         35       -
+		Always blocks:          46      10
+		Initial blocks:          6       6
+		Cont. assignments:       6      12
+		Pseudo assignments:     26       -
+		Simulation timescale:  1ps
+	Writing initial simulation snapshot: worklib.tb_nz_chip:sv
+Loading snapshot worklib.tb_nz_chip:sv .................... Done
+xcelium> source /home/usr/cad_tools/EDA/cdns/XCELIUMMAIN23-03-004/tools/xcelium/files/xmsimrc
+xcelium> run
+[INFO] set 0: feature digits 0-9
+[INFO] set 0: 0 errors
+[INFO] set 1:   pixel digits 0-9
+[INFO] set 1: 0 errors
+[INFO] 1622 checks
+TB PASS
+Simulation complete via $finish(1) at time 16775400 NS + 0
+../RTL/TB/tb_nz_chip.sv:203         $finish();
+xcelium> exit
+TOOL:	xrun(64)	23.03-s004: Exiting on Nov 30, 2026 at 15:12:20 +08  (total: 00:00:03)

@@ -1,0 +1,59 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2023.1 (win64) Build 3865809 Sun May  7 15:05:29 MDT 2023
+| Date         : Mon Nov 30 14:41:18 2026
+| Host         : Gavinnn running 64-bit major release  (build 9200)
+| Command      : report_utilization -hierarchical -file C:/vrep/rep_cyd/utilization_hier.rpt
+| Design       : cyd_neuron_top
+| Device       : xc7a35tcpg236-1
+| Speed File   : -1
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Utilization Design Information
+
+Table of Contents
+-----------------
+1. Utilization by Hierarchy
+
+1. Utilization by Hierarchy
+---------------------------
+
++--------------------+--------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+|      Instance      |             Module             | Total LUTs | Logic LUTs | LUTRAMs | SRLs |  FFs | RAMB36 | RAMB18 | DSP Blocks |
++--------------------+--------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+| cyd_neuron_top     |                          (top) |       2203 |       2203 |       0 |    0 | 1189 |      0 |      0 |          0 |
+|   (cyd_neuron_top) |                          (top) |         36 |         36 |       0 |    0 |  122 |      0 |      0 |          0 |
+|   pot[0].u_pot     |                  mcp4461_model |        326 |        326 |       0 |    0 |  101 |      0 |      0 |          0 |
+|   pot[1].u_pot     |                mcp4461_model_0 |        302 |        302 |       0 |    0 |  101 |      0 |      0 |          0 |
+|   pot[2].u_pot     |                mcp4461_model_1 |        528 |        528 |       0 |    0 |  101 |      0 |      0 |          0 |
+|   u_board          |              relay_board_model |        423 |        423 |       0 |    0 |  294 |      0 |      0 |          0 |
+|     (u_board)      |              relay_board_model |         10 |         10 |       0 |    0 |    9 |      0 |      0 |          0 |
+|     channel[0].k   |    relay_timer__parameterized0 |        126 |        126 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[0].ki  |                    relay_timer |         14 |         14 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[1].k   |  relay_timer__parameterized0_2 |         14 |         14 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[1].ki  |                  relay_timer_3 |         13 |         13 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[2].k   |  relay_timer__parameterized0_4 |         29 |         29 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[2].ki  |                  relay_timer_5 |         14 |         14 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[3].k   |  relay_timer__parameterized0_6 |         19 |         19 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[3].ki  |                  relay_timer_7 |         13 |         13 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[4].k   |  relay_timer__parameterized0_8 |         23 |         23 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[4].ki  |                  relay_timer_9 |         14 |         14 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[5].k   | relay_timer__parameterized0_10 |         17 |         17 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[5].ki  |                 relay_timer_11 |         13 |         13 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[6].k   | relay_timer__parameterized0_12 |         25 |         25 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[6].ki  |                 relay_timer_13 |         14 |         14 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[7].k   | relay_timer__parameterized0_14 |         33 |         33 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[7].ki  |                 relay_timer_15 |         12 |         12 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[8].k   | relay_timer__parameterized0_16 |         11 |         11 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     channel[8].ki  |                 relay_timer_17 |         15 |         15 |       0 |    0 |   15 |      0 |      0 |          0 |
+|     k10            |                 relay_timer_18 |         14 |         14 |       0 |    0 |   15 |      0 |      0 |          0 |
+|   u_gpio           |                 mcp23017_model |        112 |        112 |       0 |    0 |  125 |      0 |      0 |          0 |
+|   u_i2c            |                     i2c_target |        134 |        134 |       0 |    0 |   42 |      0 |      0 |          0 |
+|   u_report         |                status_reporter |        364 |        364 |       0 |    0 |  303 |      0 |      0 |          0 |
+|     (u_report)     |                status_reporter |         15 |         15 |       0 |    0 |  272 |      0 |      0 |          0 |
+|     u_tx           |                        uart_tx |        349 |        349 |       0 |    0 |   31 |      0 |      0 |          0 |
++--------------------+--------------------------------+------------+------------+---------+------+------+--------+--------+------------+
+* Note: The sum of lower-level cells may be larger than their parent cells total, due to cross-hierarchy LUT combining
+
+

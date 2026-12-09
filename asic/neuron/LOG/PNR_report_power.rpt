@@ -1,0 +1,83 @@
+*----------------------------------------------------------------------------------------
+*	Innovus 22.32-s080_1 (64bit) 04/24/2023 15:07 (Linux 3.10.0-693.el7.x86_64)
+*	
+*
+* 	Date & Time:	2026-Oct-05 22:24:40 (2026-Oct-05 14:24:40 GMT)
+*
+*----------------------------------------------------------------------------------------
+*
+*	Design: nz_neuron
+*
+*	Liberty Libraries used: 
+*	        wc: /home/usr/cad_tools/PDK/AMS410/liberty/c35_3.3V/c35_CORELIB_WC.lib
+*
+*	Power Domain used: 
+*              Rail:        VDD      Voltage:          3 
+*
+*       Power View : wc
+*
+*       User-Defined Activity : N.A.
+*
+*       Activity File: N.A.
+*
+*       Hierarchical Global Activity: N.A.
+*
+*       Global Activity: N.A.
+*
+*       Sequential Element Activity: 0.200000
+*
+*       Primary Input Activity: 0.200000
+*
+*       Default icg ratio: N.A.
+*
+*       Global Comb ClockGate Ratio: N.A.
+*
+*	Power Units = 1mW
+*
+*	Time Units = 1e-09 secs 
+*
+*       report_power -outfile ../LOG/PNR_report_power.rpt
+*
+-----------------------------------------------------------------------------------------
+
+
+Total Power 
+-----------------------------------------------------------------------------------------
+Total Internal Power:        0.85845513 	   59.5900%
+Total Switching Power:       0.58143776 	   40.3607%
+Total Leakage Power:         0.00071084 	    0.0493%
+Total Power:                 1.44060374 
+-----------------------------------------------------------------------------------------
+
+
+Group                           Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+Sequential                        0.3756      0.1109   0.0003495      0.4869        33.8 
+Macro                                  0           0           0           0           0 
+IO                                     0           0           0           0           0 
+Combinational                     0.4829      0.4705   0.0003614      0.9537        66.2 
+Clock (Combinational)                  0           0           0           0           0 
+Clock (Sequential)                     0           0           0           0           0 
+-----------------------------------------------------------------------------------------
+Total                             0.8585      0.5814   0.0007108       1.441         100 
+-----------------------------------------------------------------------------------------
+
+
+Rail                  Voltage   Internal   Switching     Leakage       Total  Percentage 
+                                Power      Power         Power         Power  (%)        
+-----------------------------------------------------------------------------------------
+VDD                         3     0.8585      0.5814   0.0007108       1.441         100 
+
+
+-----------------------------------------------------------------------------------------
+*	Power Distribution Summary: 
+*                Highest Average Power: csa_tree_ADD_TC_OP_8_groupi_g1955__5107 (ADD32):          0.03614 
+*                Highest Leakage Power:             node_o_reg[6] (DFP3):        6.637e-06 
+*          Total Cap:      1.10187e-11 F
+*          Total instances in design:   237
+*          Total instances in design with no power:     0
+*          Total instances in design with no activity:     0
+*          Total Fillers and Decap:     0
+-----------------------------------------------------------------------------------------
+

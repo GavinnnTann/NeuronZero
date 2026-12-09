@@ -1,0 +1,10 @@
+Output: Report Project Hierarchy
+Type  : ReportHierarchy
+From  : Variant [[No Variations]] of Project [NeuronZero.PrjPcb]
+   Generated File[NeuronZero_Schematic.REP]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 2:20:17 pm On 5/10/2026
