@@ -52,8 +52,10 @@ by the neuron.
 ## Try it
 
 - **In the browser:** [neuronzero.vercel.app](https://neuronzero.vercel.app)
-  has every touchscreen screen, answered by the model or a simulated board.
-  With a CYD plugged in, it follows the real relays.
+  walks through all five builds, with the results as interactive charts.
+  [The lab](https://neuronzero.vercel.app/lab) has every touchscreen screen,
+  answered by the model or a simulated board. With a CYD plugged in, it
+  follows the real relays.
 - **On your computer:** `python main.py` opens a digital twin of the relay
   board (Python 3.11+, PyTorch, NumPy, Tkinter). `python main.py --self-test`
   checks everything that needs no hardware.
@@ -68,7 +70,7 @@ by the neuron.
 | [`altium/`](altium/) | the schematic and PCB in Altium |
 | [`cyd/`](cyd/) | the touchscreen firmware that drives the board |
 | [`cnn/`](cnn/) | the CNN that runs one weighted sum at a time on the relays |
-| [`web/`](web/) | the web viewer |
+| [`web/`](web/) | the website: the project's pages and the lab |
 | [`fpga/`](fpga/), [`fpga_cyd/`](fpga_cyd/) | the neuron on an FPGA, and an FPGA stand-in for the relay board |
 | [`asic/`](asic/) | the CMOS chip, from RTL to GDS |
 | [`Report/`](Report/) | every figure, and the scripts that build the report |
