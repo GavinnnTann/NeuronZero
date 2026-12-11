@@ -6,6 +6,7 @@
 // itself and the page follows it - the tab its MODE is on, every question
 // it asks, what each screen is doing - and the tabs' buttons press the
 // CYD's; the CNN tab can also drive the relays itself.
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import CnnTab, { type CnnFeed } from "@/components/CnnTab";
 import { ClassifyTab, ScanTab } from "@/components/tabs/DigitTabs";
@@ -17,28 +18,14 @@ import { ConvEngine, LearnEngine, LifeEngine, TttEngine, XorEngine } from "@/lib
 import { ClassifyEngine, ScanEngine } from "@/lib/modes/digits";
 import { FlappyEngine, SnakeEngine } from "@/lib/modes/games";
 import { FourEngine, MazeEngine } from "@/lib/modes/search";
+import { type Source, type Tab, TABS } from "@/lib/screens";
 import { RelayLink } from "@/lib/serial";
 import type { BoardModel } from "@/lib/sources";
 
-export type Source = "model" | "sim" | "relay";
-
-// The CYD's MODE order.
-export const TABS = [
-  ["cnn", "CNN", "a relay CNN reads a digit"],
-  ["scan", "SCAN", "ten digit programs in turn, then head-to-heads"],
-  ["pixels", "3x3", "one digit's detector on the 3x3 pixels"],
-  ["features", "FEAT", "one digit's detector on nine features"],
-  ["snake", "SNAKE", "the neuron plays Snake"],
-  ["flappy", "FLAPPY", "the neuron plays Flappy Bird"],
-  ["life", "LIFE", "Conway's Game of Life, every cell a question"],
-  ["conv", "CONV", "a convolution layer, patch by patch"],
-  ["learn", "LEARN", "the perceptron rule, on the board"],
-  ["xor", "XOR", "XOR from one neuron run three times"],
-  ["ttt", "TTT", "noughts and crosses against the neuron"],
-  ["four", "FOUR", "four in a row against the neuron"],
-  ["maze", "MAZE", "a maze the neuron floods, cell by cell"],
-] as const;
-export type Tab = (typeof TABS)[number][0];
+// The CYD's MODE order, and who answers, live in lib/screens.ts: the
+// project's pages link into the lab by them.
+export { TABS };
+export type { Source, Tab };
 
 const SOURCES: [Source, string, string][] = [
   ["model", "model", "the neuron's arithmetic, as the board should answer"],
@@ -126,6 +113,31 @@ export default function Shell() {
   const [cydDrift, setCydDrift] = useState<BoardModel | null>(null); // the drift the CYD measured
 
   useEffect(() => setNoSerial(RelayLink.unsupported()), []);
+
+  // A link can open a screen and say who answers: /lab?tab=snake&source=sim.
+  // The project's pages link here that way.
+  useEffect(() => {
+    const q = new URLSearchParams(window.location.search);
+    const t = q.get("tab");
+    if (TABS.some(([id]) => id === t)) setTab(t as Tab);
+    const s = q.get("source");
+    if (SOURCES.some(([id]) => id === s)) setSource(s as Source);
+  }, []);
+
+  // ...and the address keeps up with the tabs picked here, so it can be shared.
+  const remember = (key: "tab" | "source", value: string) => {
+    const q = new URLSearchParams(window.location.search);
+    q.set(key, value);
+    window.history.replaceState(window.history.state, "", `${window.location.pathname}?${q}`);
+  };
+  const pickTab = (id: Tab) => {
+    setTab(id);
+    remember("tab", id);
+  };
+  const pickSource = (s: Source) => {
+    setSource(s);
+    remember("source", s);
+  };
 
   useEffect(() => {
     let live = true;
@@ -242,18 +254,20 @@ export default function Shell() {
     <main className="app">
       <nav className="top">
         <h1 title="one relay neuron, every screen the CYD has">
-          Neuron<span>Zero</span>
+          <Link href="/" title="The project: the neuron built five ways">
+            Neuron<span>Zero</span>
+          </Link>
         </h1>
         <div className="tabs" role="tablist" aria-label="The CYD's screens">
           {TABS.map(([id, name, title]) => (
             <button key={id} role="tab" aria-selected={tab === id} className={tab === id ? "on" : ""} title={title}
-              onClick={() => setTab(id)}>{name}</button>
+              onClick={() => pickTab(id)}>{name}</button>
           ))}
         </div>
         <div className="global">
           <div className="toggle" role="group" aria-label="Who answers">
             {SOURCES.map(([s, label, title]) => (
-              <button key={s} className={source === s ? "on" : ""} title={title} onClick={() => setSource(s)}>{label}</button>
+              <button key={s} className={source === s ? "on" : ""} title={title} onClick={() => pickSource(s)}>{label}</button>
             ))}
           </div>
           <select value={speed} aria-label="Speed" title="the pace, against the board's own"

@@ -54,6 +54,24 @@ body {
   color: var(--yellow);
 }
 
+/* The wordmark leads back to the project's pages. */
+.top h1 a {
+  color: inherit;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.top h1 a:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-underline-offset: 4px;
+}
+
+.top h1 a:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 3px;
+}
+
 .tabs {
   display: flex;
   flex-wrap: wrap;
@@ -142,8 +160,10 @@ body {
   letter-spacing: 0.06em;
 }
 
-select,
-button {
+/* The lab's controls. :where() keeps their specificity as it was while
+   keeping them off the showcase's pages. */
+:where(.app) select,
+:where(.app) button {
   font: inherit;
   color: var(--text);
   background: var(--panel);
@@ -152,34 +172,34 @@ button {
   padding: 6px 10px;
 }
 
-select {
+:where(.app) select {
   max-width: 100%;
 }
 
-button {
+:where(.app) button {
   cursor: pointer;
   white-space: nowrap;
 }
 
-button:hover:not(:disabled),
-select:hover:not(:disabled) {
+:where(.app) button:hover:not(:disabled),
+:where(.app) select:hover:not(:disabled) {
   border-color: var(--teal);
 }
 
-button:disabled,
-select:disabled {
+:where(.app) button:disabled,
+:where(.app) select:disabled {
   opacity: 0.45;
   cursor: not-allowed;
 }
 
-button.primary {
+:where(.app) button.primary {
   background: var(--teal);
   border-color: var(--teal);
   color: #04131a;
   font-weight: 600;
 }
 
-input[type="checkbox"] {
+:where(.app) input[type="checkbox"] {
   accent-color: var(--teal);
 }
 
