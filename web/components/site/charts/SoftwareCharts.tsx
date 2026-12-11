@@ -101,7 +101,7 @@ export function CnnChart() {
   return (
     <ChartFrame
       title="Five CNNs, one neuron"
-      how="Each network the lab carries: its accuracy on the MNIST test set, against how long one digit takes at the relay board's measured pace. The two that ran on the real relays are in yellow."
+      how="Each network the lab carries: its accuracy on the MNIST test set, against how long one digit took on the board when the network was trained. The two that ran on the real relays are in yellow."
       legend={[
         { label: "ran on the real relays", color: "var(--accent)" },
         { label: "the others", color: "var(--s1)" },
@@ -114,7 +114,8 @@ export function CnnChart() {
       source={
         <>
           From <code>cnn/train.py</code>, via <code>public/models/index.json</code>: the MNIST test set read as the board reads it, with the model
-          answering; board time is the mean over 200 test digits.
+          answering. Board time is the mean over 200 test digits at the November pace, 24 ms for the inputs to settle; since 8 December the
+          firmware waits 48 ms, so a reading now takes longer.
         </>
       }
     >
