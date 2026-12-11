@@ -1,0 +1,89 @@
+/* The chip chapter opens on the render itself, floating on the page. */
+.head {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-areas:
+    "text render"
+    "stats stats";
+  gap: 24px 48px;
+  align-items: center;
+  padding-top: 56px;
+}
+
+.headText {
+  grid-area: text;
+  display: grid;
+  gap: 20px;
+}
+
+.headText h1 {
+  max-width: 11ch;
+}
+
+.render {
+  grid-area: render;
+  display: grid;
+  gap: 8px;
+  margin: 0;
+}
+
+.render img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.layers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 18px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--soft);
+  font-size: 14px;
+}
+
+.layers li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.layers i {
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+}
+
+.headStats {
+  grid-area: stats;
+}
+
+.pair {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 24px;
+  margin-top: 40px;
+  align-items: start;
+}
+
+.gallery {
+  margin-top: 40px;
+}
+
+@media (max-width: 960px) {
+  .head {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "text"
+      "render"
+      "stats";
+    padding-top: 40px;
+  }
+
+  .pair {
+    grid-template-columns: 1fr;
+  }
+}
