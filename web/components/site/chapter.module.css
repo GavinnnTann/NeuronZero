@@ -1,0 +1,249 @@
+/* A chapter's head: the title, the lede, and the numbers it stands on. */
+.head {
+  display: grid;
+  gap: 20px;
+  padding-top: 64px;
+}
+
+.title {
+  max-width: 16ch;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  margin: 20px 0 0;
+  border-top: 1px solid var(--edge);
+}
+
+.stat {
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  align-content: start;
+  gap: 2px;
+  padding: 18px 24px 4px 0;
+}
+
+.stat + .stat {
+  padding-left: 24px;
+  border-left: 1px solid var(--edge);
+}
+
+.statLabel {
+  order: 2;
+  color: var(--soft);
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.statValue {
+  order: 1;
+  margin: 0;
+  color: var(--text);
+  font-size: clamp(30px, 3.2vw, 40px);
+  line-height: 1.05;
+  font-weight: 660;
+  font-stretch: 80%;
+  letter-spacing: -0.01em;
+}
+
+.statFrom {
+  order: 3;
+  margin: 4px 0 0;
+  color: var(--dim);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+/* Sections. */
+.section {
+  margin-top: 96px;
+}
+
+.sectionHead,
+.sectionHeadWide {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 32px;
+}
+
+.sectionHead {
+  max-width: 760px;
+}
+
+.intro {
+  display: grid;
+  gap: 0.9em;
+}
+
+/* Text beside a figure or chart. */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 40px 48px;
+  align-items: start;
+}
+
+.split + .split {
+  margin-top: 64px;
+}
+
+.even {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+
+.flip .splitText {
+  order: 2;
+}
+
+.splitText {
+  display: grid;
+  gap: 0.9em;
+  align-content: start;
+}
+
+.splitText h3 {
+  margin-bottom: 4px;
+}
+
+.splitText ul {
+  margin: 0;
+  padding-left: 1.1em;
+  color: var(--soft);
+  display: grid;
+  gap: 6px;
+}
+
+.splitText li::marker {
+  color: var(--dim);
+}
+
+.splitAside {
+  min-width: 0;
+}
+
+/* Links into the lab. */
+.labLinks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 12px;
+  margin-top: 32px;
+}
+
+.labLink {
+  display: grid;
+  gap: 4px;
+  align-content: start;
+  padding: 16px 18px;
+  border: 1px solid var(--edge);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 120ms, background-color 120ms;
+}
+
+.labLink:hover {
+  border-color: var(--accent);
+  background: var(--panel-2);
+}
+
+.labTitle {
+  font-weight: 620;
+  font-stretch: 90%;
+  font-size: 17px;
+}
+
+.labText {
+  color: var(--soft);
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+/* The foot of a chapter. */
+.chapterNav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-top: 112px;
+}
+
+.navLink {
+  display: grid;
+  gap: 4px;
+  padding: 20px 0 0;
+  border-top: 1px solid var(--edge);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.navLink:hover .navTitle {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-underline-offset: 4px;
+}
+
+.navNext {
+  text-align: right;
+}
+
+.navWhich {
+  color: var(--dim);
+  font-size: 14px;
+}
+
+.navTitle {
+  font-size: clamp(19px, 2vw, 24px);
+  font-weight: 640;
+  font-stretch: 86%;
+  line-height: 1.2;
+}
+
+@media (max-width: 860px) {
+  .split,
+  .even {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .flip .splitText {
+    order: 0;
+  }
+
+  .stat + .stat {
+    padding-left: 0;
+    border-left: 0;
+    border-top: 1px solid var(--edge);
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .stat {
+    padding: 14px 0 6px;
+  }
+
+  .head {
+    padding-top: 40px;
+  }
+
+  .section {
+    margin-top: 72px;
+  }
+
+  .chapterNav {
+    grid-template-columns: 1fr;
+    margin-top: 80px;
+  }
+
+  .navNext {
+    text-align: left;
+  }
+}
+
+@media (min-width: 861px) and (max-width: 1100px) {
+  .stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

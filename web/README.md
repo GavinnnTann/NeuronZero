@@ -1,5 +1,16 @@
 # NeuronZero in the browser
 
+The site has two parts:
+
+- **The project's pages** (`/`, `/software`, `/circuit`, `/relays`, `/fpga`,
+  `/chip`, `/results`): the neuron built five ways, a chapter per build, with
+  photos, the tools' own pictures, interactive charts of the results, and a
+  neuron to try at the top of the overview. See [The project's pages](#the-projects-pages).
+- **The lab** (`/lab`): the screens below. This is the page to open for a
+  demo on the relay board.
+
+## The lab
+
 Every screen the CYD has, as a tab, in its MODE order: the relay CNN, the
 digit readers, Snake, Flappy Bird, Life, a conv layer, the perceptron
 learning, XOR, noughts and crosses, four in a row and a maze. Each runs
@@ -44,18 +55,19 @@ input square.
 ```bash
 cd web
 npm install
-npm run dev          # http://localhost:3000 in Chrome or Edge
+npm run dev          # http://localhost:3000; the lab is http://localhost:3000/lab
 ```
 
 Use Chrome or Edge for the relay board. Any browser runs the model and the
 simulated board, but a browser without Web Serial can't reach the CYD, and
 the page says so. In testing, Firefox opened the CYD's port but heard
 nothing from it. On Windows, `start msedge
-http://localhost:3000` opens the page in Edge whatever the default
+http://localhost:3000/lab` opens the lab in Edge whatever the default
 browser is.
 
 The site is deployed on Vercel as **neuronzero**
-(https://neuronzero.vercel.app). The project is linked to this
+(https://neuronzero.vercel.app; the lab is https://neuronzero.vercel.app/lab).
+The project is linked to this
 repository with `web` as its root directory, so every push to `main` redeploys
 it and every pull request gets a preview.
 
@@ -82,7 +94,8 @@ the page with it.
 
 1. Unplug the J1 5 V wire from the CYD first: USB and VIN together burnt
    a CYD.
-2. Plug the CYD into USB, power the relay board, open the page in Chrome or
+2. Plug the CYD into USB, power the relay board, open the lab
+   (`/lab`, or `/lab?source=relay` to start on the relay board) in Chrome or
    Edge.
 3. Choose *relay board*, press *Connect the CYD* and pick USB-SERIAL CH340.
    The list shows only USB serial adaptors, not Windows' Bluetooth ports,
@@ -138,6 +151,36 @@ The page sends `?R` `?Q` `?X` `?A` `?S` as before, `?F 0|1` for Freeze,
 and single keys for the buttons. In development, `window.__cyd()` puts a
 link with no port in and returns a function that feeds it the CYD's lines,
 so a recorded session can be replayed.
+
+## The project's pages
+
+The overview and one chapter per build, in the order the neuron was built:
+software, circuit, relays, FPGA, chip, then the results side by side. The
+look follows the lab's (navy, the relay board's lamp colours), set down in
+[DESIGN.md](DESIGN.md).
+
+- **Links into the lab.** `/lab?tab=snake&source=sim` opens a screen,
+  answered a given way (`source` is `model`, `sim` or `relay`); the lab keeps
+  the address in step as tabs are picked, so it can be shared. Each chapter
+  links to the screens that show it.
+- **The charts** are SVG drawn from the project's own numbers
+  (`lib/site/data.ts`, each with its source): hover or focus a mark for its
+  value, and "Show the numbers" swaps any chart for a table.
+- **The pictures** are figures the repository already tracks, made into
+  WebP by `node scripts/site-images.mjs` (into `public/site/`, with their
+  sizes in `lib/site/images.json`). The lab's thumbnails come from
+  `img/lab/`, captured from the lab at 1280 x 650.
+- **Videos** go in `lib/site/videos.ts`: paste a YouTube video's ID into a
+  slot and the page shows it, played from YouTube's no-cookie player once
+  pressed. An empty slot shows nothing.
+
+| File | What it is |
+|---|---|
+| `app/(site)/` | the project's pages, and their shared header and footer |
+| `app/lab/page.tsx` | the lab |
+| `components/site/` | the pages' pieces: the neuron to try (`Playground.tsx`), figures and the lightbox, chapter layout, the charts (`charts/`) |
+| `lib/site/` | the chapters, the numbers behind the charts, the pictures' words, the video IDs |
+| `lib/screens.ts` | the lab's screens and the links into them |
 
 ## The networks
 

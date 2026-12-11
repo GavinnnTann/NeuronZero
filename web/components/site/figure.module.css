@@ -1,0 +1,164 @@
+.figure {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  min-width: 0;
+}
+
+/* The picture is a button: it opens full size. */
+.frame {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 1px solid var(--edge);
+  border-radius: var(--r-lg);
+  overflow: hidden;
+  background: var(--panel);
+  cursor: zoom-in;
+  transition: border-color 120ms;
+}
+
+.frame:hover {
+  border-color: var(--dim);
+}
+
+.frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* A white technical plate - a schematic, a pin-out - framed in white. */
+.plate {
+  background: #fff;
+}
+
+/* A render with its background taken out sits on the page itself. */
+.clear {
+  border-color: transparent;
+  background: transparent;
+}
+
+.clear:hover {
+  border-color: var(--edge);
+}
+
+.dark {
+  background: var(--panel);
+}
+
+.caption {
+  color: var(--dim);
+  font-size: 14px;
+  line-height: 1.45;
+  max-width: 70ch;
+}
+
+/* Galleries. A cropped gallery's thumbnails share one shape. */
+.crop .frame {
+  aspect-ratio: 16 / 10;
+}
+
+.crop .frame img {
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* Galleries. */
+.gallery {
+  display: grid;
+  gap: 28px 20px;
+  align-items: start;
+}
+
+.c2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.c3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.c4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 1100px) {
+  .c3,
+  .c4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .c2,
+  .c3,
+  .c4 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* The lightbox. */
+.lightbox {
+  width: min(96vw, 1500px);
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 1px solid var(--edge);
+  border-radius: var(--r-lg);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.lightbox::backdrop {
+  background: rgba(4, 6, 18, 0.86);
+}
+
+.box {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  max-height: 94vh;
+  max-height: 94dvh;
+}
+
+.big {
+  display: grid;
+  place-items: center;
+  min-height: 0;
+  overflow: auto;
+}
+
+.big img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(94dvh - 84px);
+  width: auto;
+  height: auto;
+}
+
+.bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 20px;
+  padding: 14px 16px;
+  border-top: 1px solid var(--edge);
+}
+
+.boxCaption {
+  color: var(--soft);
+  font-size: 15px;
+  max-width: 80ch;
+}
+
+.count {
+  color: var(--dim);
+  white-space: nowrap;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+}

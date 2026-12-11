@@ -1,0 +1,461 @@
+{
+ "front": {
+  "src": "/site/front.webp",
+  "small": "/site/front.sm.webp",
+  "w": 1600,
+  "h": 1200,
+  "sw": 720,
+  "sh": 540,
+  "from": "docs/photos/front.jpg"
+ },
+ "top": {
+  "src": "/site/top.webp",
+  "small": "/site/top.sm.webp",
+  "w": 1600,
+  "h": 1200,
+  "sw": 720,
+  "sh": 540,
+  "from": "docs/photos/top.jpg"
+ },
+ "side": {
+  "src": "/site/side.webp",
+  "small": "/site/side.sm.webp",
+  "w": 1600,
+  "h": 1200,
+  "sw": 720,
+  "sh": 540,
+  "from": "docs/photos/side.jpg"
+ },
+ "board": {
+  "src": "/site/board.webp",
+  "small": "/site/board.sm.webp",
+  "w": 1600,
+  "h": 1200,
+  "sw": 720,
+  "sh": 540,
+  "from": "docs/photos/board.jpg"
+ },
+ "power": {
+  "src": "/site/power.webp",
+  "small": "/site/power.sm.webp",
+  "w": 1600,
+  "h": 1200,
+  "sw": 720,
+  "sh": 540,
+  "from": "docs/photos/power.jpg"
+ },
+ "nameplate": {
+  "src": "/site/nameplate.webp",
+  "small": "/site/nameplate.sm.webp",
+  "w": 1600,
+  "h": 1200,
+  "sw": 720,
+  "sh": 540,
+  "from": "docs/photos/nameplate.jpg"
+ },
+ "pcb-3d": {
+  "src": "/site/pcb-3d.webp",
+  "small": "/site/pcb-3d.sm.webp",
+  "w": 1402,
+  "h": 874,
+  "sw": 720,
+  "sh": 449,
+  "from": "Report/07_3d/altium_pcb_3d_detail.png"
+ },
+ "altium-schematic": {
+  "src": "/site/altium-schematic.webp",
+  "small": "/site/altium-schematic.sm.webp",
+  "w": 1311,
+  "h": 932,
+  "sw": 720,
+  "sh": 512,
+  "from": "Report/03_altium/altium_schematic.png"
+ },
+ "altium-pcb": {
+  "src": "/site/altium-pcb.webp",
+  "small": "/site/altium-pcb.sm.webp",
+  "w": 1402,
+  "h": 845,
+  "sw": 720,
+  "sh": 434,
+  "from": "Report/03_altium/altium_pcb_placement.png"
+ },
+ "twin-zero": {
+  "src": "/site/twin-zero.webp",
+  "small": "/site/twin-zero.sm.webp",
+  "w": 1270,
+  "h": 812,
+  "sw": 720,
+  "sh": 460,
+  "from": "Report/01_python_simulation/app/01_overview_zero_detected.png"
+ },
+ "twin-relays": {
+  "src": "/site/twin-relays.webp",
+  "small": "/site/twin-relays.sm.webp",
+  "w": 1270,
+  "h": 812,
+  "sw": 720,
+  "sh": 460,
+  "from": "Report/01_python_simulation/app/04_relay_hardware_tab_firing.png"
+ },
+ "twin-fpga": {
+  "src": "/site/twin-fpga.webp",
+  "small": "/site/twin-fpga.sm.webp",
+  "w": 1270,
+  "h": 812,
+  "sw": 720,
+  "sh": 460,
+  "from": "Report/01_python_simulation/app/05_fpga_tab.png"
+ },
+ "twin-verify": {
+  "src": "/site/twin-verify.webp",
+  "small": "/site/twin-verify.sm.webp",
+  "w": 1270,
+  "h": 812,
+  "sw": 720,
+  "sh": 460,
+  "from": "Report/01_python_simulation/app/06_verification_tab.png"
+ },
+ "twin-snake": {
+  "src": "/site/twin-snake.webp",
+  "small": "/site/twin-snake.sm.webp",
+  "w": 1270,
+  "h": 812,
+  "sw": 720,
+  "sh": 460,
+  "from": "Report/01_python_simulation/app/07_snake_tab.png"
+ },
+ "twin-flappy": {
+  "src": "/site/twin-flappy.webp",
+  "small": "/site/twin-flappy.sm.webp",
+  "w": 1270,
+  "h": 812,
+  "sw": 720,
+  "sh": 460,
+  "from": "Report/01_python_simulation/app/08_flappy_tab.png"
+ },
+ "twin-features": {
+  "src": "/site/twin-features.webp",
+  "small": "/site/twin-features.sm.webp",
+  "w": 1270,
+  "h": 812,
+  "sw": 720,
+  "sh": 460,
+  "from": "Report/01_python_simulation/app/11_nine_features_mode.png"
+ },
+ "twin-bench": {
+  "src": "/site/twin-bench.webp",
+  "small": "/site/twin-bench.sm.webp",
+  "w": 1280,
+  "h": 720,
+  "sw": 720,
+  "sh": 405,
+  "from": "Report/01_python_simulation/relay_board_twin/bench_2.png"
+ },
+ "lab-reading": {
+  "src": "/site/lab-reading.webp",
+  "small": "/site/lab-reading.sm.webp",
+  "w": 1366,
+  "h": 820,
+  "sw": 720,
+  "sh": 432,
+  "from": "web/img/reading.png"
+ },
+ "ltspice-schematic": {
+  "src": "/site/ltspice-schematic.webp",
+  "small": "/site/ltspice-schematic.sm.webp",
+  "w": 1600,
+  "h": 997,
+  "sw": 720,
+  "sh": 449,
+  "from": "Report/02_ltspice/schematic/schematic_0_overview.png"
+ },
+ "ltspice-weights": {
+  "src": "/site/ltspice-weights.webp",
+  "small": "/site/ltspice-weights.sm.webp",
+  "w": 1600,
+  "h": 997,
+  "sw": 720,
+  "sh": 449,
+  "from": "Report/02_ltspice/schematic/schematic_1_weights.png"
+ },
+ "ltspice-wave-0": {
+  "src": "/site/ltspice-wave-0.webp",
+  "small": "/site/ltspice-wave-0.sm.webp",
+  "w": 1600,
+  "h": 1096,
+  "sw": 720,
+  "sh": 493,
+  "from": "Report/02_ltspice/waveforms/digit_0.png"
+ },
+ "ltspice-wave-7": {
+  "src": "/site/ltspice-wave-7.webp",
+  "small": "/site/ltspice-wave-7.sm.webp",
+  "w": 1600,
+  "h": 1096,
+  "sw": 720,
+  "sh": 493,
+  "from": "Report/02_ltspice/waveforms/digit_7.png"
+ },
+ "build-weights": {
+  "src": "/site/build-weights.webp",
+  "small": "/site/build-weights.sm.webp",
+  "w": 1600,
+  "h": 2514,
+  "sw": 720,
+  "sh": 1131,
+  "from": "Report/03_altium/build_schematic_python/sheet4_weights.png"
+ },
+ "schematics-compared": {
+  "src": "/site/schematics-compared.webp",
+  "small": "/site/schematics-compared.sm.webp",
+  "w": 1300,
+  "h": 2034,
+  "sw": 720,
+  "sh": 1127,
+  "from": "Report/06_comparison/schematics_ltspice_altium_cadence.png"
+ },
+ "fpga-neuron": {
+  "src": "/site/fpga-neuron.webp",
+  "small": "/site/fpga-neuron.sm.webp",
+  "w": 1600,
+  "h": 661,
+  "sw": 720,
+  "sh": 297,
+  "from": "Report/04_fpga_vivado/relay_neuron/device/device_modules_zoom.png"
+ },
+ "fpga-emulator": {
+  "src": "/site/fpga-emulator.webp",
+  "small": "/site/fpga-emulator.sm.webp",
+  "w": 1600,
+  "h": 673,
+  "sw": 720,
+  "sh": 303,
+  "from": "Report/04_fpga_vivado/cyd_emulator/device/device_modules.png"
+ },
+ "fpga-relay-timing": {
+  "src": "/site/fpga-relay-timing.webp",
+  "small": "/site/fpga-relay-timing.sm.webp",
+  "w": 1200,
+  "h": 780,
+  "sw": 720,
+  "sh": 468,
+  "from": "fpga_cyd/img/relay_timing.png"
+ },
+ "chip-3d": {
+  "src": "/site/chip-3d.webp",
+  "small": "/site/chip-3d.sm.webp",
+  "w": 1400,
+  "h": 1027,
+  "sw": 720,
+  "sh": 528,
+  "from": "Report/07_3d/nz_chip_3d.png"
+ },
+ "neuron-3d": {
+  "src": "/site/neuron-3d.webp",
+  "small": "/site/neuron-3d.sm.webp",
+  "w": 1400,
+  "h": 949,
+  "sw": 720,
+  "sh": 488,
+  "from": "Report/07_3d/nz_neuron_3d.png"
+ },
+ "neuron-3d-zoom": {
+  "src": "/site/neuron-3d-zoom.webp",
+  "small": "/site/neuron-3d-zoom.sm.webp",
+  "w": 1300,
+  "h": 1071,
+  "sw": 720,
+  "sh": 593,
+  "from": "Report/07_3d/nz_neuron_3d_zoom.png"
+ },
+ "chip-virtuoso": {
+  "src": "/site/chip-virtuoso.webp",
+  "small": "/site/chip-virtuoso.sm.webp",
+  "w": 1400,
+  "h": 966,
+  "sw": 720,
+  "sh": 497,
+  "from": "asic/virtuoso/img/nz_chip_virtuoso.png"
+ },
+ "chip-virtuoso-zoom": {
+  "src": "/site/chip-virtuoso-zoom.webp",
+  "small": "/site/chip-virtuoso-zoom.sm.webp",
+  "w": 1300,
+  "h": 897,
+  "sw": 720,
+  "sh": 497,
+  "from": "asic/virtuoso/img/nz_chip_virtuoso_zoom.png"
+ },
+ "neuron-virtuoso": {
+  "src": "/site/neuron-virtuoso.webp",
+  "small": "/site/neuron-virtuoso.sm.webp",
+  "w": 1100,
+  "h": 1100,
+  "sw": 720,
+  "sh": 720,
+  "from": "asic/virtuoso/img/nz_neuron_virtuoso.png"
+ },
+ "neuron-blocks": {
+  "src": "/site/neuron-blocks.webp",
+  "small": "/site/neuron-blocks.sm.webp",
+  "w": 1200,
+  "h": 1280,
+  "sw": 720,
+  "sh": 768,
+  "from": "Report/05_asic_cadence/neuron/03_place_route/innovus_placement_by_block.png"
+ },
+ "chip-pinout": {
+  "src": "/site/chip-pinout.webp",
+  "small": "/site/chip-pinout.sm.webp",
+  "w": 1600,
+  "h": 1276,
+  "sw": 720,
+  "sh": 574,
+  "from": "Report/05_asic_cadence/chip/pinout/nz_chip_pinout.png"
+ },
+ "spectre": {
+  "src": "/site/spectre.webp",
+  "small": "/site/spectre.sm.webp",
+  "w": 1436,
+  "h": 1254,
+  "sw": 720,
+  "sh": 629,
+  "from": "asic/virtuoso/img/spectre_transient_postlayout.png"
+ },
+ "chip-wave": {
+  "src": "/site/chip-wave.webp",
+  "small": "/site/chip-wave.sm.webp",
+  "w": 1600,
+  "h": 1300,
+  "sw": 720,
+  "sh": 585,
+  "from": "asic/chip/img/chip_wave_pnr.png"
+ },
+ "weight-study": {
+  "src": "/site/weight-study.webp",
+  "small": "/site/weight-study.sm.webp",
+  "w": 990,
+  "h": 1650,
+  "sw": 720,
+  "sh": 1200,
+  "from": "asic/neuron/img/p1_programs.png"
+ },
+ "lab-cnn": {
+  "src": "/site/lab-cnn.webp",
+  "small": "/site/lab-cnn.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/cnn.webp"
+ },
+ "lab-scan": {
+  "src": "/site/lab-scan.webp",
+  "small": "/site/lab-scan.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/scan.webp"
+ },
+ "lab-pixels": {
+  "src": "/site/lab-pixels.webp",
+  "small": "/site/lab-pixels.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/pixels.webp"
+ },
+ "lab-features": {
+  "src": "/site/lab-features.webp",
+  "small": "/site/lab-features.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/features.webp"
+ },
+ "lab-snake": {
+  "src": "/site/lab-snake.webp",
+  "small": "/site/lab-snake.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/snake.webp"
+ },
+ "lab-flappy": {
+  "src": "/site/lab-flappy.webp",
+  "small": "/site/lab-flappy.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/flappy.webp"
+ },
+ "lab-life": {
+  "src": "/site/lab-life.webp",
+  "small": "/site/lab-life.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/life.webp"
+ },
+ "lab-conv": {
+  "src": "/site/lab-conv.webp",
+  "small": "/site/lab-conv.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/conv.webp"
+ },
+ "lab-learn": {
+  "src": "/site/lab-learn.webp",
+  "small": "/site/lab-learn.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/learn.webp"
+ },
+ "lab-xor": {
+  "src": "/site/lab-xor.webp",
+  "small": "/site/lab-xor.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/xor.webp"
+ },
+ "lab-ttt": {
+  "src": "/site/lab-ttt.webp",
+  "small": "/site/lab-ttt.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/ttt.webp"
+ },
+ "lab-four": {
+  "src": "/site/lab-four.webp",
+  "small": "/site/lab-four.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/four.webp"
+ },
+ "lab-maze": {
+  "src": "/site/lab-maze.webp",
+  "small": "/site/lab-maze.sm.webp",
+  "w": 932,
+  "h": 583,
+  "sw": 720,
+  "sh": 450,
+  "from": "web/img/lab/maze.webp"
+ }
+}
