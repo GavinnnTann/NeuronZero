@@ -7,6 +7,11 @@ import { pic, type PicName } from "@/lib/site/images";
 import { VIDEOS, type VideoSlot } from "@/lib/site/videos";
 import s from "./video.module.css";
 
+// Two videos side by side; one above the other on a phone.
+export function VideoPair({ children }: { children: React.ReactNode }) {
+  return <div className={s.pair}>{children}</div>;
+}
+
 export default function Video({ slot, title, poster, children, className }: { slot: VideoSlot; title: string; poster: PicName; children?: React.ReactNode; className?: string }) {
   const id = VIDEOS[slot];
   const [play, setPlay] = useState(false);

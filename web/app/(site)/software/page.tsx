@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { ChapterHead, ChapterNav, LabLink, LabLinks, Section, Split } from "@/components/site/Chapter";
 import { CnnChart, DetectorChart } from "@/components/site/charts/SoftwareCharts";
 import { Figure, Gallery } from "@/components/site/Figure";
-import Video from "@/components/site/Video";
+import Video, { VideoPair } from "@/components/site/Video";
 import { repoFile } from "@/lib/site/chapters";
 
 export const metadata: Metadata = {
@@ -131,9 +131,14 @@ export default function Software() {
           crop
           items={[{ name: "twin-relays" }, { name: "twin-verify" }, { name: "twin-features" }, { name: "twin-snake" }, { name: "twin-flappy" }, { name: "twin-bench" }]}
         />
-        <Video slot="games" title="Snake and Flappy Bird on the relay board" poster="twin-snake">
-          The neuron playing on the real relays.
-        </Video>
+        <VideoPair>
+          <Video slot="snake" title="NeuronZero Snake full run" poster="twin-snake">
+            Snake, uncut: the neuron decides every move.
+          </Video>
+          <Video slot="flappy" title="NeuronZero Flappy Bird full run" poster="twin-flappy">
+            Flappy Bird, uncut: the neuron decides every frame.
+          </Video>
+        </VideoPair>
         <LabLinks>
           <LabLink tab="snake" title="Play Snake in the lab">
             For each move the neuron weighs safe, gain and tidy for left, straight and right: two questions a move.

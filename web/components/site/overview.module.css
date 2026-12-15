@@ -66,6 +66,11 @@
   grid-area: stats;
 }
 
+/* The uncut runs, under the explainer. */
+.uncut {
+  margin-top: 88px;
+}
+
 /* Five builds, one signal path: a trace along the top, a node per build. */
 .builds {
   margin-top: 112px;

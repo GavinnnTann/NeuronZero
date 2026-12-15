@@ -38,8 +38,8 @@ export default function Relays() {
         />
       </section>
 
-      <Video slot="relays" title="The relay board at work" poster="side" className="wrap gap-top">
-        The relay board powering up and reading a digit.
+      <Video slot="relays" title="NeuronZero CNN digit recognition full run" poster="side" className="wrap gap-top">
+        The CNN reading a handwritten digit, uncut: every question to the neuron, start to finish.
       </Video>
 
       <Section id="how" title="How it is wired">

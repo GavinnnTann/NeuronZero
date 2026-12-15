@@ -6,11 +6,11 @@
 export const VIDEOS = {
   // The overview, under the hero: the two-minute explainer.
   overview: "IueqKoGuYrU",
-  // The relay board chapter: the board powering up and calibrating, or a
-  // CNN reading from another angle.
-  relays: "",
-  // The software chapter: Snake or Flappy Bird on the relays.
-  games: "",
+  // The relay board chapter: the CNN reading a digit, uncut.
+  relays: "AOPLpVsteMI",
+  // The software chapter, side by side: the games, uncut.
+  snake: "3MqPmwNC6-k",
+  flappy: "CUo42pt2Y5Q",
 } as const;
 
 export type VideoSlot = keyof typeof VIDEOS;
