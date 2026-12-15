@@ -60,8 +60,8 @@ export default function Overview() {
         </div>
       </section>
 
-      <Video slot="overview" title="The relay board reading a handwritten digit" poster="front" className={`wrap ${s.video}`}>
-        The relay board reading a handwritten digit, one weighted sum at a time.
+      <Video slot="overview" title="We Built a Neuron Out of 19 Relays. It Reads Handwriting" poster="front" className={`wrap ${s.video}`}>
+        The project in two minutes: a neuron built from 19 relays, reading handwriting one weighted sum at a time.
       </Video>
 
       <section className={`wrap ${s.board}`} aria-labelledby="board-h">
