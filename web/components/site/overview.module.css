@@ -41,6 +41,8 @@
 }
 
 .video {
+  /* 70% of the page's width, centred; phones still get the full width. */
+  max-width: calc(0.7 * var(--max) + 2 * var(--gutter));
   margin-top: 64px;
 }
 
