@@ -40,13 +40,7 @@
   min-width: 0;
 }
 
-.video {
-  /* 70% of the page's width, centred; phones still get the full width. */
-  max-width: calc(0.7 * var(--max) + 2 * var(--gutter));
-  margin-top: 64px;
-}
-
-/* The board, photographed. */
+/* The board: the explainer beside its text. */
 .board {
   display: grid;
   grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
