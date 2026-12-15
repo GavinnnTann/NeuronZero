@@ -40,11 +40,7 @@
   min-width: 0;
 }
 
-.video {
-  margin-top: 64px;
-}
-
-/* The board, photographed. */
+/* The board: the explainer beside its text. */
 .board {
   display: grid;
   grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);

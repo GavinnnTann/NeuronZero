@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { Stats } from "@/components/site/Chapter";
-import { Figure } from "@/components/site/Figure";
 import Playground from "@/components/site/Playground";
 import Video from "@/components/site/Video";
 import s from "@/components/site/overview.module.css";
@@ -60,12 +59,10 @@ export default function Overview() {
         </div>
       </section>
 
-      <Video slot="overview" title="The relay board reading a handwritten digit" poster="front" className={`wrap ${s.video}`}>
-        The relay board reading a handwritten digit, one weighted sum at a time.
-      </Video>
-
       <section className={`wrap ${s.board}`} aria-labelledby="board-h">
-        <Figure name="front" priority sizes="(max-width: 860px) 100vw, 700px" className={s.boardPhoto} />
+        <Video slot="overview" title="We Built a Neuron Out of 19 Relays. It Reads Handwriting" poster="front" className={s.boardPhoto}>
+          The project in two minutes: a neuron built from 19 relays, reading handwriting one weighted sum at a time.
+        </Video>
         <div className={`prose ${s.boardText}`}>
           <h2 id="board-h">A deliberate decelerator</h2>
           <p>

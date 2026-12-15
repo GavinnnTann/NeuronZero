@@ -4,8 +4,8 @@
 //
 //   https://www.youtube.com/watch?v=AbCdEfGhIjK  ->  overview: "AbCdEfGhIjK",
 export const VIDEOS = {
-  // The overview, under the hero: the board reading a handwritten digit.
-  overview: "",
+  // The overview, under the hero: the two-minute explainer.
+  overview: "IueqKoGuYrU",
   // The relay board chapter: the board powering up and calibrating, or a
   // CNN reading from another angle.
   relays: "",
