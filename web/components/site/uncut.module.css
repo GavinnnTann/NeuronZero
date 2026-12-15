@@ -1,0 +1,85 @@
+/* The uncut runs: three small tabs, then one player with its words. */
+.uncut {
+  display: grid;
+  gap: 20px;
+}
+
+.head {
+  font-size: clamp(22px, 2.2vw, 28px);
+}
+
+.tabs {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  max-width: 720px;
+}
+
+.tab {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--dim);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.tab img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border: 1px solid var(--edge);
+  border-radius: var(--r-md);
+  opacity: 0.6;
+  transition: opacity 160ms, border-color 160ms;
+}
+
+.tab:hover img {
+  opacity: 0.85;
+}
+
+.tab[aria-selected="true"] {
+  color: var(--text);
+}
+
+.tab[aria-selected="true"] img {
+  border-color: var(--accent);
+  opacity: 1;
+}
+
+.tabName {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.panel {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: 24px 48px;
+  align-items: center;
+}
+
+.text {
+  display: grid;
+  gap: 12px;
+}
+
+@media (max-width: 860px) {
+  .panel {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .tabs {
+    gap: 10px;
+  }
+
+  .tabName {
+    font-size: 13px;
+  }
+}
